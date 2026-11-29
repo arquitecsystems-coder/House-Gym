@@ -2907,8 +2907,15 @@
     },
     "D3-S2-sab-Lateral inclinado contra pared-2": {
       "peso": "5",
-      "timestamp": "2026-11-28T18:09:37.638Z",
+      "timestamp": "2026-11-28T18:09:41.980Z",
       "reps": "15.15",
+      "checked": true,
+      "rir": "0"
+    },
+    "D3-S2-dom-Dominada asistida (práctica)-1": {
+      "reps": "5",
+      "timestamp": "2026-11-29T14:32:17.891Z",
+      "rir": "1",
       "checked": true
     }
   },
@@ -3034,5 +3041,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-11-28T18:09:40.650Z"
+  "timestamp": "2026-11-29T14:32:20.902Z"
 }
