@@ -3013,8 +3013,8 @@
     },
     "D3-S2-dom-Press inclinado mancuerna (unilateral)-1": {
       "peso": "12.5",
-      "timestamp": "2026-11-29T15:45:52.375Z",
-      "reps": "12",
+      "timestamp": "2026-11-29T15:46:04.198Z",
+      "reps": "10",
       "checked": true,
       "rir": "2"
     }
@@ -3141,5 +3141,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-11-29T15:45:55.391Z"
+  "timestamp": "2026-11-29T15:46:07.210Z"
 }
