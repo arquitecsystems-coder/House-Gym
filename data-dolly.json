@@ -2966,6 +2966,10 @@
     "nota-sesion-D3-S2-dom": {
       "nota": "RDLal final de cada ejercicio me costó el agarre",
       "timestamp": "2026-11-29T15:03:03.638Z"
+    },
+    "D3-S2-dom-RDL unilateral con apoyo-3": {
+      "peso": "40",
+      "timestamp": "2026-11-29T15:04:30.273Z"
     }
   },
   "rehab": {
@@ -3090,5 +3094,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-11-29T15:03:06.738Z"
+  "timestamp": "2026-11-29T15:04:33.324Z"
 }
