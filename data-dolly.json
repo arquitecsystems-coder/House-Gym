@@ -3020,9 +3020,10 @@
     },
     "D3-S2-dom-Press inclinado mancuerna (unilateral)-2": {
       "reps": "10",
-      "timestamp": "2026-11-29T15:52:27.174Z",
+      "timestamp": "2026-11-29T15:52:30.457Z",
       "peso": "12.5",
-      "checked": true
+      "checked": true,
+      "rir": "2"
     }
   },
   "rehab": {
@@ -3147,5 +3148,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-11-29T15:52:26.199Z"
+  "timestamp": "2026-11-29T15:52:30.190Z"
 }
