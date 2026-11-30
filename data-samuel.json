@@ -5363,6 +5363,17 @@
     "M8-S3-c-Press Francés (barra)-2": {
       "checked": true,
       "timestamp": "2026-11-30T17:22:43.631Z"
+    },
+    "M8-S3-c-Pullover (DB)-2": {
+      "peso": "33",
+      "timestamp": "2026-11-30T17:28:14.407Z",
+      "reps": "14",
+      "checked": true,
+      "rir": "1"
+    },
+    "M8-S3-c-Aperturas (DB)-3": {
+      "checked": true,
+      "timestamp": "2026-11-30T17:28:11.855Z"
     }
   },
   "rehab": {
@@ -10148,5 +10159,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-11-30T17:22:46.638Z"
+  "timestamp": "2026-11-30T17:28:17.412Z"
 }
