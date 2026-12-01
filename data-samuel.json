@@ -5475,9 +5475,10 @@
     },
     "M8-S4-a-Press Francés (barra)-2": {
       "peso": "31,1",
-      "timestamp": "2026-12-01T18:12:48.791Z",
+      "timestamp": "2026-12-01T18:12:50.234Z",
       "reps": "6",
-      "checked": true
+      "checked": true,
+      "rir": "1"
     }
   },
   "rehab": {
@@ -10263,5 +10264,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-01T18:12:48.360Z"
+  "timestamp": "2026-12-01T18:12:53.238Z"
 }
