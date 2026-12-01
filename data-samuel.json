@@ -5388,6 +5388,12 @@
       "reps": "5",
       "checked": true,
       "rir": "1"
+    },
+    "M8-S4-a-Press Banca respaldo (barra)-1": {
+      "peso": "65",
+      "timestamp": "2026-12-01T16:44:01.062Z",
+      "reps": "8",
+      "checked": true
     }
   },
   "rehab": {
@@ -10173,5 +10179,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-01T16:39:44.222Z"
+  "timestamp": "2026-12-01T16:44:00.949Z"
 }
