@@ -5519,6 +5519,10 @@
       "reps": "5",
       "checked": true,
       "rir": "2"
+    },
+    "M8-S4-b-Elevación Lateral (DB)-1": {
+      "checked": false,
+      "timestamp": "2026-12-03T19:23:39.023Z"
     }
   },
   "rehab": {
@@ -10304,5 +10308,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-03T19:20:05.635Z"
+  "timestamp": "2026-12-03T19:23:42.034Z"
 }
