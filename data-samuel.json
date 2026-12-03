@@ -5485,8 +5485,10 @@
       "timestamp": "2026-12-03T17:38:22.707Z"
     },
     "M8-S4-b-Sentadilla (barra + cuña)-1": {
-      "peso": "98,83",
-      "timestamp": "2026-12-03T18:06:59.290Z"
+      "peso": "98,86",
+      "timestamp": "2026-12-03T18:07:08.740Z",
+      "reps": "3",
+      "checked": true
     }
   },
   "rehab": {
@@ -10272,5 +10274,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-03T18:07:02.299Z"
+  "timestamp": "2026-12-03T18:07:08.704Z"
 }
