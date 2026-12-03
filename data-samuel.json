@@ -5561,6 +5561,13 @@
       "reps": "12",
       "checked": true,
       "rir": "1"
+    },
+    "M8-S4-b-Elevación Lateral (DB)-3": {
+      "peso": "20",
+      "timestamp": "2026-12-03T23:58:05.180Z",
+      "reps": "9",
+      "checked": true,
+      "rir": "0"
     }
   },
   "rehab": {
@@ -10346,5 +10353,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-03T23:55:13.055Z"
+  "timestamp": "2026-12-03T23:58:08.185Z"
 }
