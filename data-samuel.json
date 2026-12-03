@@ -5544,6 +5544,12 @@
       "reps": "8",
       "checked": true,
       "rir": "0"
+    },
+    "M8-S4-b-Elevación de talón a una pierna (DB)-3": {
+      "reps": "6",
+      "timestamp": "2026-12-03T23:45:03.105Z",
+      "peso": "0",
+      "checked": true
     }
   },
   "rehab": {
@@ -10329,5 +10335,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-03T23:44:08.547Z"
+  "timestamp": "2026-12-03T23:45:02.941Z"
 }
