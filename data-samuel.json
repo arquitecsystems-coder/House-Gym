@@ -5521,8 +5521,11 @@
       "rir": "2"
     },
     "M8-S4-b-Elevación Lateral (DB)-1": {
-      "checked": false,
-      "timestamp": "2026-12-03T19:23:39.023Z"
+      "checked": true,
+      "timestamp": "2026-12-03T23:51:32.023Z",
+      "peso": "20",
+      "reps": "14",
+      "rir": "1"
     },
     "M8-S4-b-RDL sin flexión de rodilla (barra)-3": {
       "peso": "75",
@@ -10336,5 +10339,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-03T23:45:08.584Z"
+  "timestamp": "2026-12-03T23:51:35.031Z"
 }
