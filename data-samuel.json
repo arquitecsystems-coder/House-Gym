@@ -8130,7 +8130,13 @@
             "completado": true
           }
         ],
-        "_ts": "2026-12-04T23:51:10.662Z"
+        "_ts": "2026-12-04T23:54:08.347Z",
+        "hombro_correa_der": [
+          {
+            "valor": 50,
+            "completado": true
+          }
+        ]
       }
     },
     "mediciones": [
@@ -10370,5 +10376,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-04T23:51:13.668Z"
+  "timestamp": "2026-12-04T23:54:11.351Z"
 }
