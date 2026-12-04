@@ -8122,15 +8122,15 @@
             "completado": true
           },
           {
-            "valor": null,
-            "completado": false
+            "valor": 60,
+            "completado": true
           },
           {
             "valor": null,
             "completado": false
           }
         ],
-        "_ts": "2026-12-04T23:44:48.319Z"
+        "_ts": "2026-12-04T23:46:46.333Z"
       }
     },
     "mediciones": [
@@ -10370,5 +10370,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-04T23:44:51.323Z"
+  "timestamp": "2026-12-04T23:46:49.338Z"
 }
