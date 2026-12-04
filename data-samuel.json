@@ -8118,7 +8118,7 @@
       "2026-12-04": {
         "hombro_correa_izq": [
           {
-            "valor": null,
+            "valor": 60,
             "completado": true
           },
           {
@@ -8130,7 +8130,7 @@
             "completado": false
           }
         ],
-        "_ts": "2026-12-04T23:44:38.419Z"
+        "_ts": "2026-12-04T23:44:48.319Z"
       }
     },
     "mediciones": [
@@ -10370,5 +10370,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-04T23:44:41.422Z"
+  "timestamp": "2026-12-04T23:44:51.323Z"
 }
