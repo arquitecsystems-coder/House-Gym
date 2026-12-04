@@ -8130,11 +8130,21 @@
             "completado": true
           }
         ],
-        "_ts": "2026-12-04T23:54:08.347Z",
+        "_ts": "2026-12-04T23:55:16.040Z",
         "hombro_correa_der": [
           {
             "valor": 50,
             "completado": true
+          }
+        ],
+        "liftoff_der": [
+          {
+            "valor": 11,
+            "completado": true
+          },
+          {
+            "valor": null,
+            "completado": false
           }
         ]
       }
@@ -10376,5 +10386,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-04T23:54:11.351Z"
+  "timestamp": "2026-12-04T23:55:19.043Z"
 }
