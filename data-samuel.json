@@ -8130,7 +8130,7 @@
             "completado": true
           }
         ],
-        "_ts": "2026-12-05T00:15:34.139Z",
+        "_ts": "2026-12-05T00:16:43.857Z",
         "hombro_correa_der": [
           {
             "valor": 50,
@@ -8181,8 +8181,8 @@
             "completado": true
           },
           {
-            "valor": null,
-            "completado": false
+            "valor": 43,
+            "completado": true
           },
           {
             "valor": null,
@@ -10428,5 +10428,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-05T00:15:37.144Z"
+  "timestamp": "2026-12-05T00:16:46.859Z"
 }
