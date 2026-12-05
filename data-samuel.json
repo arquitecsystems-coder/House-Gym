@@ -8130,7 +8130,7 @@
             "completado": true
           }
         ],
-        "_ts": "2026-12-05T00:37:44.595Z",
+        "_ts": "2026-12-05T00:43:49.455Z",
         "hombro_correa_der": [
           {
             "valor": 50,
@@ -8219,6 +8219,32 @@
           {
             "valor": 10,
             "completado": true
+          }
+        ],
+        "elevacion_pierna": [
+          {
+            "valor": 7,
+            "completado": true
+          },
+          {
+            "valor": null,
+            "completado": false
+          },
+          {
+            "valor": null,
+            "completado": false
+          },
+          {
+            "valor": null,
+            "completado": false
+          },
+          {
+            "valor": null,
+            "completado": false
+          },
+          {
+            "valor": null,
+            "completado": false
           }
         ]
       }
@@ -10465,5 +10491,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-05T00:38:18.439Z"
+  "timestamp": "2026-12-05T00:43:52.460Z"
 }
