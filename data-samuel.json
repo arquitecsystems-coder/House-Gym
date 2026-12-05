@@ -5568,6 +5568,13 @@
       "reps": "9",
       "checked": true,
       "rir": "0"
+    },
+    "M8-S4-c-Press Banca pausada (barra)-1": {
+      "peso": "62,3",
+      "timestamp": "2026-12-05T18:47:23.121Z",
+      "reps": "8",
+      "checked": true,
+      "rir": "2"
     }
   },
   "rehab": {
@@ -10491,5 +10498,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-05T18:23:51.894Z"
+  "timestamp": "2026-12-05T18:47:26.125Z"
 }
