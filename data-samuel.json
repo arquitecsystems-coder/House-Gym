@@ -5625,6 +5625,13 @@
       "reps": "8",
       "checked": true,
       "rir": "1"
+    },
+    "M8-S4-c-Aperturas (DB)-1": {
+      "peso": "20",
+      "timestamp": "2026-12-05T19:34:16.858Z",
+      "reps": "20",
+      "checked": true,
+      "rir": "1"
     }
   },
   "rehab": {
@@ -10548,5 +10555,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-05T19:30:48.511Z"
+  "timestamp": "2026-12-05T19:34:19.864Z"
 }
