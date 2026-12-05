@@ -5611,6 +5611,13 @@
     "M8-S4-b-Curl Martillo (DB)-2": {
       "checked": true,
       "timestamp": "2026-12-05T19:20:22.694Z"
+    },
+    "M8-S4-b-Dragon Flag-1": {
+      "peso": "3",
+      "timestamp": "2026-12-05T19:24:50.017Z",
+      "reps": "10",
+      "checked": true,
+      "rir": "1"
     }
   },
   "rehab": {
@@ -10534,5 +10541,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-05T19:20:25.702Z"
+  "timestamp": "2026-12-05T19:24:53.029Z"
 }
