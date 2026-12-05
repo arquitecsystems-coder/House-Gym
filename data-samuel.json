@@ -8130,7 +8130,7 @@
             "completado": true
           }
         ],
-        "_ts": "2026-12-04T23:55:41.122Z",
+        "_ts": "2026-12-05T00:04:19.224Z",
         "hombro_correa_der": [
           {
             "valor": 50,
@@ -8145,6 +8145,24 @@
           {
             "valor": 11,
             "completado": true
+          }
+        ],
+        "heroe_una_pierna": [
+          {
+            "valor": 20,
+            "completado": true
+          },
+          {
+            "valor": null,
+            "completado": false
+          },
+          {
+            "valor": null,
+            "completado": false
+          },
+          {
+            "valor": null,
+            "completado": false
           }
         ]
       }
@@ -10386,5 +10404,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-04T23:55:44.126Z"
+  "timestamp": "2026-12-05T00:04:22.229Z"
 }
