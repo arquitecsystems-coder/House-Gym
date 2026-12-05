@@ -5653,6 +5653,10 @@
       "reps": "12",
       "checked": true,
       "rir": "1"
+    },
+    "M8-S4-c-Pullover (DB)-2": {
+      "peso": "33",
+      "timestamp": "2026-12-05T19:50:15.107Z"
     }
   },
   "rehab": {
@@ -10576,5 +10580,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-05T19:46:13.676Z"
+  "timestamp": "2026-12-05T19:50:18.116Z"
 }
