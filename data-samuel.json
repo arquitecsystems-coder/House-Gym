@@ -5656,9 +5656,10 @@
     },
     "M8-S4-c-Pullover (DB)-2": {
       "peso": "33",
-      "timestamp": "2026-12-05T19:50:39.631Z",
+      "timestamp": "2026-12-05T19:50:45.027Z",
       "reps": "7",
-      "checked": true
+      "checked": true,
+      "rir": "1"
     },
     "M8-S4-c-Pullover (DB)-3": {
       "peso": "33",
@@ -10586,5 +10587,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-05T19:50:42.706Z"
+  "timestamp": "2026-12-05T19:50:48.031Z"
 }
