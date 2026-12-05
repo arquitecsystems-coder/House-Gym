@@ -5603,6 +5603,14 @@
       "reps": "9",
       "checked": true,
       "rir": "1"
+    },
+    "M8-S4-b-Curl Martillo (DB)-1": {
+      "checked": true,
+      "timestamp": "2026-12-05T19:20:22.466Z"
+    },
+    "M8-S4-b-Curl Martillo (DB)-2": {
+      "checked": true,
+      "timestamp": "2026-12-05T19:20:22.694Z"
     }
   },
   "rehab": {
@@ -10526,5 +10534,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-05T19:20:02.574Z"
+  "timestamp": "2026-12-05T19:20:25.702Z"
 }
