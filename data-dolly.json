@@ -3109,6 +3109,11 @@
       "timestamp": "2026-12-07T10:02:57.272Z",
       "rir": "2",
       "checked": true
+    },
+    "D3-S4-mar-Isométrico arriba (doble banda)-2": {
+      "reps": "10",
+      "timestamp": "2026-12-07T10:05:51.130Z",
+      "checked": true
     }
   },
   "rehab": {
@@ -3233,5 +3238,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-07T10:03:00.279Z"
+  "timestamp": "2026-12-07T10:05:54.138Z"
 }
