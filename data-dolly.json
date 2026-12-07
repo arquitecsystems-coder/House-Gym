@@ -3091,6 +3091,12 @@
       "timestamp": "2026-12-03T10:02:39.499Z",
       "rir": "1",
       "checked": true
+    },
+    "D3-S4-mar-Dead hang-1": {
+      "reps": "35",
+      "timestamp": "2026-12-07T09:56:33.823Z",
+      "rir": "2",
+      "checked": true
     }
   },
   "rehab": {
@@ -3215,5 +3221,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-03T10:02:42.511Z"
+  "timestamp": "2026-12-07T09:56:32.069Z"
 }
