@@ -707,6 +707,14 @@
     line-height: 1; cursor: pointer; vertical-align: middle;
   }
   .info-btn.open { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .demo-btn { font-style: normal; font-size: 8px; padding-left: 1px; }
+  .demo-panel { margin: 6px 0 2px; }
+  .demo-panel img {
+    display: block; width: 100%; max-width: 360px; aspect-ratio: 3 / 2; object-fit: cover;
+    border: 1px solid var(--border); border-radius: 6px; background: var(--bg);
+  }
+  .demo-pie { display: flex; justify-content: space-between; gap: 8px; margin-top: 4px; font-size: 11px; color: var(--muted); }
+  .demo-pie a { color: var(--accent); text-decoration: none; white-space: nowrap; }
   .info-panel {
     margin: 6px 0 2px; padding: 8px 10px;
     border-left: 2px solid var(--accent);
@@ -2522,7 +2530,7 @@ const RMS_REFERENCIA = {
 const USUARIOS = {
   samuel: { mesociclos: ['M4', 'M5', 'M6', 'M7', 'M8'], tieneRehab: true,  renderTest: null, tieneEquipo: true },
   dolly:  { mesociclos: ['D1','D2','D3'], tieneRehab: false, renderTest: null },
-  nata:   { mesociclos: ['N1','N2','N3'], tieneRehab: false, renderTest: null, tieneHabitos: true },
+  nata:   { mesociclos: ['N1','N2','N3'], tieneRehab: false, renderTest: null, tieneHabitos: true, tieneDemos: true },
 };
 
 // ============================================================
@@ -3558,8 +3566,9 @@ function renderEjercicioCard(ej, meso, semana, dia) {
   return `<div class="exercise-card">
     <div class="exercise-header" onclick="toggleCard(this)">
       <div>
-        <div class="exercise-name">${ej.nombre}${ej.info ? `<button class="info-btn" onclick="event.stopPropagation();toggleInfo(this)" aria-label="Qué es este ejercicio">i</button>` : ""}</div>
+        <div class="exercise-name">${ej.nombre}${ej.info ? `<button class="info-btn" onclick="event.stopPropagation();toggleInfo(this)" aria-label="Qué es este ejercicio">i</button>` : ""}${demoHtmlBoton(ej)}</div>
         ${ej.info ? `<div class="info-panel" style="display:none">${ej.info}</div>` : ""}
+        ${demoHtmlPanel(ej)}
         <div class="exercise-meta">${ej.opcional ? "Opcional · " : ""}${MESOCICLOS[meso]?.modelo === "doble_progresion" ? CLASE_LABEL[claseEjercicio(ej)] + " · " : ""}${ej.series} series — objetivo: ${planActual}${(function(o) { return o ? ' · RIR ' + o.txt : ''; })(rirObjetivo(ej, meso, semana))}</div>
       </div>
       <div class="exercise-badge ${allChecked ? 'done' : ''}">
@@ -3574,6 +3583,79 @@ function renderEjercicioCard(ej, meso, semana, dia) {
       ${setsHtml}
     </div>
   </div>`;
+}
+
+// ── DEMOS ANIMADAS (usuarios con tieneDemos) ──
+// Fotos de free-exercise-db (dominio publico, Unlicense): 2 cuadros por ejercicio
+// (0.jpg inicio, 1.jpg final) que se alternan para simular el GIF.
+// Clave = nombre del ejercicio en minusculas y sin tildes. Un ejercicio puede fijar ej.demo.
+const DEMO_BASE = "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/";
+const DEMOS = {
+  "sentadilla trasera (barra)": "Barbell_Squat",
+  "press inclinado (barra)": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+  "curl biceps (2 mancuernas → barra)": "Dumbbell_Bicep_Curl",
+  "curl biceps (2 mancuernas)": "Dumbbell_Bicep_Curl",
+  "curl biceps (barra)": "Barbell_Curl",
+  "elevacion de piernas": "Flat_Bench_Lying_Leg_Raise",
+  "elevacion lateral (mancuerna)": "Side_Lateral_Raise",
+  "hip thrust (barra)": "Barbell_Hip_Thrust",
+  "rdl (barra)": "Romanian_Deadlift",
+  "remo pendlay (barra)": "Bent_Over_Barbell_Row",
+  "curl nordico asistido (banda)": "Natural_Glute_Ham_Raise",
+  "crunch con peso": "Weighted_Crunches",
+  "pullover (mancuerna)": "Bent-Arm_Dumbbell_Pullover",
+  "pullover (mancuerna, banco)": "Bent-Arm_Dumbbell_Pullover",
+  "press frances (barra)": "Lying_Triceps_Press",
+  "aperturas en banco (mancuerna)": "Dumbbell_Flyes",
+  "plancha (core)": "Plank",
+  "y-t banco inclinado": "Straight_Raises_on_Incline_Bench",
+  "zancada estatica (barra)": "Split_Squats",
+};
+let demoIntervalo = null;
+
+function demoClave(nombre) {
+  return String(nombre).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
+}
+function demoId(ej) {
+  if (!USUARIOS[state.currentUser]?.tieneDemos) return null;
+  return ej.demo || DEMOS[demoClave(ej.nombre)] || null;
+}
+function demoBusqueda(ej) {
+  return "https://www.google.com/search?tbm=isch&q=" + encodeURIComponent(ej.nombre.replace(/\(.*?\)/g, "") + " ejercicio gif");
+}
+function demoHtmlBoton(ej) {
+  if (!USUARIOS[state.currentUser]?.tieneDemos) return "";
+  return `<button class="info-btn demo-btn" onclick="event.stopPropagation();toggleDemo(this)" aria-label="Ver cómo se hace">▶</button>`;
+}
+function demoHtmlPanel(ej) {
+  if (!USUARIOS[state.currentUser]?.tieneDemos) return "";
+  const id = demoId(ej);
+  const img = id ? `<img alt="${ej.nombre}" data-demo="${id}">` : "";
+  const pie = id ? "Foto de referencia" : "Sin imagen guardada";
+  return `<div class="demo-panel" style="display:none" onclick="event.stopPropagation()">${img}<div class="demo-pie"><span>${pie}</span><a href="${demoBusqueda(ej)}" target="_blank" rel="noopener">Buscar GIF ↗</a></div></div>`;
+}
+function toggleDemo(btn) {
+  const panel = btn.closest(".exercise-header")?.querySelector(".demo-panel");
+  if (!panel) return;
+  const abrir = panel.style.display === "none";
+  // Un solo panel abierto a la vez: cierra los demas y su animacion
+  document.querySelectorAll(".demo-panel").forEach(p => { p.style.display = "none"; });
+  document.querySelectorAll(".demo-btn.open").forEach(b => b.classList.remove("open"));
+  clearInterval(demoIntervalo); demoIntervalo = null;
+  if (!abrir) return;
+  panel.style.display = "block";
+  btn.classList.add("open");
+  const img = panel.querySelector("img[data-demo]");
+  if (!img) return;
+  const base = DEMO_BASE + img.dataset.demo + "/";
+  let cuadro = 0;
+  img.src = base + "0.jpg";
+  new Image().src = base + "1.jpg";
+  demoIntervalo = setInterval(() => {
+    if (!document.body.contains(img)) { clearInterval(demoIntervalo); demoIntervalo = null; return; }
+    cuadro = 1 - cuadro;
+    img.src = base + cuadro + ".jpg";
+  }, 900);
 }
 
 function toggleInfo(btn) {

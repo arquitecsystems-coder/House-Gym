@@ -95,6 +95,13 @@ Headers de sección usan mayúscula solo en la primera letra ("Pesos", "Objetivo
 - Actividad y Hábitos (Nata) conservan el mapa de calor largo que crece hacia abajo; si molesta, se les puede aplicar el mismo calendario mensual.
 - Sesión diaria de ~36 min: si no se sostiene, bajar series de caderas primero (o volver a días alternos).
 
+## Demos animadas (Nata, 9 dic 2026)
+
+- Botón ▶ junto al nombre del ejercicio (al lado del "i") solo para usuarios con `tieneDemos` en `USUARIOS` (hoy, Nata). Abre una imagen que alterna dos cuadros (inicio y final) cada 0.9 s, a modo de GIF, más un enlace "Buscar GIF ↗" (búsqueda de imágenes en Google con el nombre del ejercicio).
+- Fuente: free-exercise-db (yuhonas, dominio público / Unlicense), servida desde `raw.githubusercontent.com` (el sw.js deja pasar dominios externos sin caché: sin red no hay imagen). Se eligió porque los GIF que salen en internet tienen derechos de autor y no se pueden enlazar ni copiar al repo de forma confiable.
+- Mapa `DEMOS` (nombre en minúsculas y sin tildes → id de la base); un ejercicio puede fijar `demo: "<id>"`. Ejercicio nuevo de Nata sin entrada en `DEMOS`: el panel muestra solo el enlace de búsqueda. Aproximaciones: Y-T = Straight_Raises_on_Incline_Bench, zancada estática = Split_Squats (sin barra), curl nórdico = Natural_Glute_Ham_Raise.
+- Un solo panel abierto a la vez; la animación se detiene al cerrar o al re-renderizar.
+
 ## Generador de mesociclos (implementado 30 oct 2026)
 
 - Config > Generador (solo usuarios con `tieneEquipo`): arma el M{n+1} desde los registros del último mesociclo de la lista, con los mismos días y ejercicios. Detalle completo de las reglas en `docs/app.md` (sección 4).

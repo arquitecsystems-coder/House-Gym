@@ -16,10 +16,10 @@ Este documento arranca un chat de **desarrollo de la app** Forge (PWA): funcione
 - un cambio que pide aplicar se implementa, se valida y se publica en el mismo turno.
 
 **Cómo publicar:**
-1. Desarrollar en `claude/hola-2027ss`.
+1. Desarrollar en una rama `claude/…` (la de la sesión).
 2. Merge de `origin/main-/-/-(root)`.
 3. `node --check` sobre los `<script>` extraídos, más una prueba con Playwright.
-4. Push a `main-/-/-(root)` (publica GitHub Pages) y a `claude/hola-2027ss`.
+4. Push a `main-/-/-(root)` (publica GitHub Pages) y a la rama de trabajo.
 5. El usuario actualiza con ↻ update.
 
 Actualizado al 9 dic 2026.
@@ -43,7 +43,7 @@ Actualizado al 9 dic 2026.
 
 **Deploy:**
 - GitHub Pages publica desde la rama `main-/-/-(root)`.
-- El desarrollo va en `claude/hola-2027ss`; cada cambio se fusiona y se sube a las dos.
+- El desarrollo va en una rama `claude/…`; cada cambio se fusiona y se sube a las dos.
 - **↻ update** trae el `index.html` nuevo sin reinstalar la PWA.
 
 **Validación antes de cada push:**
@@ -174,6 +174,10 @@ Ese resumen se ve en Config y viaja en `data-samuel.json`.
 - **"Reiniciar fechas"** guarda el plan anterior en `datos.historial`.
 - **`setup.ts`:** en el pull, el setup local más nuevo gana junto con sus semanales.
 
+**Demos animadas** (usuarios con `tieneDemos`, hoy Nata):
+- Botón ▶ al lado del "i": dos fotos de free-exercise-db (dominio público) que se alternan cada 0.9 s, más el enlace "Buscar GIF ↗".
+- Mapa `DEMOS` (nombre sin tildes → id) o `ej.demo`. Sin entrada, solo el enlace. Detalle en `CLAUDE.md`.
+
 **Temporizador:**
 - Descanso por clase: básico 180, ancla 150, accesorio 120 s, ajustables en Config.
 - `startTimerForKey` lee la clave `{meso}-S{w}-{día}-{nombre}-{serie}`: el día está en `parts[2]`.
@@ -215,7 +219,7 @@ Ese resumen se ve en Config y viaja en `data-samuel.json`.
    - adherencia;
    - series sin anotar;
    - RIR 0 en el RDL.
-4. Antes de cambiar código: `node --check`, una prueba con Playwright, y push a `main-/-/-(root)` y a `claude/hola-2027ss`.
+4. Antes de cambiar código: `node --check`, una prueba con Playwright, y push a `main-/-/-(root)` y a la rama de trabajo.
 5. **Preferencias del usuario:**
    - respuestas en español, en modo clínico y sin complacencia;
    - separar hecho, inferencia y supuesto;
