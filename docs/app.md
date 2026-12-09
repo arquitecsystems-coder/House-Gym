@@ -174,7 +174,7 @@ Ese resumen se ve en Config y viaja en `data-samuel.json`.
 - **"Reiniciar fechas"** guarda el plan anterior en `datos.historial`.
 - **`setup.ts`:** en el pull, el setup local más nuevo gana junto con sus semanales.
 
-**Demos animadas** (usuarios con `tieneDemos`, hoy Nata):
+**Demos animadas** (usuarios con `tieneDemos`, hoy Nata; solo en el mesociclo activo, `demoMesoActivo`):
 - Botón ▶ al lado del "i": GIF ilustrado de ExerciseDB (enlazado desde `static.exercisedb.dev`, carga al abrir), más el enlace "Buscar GIF ↗".
 - Mapa `DEMOS` (nombre sin tildes → id o lista de ids) o `ej.demo`. Sin entrada, solo el enlace. Verificar que el id tenga GIF (algunos dan 404). Detalle en `CLAUDE.md`.
 

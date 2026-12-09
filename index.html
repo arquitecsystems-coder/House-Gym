@@ -3636,9 +3636,9 @@ function renderEjercicioCard(ej, meso, semana, dia) {
   return `<div class="exercise-card">
     <div class="exercise-header" onclick="toggleCard(this)">
       <div>
-        <div class="exercise-name">${ej.nombre}${ej.info ? `<button class="info-btn" onclick="event.stopPropagation();toggleInfo(this)" aria-label="Qué es este ejercicio">i</button>` : ""}${demoHtmlBoton(ej)}</div>
+        <div class="exercise-name">${ej.nombre}${ej.info ? `<button class="info-btn" onclick="event.stopPropagation();toggleInfo(this)" aria-label="Qué es este ejercicio">i</button>` : ""}${demoHtmlBoton(ej, meso)}</div>
         ${ej.info ? `<div class="info-panel" style="display:none">${ej.info}</div>` : ""}
-        ${demoHtmlPanel(ej)}
+        ${demoHtmlPanel(ej, meso)}
         <div class="exercise-meta">${ej.opcional ? "Opcional · " : ""}${MESOCICLOS[meso]?.modelo === "doble_progresion" ? CLASE_LABEL[claseEjercicio(ej)] + " · " : ""}${ej.series} series — objetivo: ${planActual}${(function(o) { return o ? ' · RIR ' + o.txt : ''; })(rirObjetivo(ej, meso, semana))}</div>
       </div>
       <div class="exercise-badge ${allChecked ? 'done' : ''}">
@@ -3693,12 +3693,24 @@ function demoIds(ej) {
 function demoBusqueda(ej) {
   return "https://www.google.com/search?tbm=isch&q=" + encodeURIComponent(ej.nombre.replace(/\(.*?\)/g, "") + " ejercicio gif");
 }
-function demoHtmlBoton(ej) {
-  if (!USUARIOS[state.currentUser]?.tieneDemos) return "";
+// Solo en el mesociclo activo: el ultimo de la lista del usuario que mesoEstado da por activo
+// (N3 y N4 de Nata no tienen fechas y los dos dicen tipo "activo": manda el mas reciente).
+function demoMesoActivo() {
+  const lista = USUARIOS[state.currentUser]?.mesociclos || [];
+  for (let i = lista.length - 1; i >= 0; i--) {
+    if (MESOCICLOS[lista[i]] && mesoEstado(MESOCICLOS[lista[i]]) === "activo") return lista[i];
+  }
+  return null;
+}
+function demoVisible(meso) {
+  return !!USUARIOS[state.currentUser]?.tieneDemos && meso === demoMesoActivo();
+}
+function demoHtmlBoton(ej, meso) {
+  if (!demoVisible(meso)) return "";
   return `<button class="info-btn demo-btn" onclick="event.stopPropagation();toggleDemo(this)" aria-label="Ver cómo se hace">▶</button>`;
 }
-function demoHtmlPanel(ej) {
-  if (!USUARIOS[state.currentUser]?.tieneDemos) return "";
+function demoHtmlPanel(ej, meso) {
+  if (!demoVisible(meso)) return "";
   const ids = demoIds(ej);
   const gifs = ids.length ? `<div class="demo-gifs">${ids.map(id => `<img alt="${ej.nombre}" data-src="${DEMO_BASE + id}.gif">`).join("")}</div>` : "";
   const pie = ids.length ? "" : "Sin GIF guardado";
