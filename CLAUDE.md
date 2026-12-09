@@ -1,6 +1,9 @@
 # Forge — Contexto del proyecto
 
-**Documento completo (entrenamiento + app, decisiones y por qué): `docs/forge-paper.md`. Leerlo al abrir una conversación nueva.**
+**Al abrir un chat nuevo, según el tema:**
+- **Entrenamiento** (macrociclo, revisión de sesiones, movilidad, Cut): leer `docs/entrenamiento.md`. En ese chat NO se cambia el código de la app; los cambios se anotan como pendientes para el chat de la app.
+- **Cambios en la app:** leer `docs/app.md`. El porqué de las reglas de entrenamiento está en `docs/entrenamiento.md`.
+- Este archivo es la referencia técnica rápida para los dos.
 
 App de tracking personal: entrenamiento (mesociclos), rehabilitación de tobillo, y cutting phase (composición corporal). PWA instalada en iPhone y PC, hosteada en GitHub Pages.
 
@@ -93,7 +96,7 @@ Headers de sección usan mayúscula solo en la primera letra ("Pesos", "Objetivo
 
 ## Generador de mesociclos (implementado 30 oct 2026)
 
-- Config > Generador (solo usuarios con `tieneEquipo`): arma el M{n+1} desde los registros del último mesociclo de la lista, con los mismos días y ejercicios. Detalle completo de las reglas en `docs/forge-paper.md` (Parte II, sección 4).
+- Config > Generador (solo usuarios con `tieneEquipo`): arma el M{n+1} desde los registros del último mesociclo de la lista, con los mismos días y ejercicios. Detalle completo de las reglas en `docs/app.md` (sección 4).
 - Se guarda como DATOS: localStorage `mesos-generados` y clave `mesociclos` de `data-{usuario}.json`. `registrarMesosGenerados()` los suma a `MESOCICLOS` al abrir la app y tras cada pull. El merge es por `generado.ts`; borrar deja una lápida `{borrado: true}` para que el pull no lo resucite. Del M1 al M8 siguen en código.
 - Cada mesociclo generado guarda `generado = {desde, fecha, ts, resumen[], avisos[], adherencia}`. Es lo que Claude revisa en una conversación nueva.
 - No cambia ejercicios ni volumen (criterio humano). Estancamiento de 2 bloques → aviso.
