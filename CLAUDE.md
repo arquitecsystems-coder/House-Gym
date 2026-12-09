@@ -1,8 +1,9 @@
 # Forge — Contexto del proyecto
 
 **Al abrir un chat nuevo, según el tema:**
-- **Entrenamiento** (macrociclo, revisión de sesiones, movilidad, Cut): leer `docs/entrenamiento.md`. En ese chat NO se cambia el código de la app; los cambios se anotan como pendientes para el chat de la app.
-- **Cambios en la app:** leer `docs/app.md`. El porqué de las reglas de entrenamiento está en `docs/entrenamiento.md`.
+- **Entrenamiento** (macrociclo, revisión de sesiones, movilidad, Cut): leer `docs/entrenamiento.md`. Ahí SÍ se toca el código cuando el motivo es el entrenamiento: ajustar el plan o un mesociclo, editar lo que generó la app, arreglar algo que bloquea entrenar (generador, sugerencias, registro). Las funciones nuevas o los cambios de producto (pantallas, diseño, usuarios, sync) van al chat de la app.
+- **Desarrollo de la app:** leer `docs/app.md`. El porqué de las reglas de entrenamiento está en `docs/entrenamiento.md`.
+- En los dos, para publicar: los pasos de `docs/app.md`, y actualizar el documento y este archivo con el cambio y su porqué.
 - Este archivo es la referencia técnica rápida para los dos.
 
 App de tracking personal: entrenamiento (mesociclos), rehabilitación de tobillo, y cutting phase (composición corporal). PWA instalada en iPhone y PC, hosteada en GitHub Pages.

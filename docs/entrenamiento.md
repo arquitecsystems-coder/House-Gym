@@ -2,7 +2,31 @@
 
 Este documento arranca un chat **solo de entrenamiento**: macrociclo, revisión de sesiones y bloques, movilidad y composición corporal.
 
-**En este chat no se cambia el código de la app.** Si hace falta un cambio, se anota como pendiente para el chat de la app (`docs/app.md`). La app sí se puede **leer**: datos, reglas y lo que generó (sección 11).
+## 0. Al abrir este chat
+
+**Primer mensaje sugerido:** "Lee `docs/entrenamiento.md` y dime cómo voy."
+
+**Qué hace Claude al empezar, antes de responder:**
+1. Leer este documento y `CLAUDE.md`.
+2. Bajar los datos actuales (sección 11) y ubicar en qué mesociclo, semana y día va el usuario.
+3. Revisar los pendientes (sección 10) y lo registrado desde la última actualización de este documento:
+   - sesiones hechas;
+   - series sin peso o sin RIR;
+   - fallos;
+   - días que faltaron.
+4. Responder con el estado y lo que toca. Si algo de este documento quedó desactualizado, corregirlo al final del chat.
+
+**Qué cambios se hacen en este chat y cuáles no:**
+
+| Tipo de cambio | ¿Aquí? | Ejemplos |
+|---|---|---|
+| **Del plan de entrenamiento** | **Sí** | Ajustar un mesociclo (ejercicios, series, rangos, arranques), corregir o editar el M{n} que generó la app, cambiar una regla de progresión porque no funciona para el usuario |
+| **Arreglos que bloquean el entrenamiento** | **Sí** | El generador falla o propone algo absurdo, una sugerencia de peso sale mal, un ejercicio no se registra o no se muestra |
+| **Funciones nuevas o cambios de la app como producto** | **No: van al chat de la app** (`docs/app.md`) | Una pantalla o módulo nuevo, cambiar cómo se ven los usuarios, el diseño, el sync, el multiusuario |
+
+**Cuando aquí se toca el código:** se siguen los pasos de publicación de `docs/app.md` (validar, probar y publicar). Además se actualizan este documento y `CLAUDE.md` con el cambio y su porqué. Si la duda es "¿esto es entrenamiento o producto?", decide el motivo: si nace de cómo entrena el usuario, va aquí.
+
+**Leer la app** (datos, reglas y lo que generó) está en la sección 11.
 
 Convenciones: **Hecho** = medido o registrado. **Inferencia** = conclusión razonada a partir de los hechos. **Supuesto** = valor elegido para avanzar, que se corrige con el primer registro.
 
@@ -460,7 +484,7 @@ En la app es el módulo "movilidad"; internamente se llama "rehab".
 5. **Cut:** pliegues y fotos una vez al mes, siempre en las mismas condiciones. Un DEXA opcional para calibrar.
 6. **Movilidad:** retomar la sesión diaria y medir el tobillo, el straddle y los splits.
 
-## 11. Cómo funciona la app (para leer y revisar, sin tocar código)
+## 11. Cómo funciona la app (para leer y revisar)
 
 **Archivos:**
 - La app es `index.html`, en el repo `arquitecsystems-coder/House-Gym`.

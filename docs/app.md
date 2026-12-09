@@ -1,6 +1,10 @@
 # Forge · Desarrollo de la app
 
-Este documento arranca un chat **solo de cambios en la app** Forge (PWA). Aquí se describe cómo está construida y cómo se trabaja en ella.
+Este documento arranca un chat de **desarrollo de la app** Forge (PWA): funciones nuevas, pantallas, diseño, usuarios, sync o la estructura de los datos. Aquí se describe cómo está construida y cómo se trabaja en ella.
+
+**Primer mensaje sugerido:** "Lee `docs/app.md`. Quiero…".
+
+**Los ajustes del plan de entrenamiento y los arreglos que bloquean el entrenamiento** (el generador falla, una sugerencia sale mal) se pueden hacer también desde el chat de entrenamiento. Ver `docs/entrenamiento.md`, sección 0.
 
 **El porqué de las reglas de entrenamiento** y el contexto del usuario están en `docs/entrenamiento.md`. Se consultan, pero no se rediscuten aquí.
 
