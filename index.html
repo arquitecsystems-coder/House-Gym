@@ -275,9 +275,10 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    cursor: pointer;
-    user-select: none;
+    gap: 10px;
   }
+  .exercise-header > div:first-child { flex: 1; min-width: 0; }
+  .exercise-lado { display: flex; flex-direction: column; align-items: center; gap: 4px; flex-shrink: 0; align-self: flex-start; }
 
   .exercise-name {
     font-weight: 600;
@@ -707,7 +708,11 @@
     line-height: 1; cursor: pointer; vertical-align: middle;
   }
   .info-btn.open { background: var(--accent); border-color: var(--accent); color: #fff; }
-  .demo-btn { font-style: normal; font-size: 8px; padding-left: 1px; }
+  .demo-btn {
+    width: 40px; height: 40px; margin: 0; padding: 0 0 0 3px;
+    font-style: normal; font-size: 16px;
+    border-color: var(--accent); color: var(--accent);
+  }
   .demo-panel { margin: 6px 0 2px; }
   .demo-gifs { display: flex; gap: 6px; flex-wrap: wrap; }
   .demo-gifs img {
@@ -3634,16 +3639,16 @@ function renderEjercicioCard(ej, meso, semana, dia) {
   setsHtml += `</div>`;
 
   return `<div class="exercise-card">
-    <div class="exercise-header" onclick="toggleCard(this)">
+    <div class="exercise-header">
       <div>
-        <div class="exercise-name">${ej.nombre}${ej.info ? `<button class="info-btn" onclick="event.stopPropagation();toggleInfo(this)" aria-label="Qué es este ejercicio">i</button>` : ""}${demoHtmlBoton(ej, meso)}</div>
+        <div class="exercise-name">${ej.nombre}${ej.info ? `<button class="info-btn" onclick="event.stopPropagation();toggleInfo(this)" aria-label="Qué es este ejercicio">i</button>` : ""}</div>
         ${ej.info ? `<div class="info-panel" style="display:none">${ej.info}</div>` : ""}
         ${demoHtmlPanel(ej, meso)}
         <div class="exercise-meta">${ej.opcional ? "Opcional · " : ""}${MESOCICLOS[meso]?.modelo === "doble_progresion" ? CLASE_LABEL[claseEjercicio(ej)] + " · " : ""}${ej.series} series — objetivo: ${planActual}${(function(o) { return o ? ' · RIR ' + o.txt : ''; })(rirObjetivo(ej, meso, semana))}</div>
       </div>
-      <div class="exercise-badge ${allChecked ? 'done' : ''}">
-        ${allChecked ? "✓ hecho" : (ej.series+"s")}
-      </div>
+      ${demoVisible(meso)
+        ? `<div class="exercise-lado">${demoHtmlBoton(ej, meso)}${allChecked ? `<div class="exercise-badge done">✓ hecho</div>` : ""}</div>`
+        : `<div class="exercise-badge ${allChecked ? 'done' : ''}">${allChecked ? "✓ hecho" : (ej.series + "s")}</div>`}
     </div>
     <div class="plan-weeks">${weeksHtml}</div>
     <div class="exercise-body">
@@ -3736,14 +3741,6 @@ function toggleInfo(btn) {
   const hidden = panel.style.display === "none";
   panel.style.display = hidden ? "block" : "none";
   btn.classList.toggle("open", hidden);
-}
-
-function toggleCard(header) {
-  const weeks = header.nextElementSibling;
-  const body = weeks.nextElementSibling;
-  const hidden = body.style.display === "none";
-  weeks.style.display = hidden ? "" : "none";
-  body.style.display = hidden ? "" : "none";
 }
 
 // ── RMs VIEW ──
