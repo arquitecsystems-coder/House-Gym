@@ -3153,7 +3153,9 @@
     },
     "D3-S3-sab-Flexión inclinada (mesa) + negativas en banco-1": {
       "reps": "9",
-      "timestamp": "2026-12-09T03:08:40.041Z"
+      "timestamp": "2026-12-09T03:09:55.256Z",
+      "rir": "1",
+      "checked": true
     }
   },
   "rehab": {
@@ -3278,5 +3280,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-09T03:08:43.093Z"
+  "timestamp": "2026-12-09T03:09:58.273Z"
 }
