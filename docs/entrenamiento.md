@@ -7,6 +7,10 @@ Este documento arranca un chat **solo de entrenamiento**: macrociclo, revisión 
 **Primer mensaje sugerido:** "Lee `docs/entrenamiento.md` y dime cómo voy."
 
 **Dónde abrirlo:** en una sesión de **Claude Code** (claude.ai/code o la terminal) con el repo `arquitecsystems-coder/House-Gym`. Ahí `CLAUDE.md` se carga solo, y se pueden leer los datos y el código.
+- **En un chat normal de claude.ai con GitHub conectado:** sirve para **revisar y decidir** si se agregan este documento, `CLAUDE.md` y `data-samuel.json`.
+  - `CLAUDE.md` no se carga solo: hay que agregarlo.
+  - Los datos son una foto del momento en que se sincronizaron: hay que volver a sincronizar para ver lo último.
+  - Para editar mesociclos o arreglar la app hace falta Claude Code, porque ahí se puede probar antes de publicar.
 - **Si este documento llegó pegado o adjunto a un chat sin el repo:** Claude no tiene acceso a los datos actualizados ni a la app. Tiene que decirlo, trabajar solo con lo que el usuario le dé, y no suponer registros que no ve.
 
 **Qué hace Claude al empezar, antes de responder:**
