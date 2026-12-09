@@ -95,18 +95,18 @@ Headers de sección usan mayúscula solo en la primera letra ("Pesos", "Objetivo
 - Actividad y Hábitos (Nata) conservan el mapa de calor largo que crece hacia abajo; si molesta, se les puede aplicar el mismo calendario mensual.
 - Sesión diaria de ~36 min: si no se sostiene, bajar series de caderas primero (o volver a días alternos).
 
-## Demos animadas (Nata, 9 dic 2026)
+## Demos animadas (9 dic 2026; empezó en Nata, desde el mismo día para todos)
 
-- Botón ▶ grande (40 px) a la derecha de la tarjeta, en el lugar del contador de series ("4s" = 4 SERIES, no segundos; era redundante con "4 series" de la línea de abajo), solo para usuarios con `tieneDemos` en `USUARIOS` (hoy, Nata). Y solo en el mesociclo ACTIVO (`demoMesoActivo`: el último de la lista del usuario con `mesoEstado` "activo"; hoy N4). Decisión del usuario del 9 dic: en los bloques pasados no se muestra. N3 y N4 no tienen `fechas` y los dos dicen `tipo: "activo"`, por eso manda el más reciente de la lista. Abre el GIF ilustrado del ejercicio (figura 3D con el músculo marcado, el estilo que pidió el usuario; NO fotos) y un enlace "Buscar GIF ↗" (búsqueda de imágenes en Google).
-- Fuente: ExerciseDB, API pública `oss.exercisedb.dev`; los GIF se ENLAZAN desde `static.exercisedb.dev/media/{id}.gif` (no se copian al repo: son de ExerciseDB). El GIF se carga solo al abrir el panel. El sw.js deja pasar dominios externos sin caché: sin red no hay GIF.
-- Mapa `DEMOS` (nombre en minúsculas y sin tildes → id o lista de ids; Y-T muestra dos GIF). Un ejercicio puede fijar `demo`. Sin entrada, el panel muestra solo el enlace. Hoy sin GIF: curl nórdico asistido (N3) y curl femoral deslizante (N4); no hay uno fiel en la base.
-- Ojo al agregar ids: varios ids de la API dan 404 en el GIF (p. ej. el RDL con barra `o6LqKKP`). Verificar que la URL devuelva un GIF antes de usarlo. Aproximaciones: RDL = straight-leg deadlift con barra, aperturas = versión inclinada, plancha = la de la base (con disco).
-- Primero se probaron fotos de free-exercise-db (dominio público) alternando dos cuadros; el usuario las rechazó: quiere los GIF.
+- Botón ▶ grande (40 px) a la derecha de cada tarjeta, para TODOS los usuarios, solo en su mesociclo ACTIVO (`demoVisible` / `demoMesoActivo`: el último de la lista del usuario con `mesoEstado` "activo"; hoy M8, D3, N4). En bloques pasados no sale. N3 y N4 no tienen `fechas` y los dos dicen `tipo: "activo"`, por eso manda el más reciente. Abre el GIF ilustrado (figura 3D con el músculo marcado; NO fotos: el usuario las rechazó) y un enlace "Buscar GIF ↗" (Google imágenes).
+- Fuente: ExerciseDB, API pública `oss.exercisedb.dev`; los GIF se ENLAZAN desde `static.exercisedb.dev/media/{id}.gif` (no se copian al repo). Cada GIF pesa ~60-120 KB y se descarga solo al abrir el panel. El sw.js deja pasar dominios externos sin caché: sin red no hay GIF.
+- Mapa `DEMOS` (nombre en minúsculas y sin tildes → id o lista de ids; Y-T muestra dos GIF). Un ejercicio puede fijar `demo`. Sin entrada: solo el enlace. Hoy sin GIF (no hay uno fiel en la base): Dragon Flag, Curl Nórdico Asistido, Nórdico Inverso, Dead hang, Curl Femoral Deslizante. Mesociclo nuevo con ejercicios nuevos: agregar sus ids a `DEMOS`.
+- Ojo al agregar ids: varios dan 404 en el GIF (p. ej. RDL con barra `o6LqKKP`, assisted pull-up `5ipN0iE`). Verificar que la URL devuelva un GIF. Aproximaciones: RDL = straight-leg deadlift con barra; aperturas = versión inclinada; plancha = con disco; isométrico arriba y dominadas asistidas = band assisted pull-up; lateral inclinado contra pared = lateral normal.
 
-## Tarjetas de ejercicio sin plegar (9 dic 2026)
+## Tarjeta de ejercicio (9 dic 2026)
 
-- Se quitó `toggleCard`: tocar el encabezado de la tarjeta ya NO la recoge (para todos los usuarios). Decisión del usuario: al ir a tocar un botón se plegaba por error y plegar no servía para nada. No reintroducir.
-- Los demás usuarios conservan el contador de series ("4s") / "✓ hecho" a la derecha; con demos, "✓ hecho" sale debajo del botón ▶.
+- No se pliegan: se quitó `toggleCard` (al ir a tocar un botón se plegaba por error y plegar no servía). No reintroducir.
+- Se quitó el contador "4s" de la derecha (eran 4 SERIES, no segundos; repetía "4 series" de la línea de abajo). A la derecha: botón ▶ y, con todas las series marcadas, "✓ hecho".
+- El RIR de la sesión va en una pastilla verde al lado del nombre (`rirPillHtml`), no en gris en la línea de abajo. Sale de `rirObjetivo` (mesos con `rirObjetivo: true`, hoy solo el M8) o, en el RDL por RIR, de `prog.rirPlan`. En el pico de los lineales no hay pastilla (es test). Los mesos de Dolly y Nata no tienen RIR objetivo salvo el RDL de N3/N4.
 
 ## Generador de mesociclos (implementado 30 oct 2026)
 

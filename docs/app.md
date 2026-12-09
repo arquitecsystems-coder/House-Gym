@@ -174,11 +174,11 @@ Ese resumen se ve en Config y viaja en `data-samuel.json`.
 - **"Reiniciar fechas"** guarda el plan anterior en `datos.historial`.
 - **`setup.ts`:** en el pull, el setup local más nuevo gana junto con sus semanales.
 
-**Demos animadas** (usuarios con `tieneDemos`, hoy Nata; solo en el mesociclo activo, `demoMesoActivo`):
-- Botón ▶ grande a la derecha de la tarjeta (reemplaza el contador de series "4s"): GIF ilustrado de ExerciseDB (enlazado desde `static.exercisedb.dev`, carga al abrir), más el enlace "Buscar GIF ↗".
+**Demos animadas** (todos los usuarios, solo en su mesociclo activo, `demoVisible`):
+- Botón ▶ grande a la derecha de la tarjeta: GIF ilustrado de ExerciseDB (enlazado desde `static.exercisedb.dev`, carga al abrir), más el enlace "Buscar GIF ↗".
 - Mapa `DEMOS` (nombre sin tildes → id o lista de ids) o `ej.demo`. Sin entrada, solo el enlace. Verificar que el id tenga GIF (algunos dan 404). Detalle en `CLAUDE.md`.
 
-**Tarjetas de ejercicio:** no se pliegan al tocarlas (se quitó `toggleCard` el 9 dic; se plegaban por error).
+**Tarjetas de ejercicio:** no se pliegan (se quitó `toggleCard`); sin el contador "4s" (eran series y repetía la línea de abajo); el RIR de la sesión va en una pastilla al lado del nombre (`rirPillHtml`).
 
 **Temporizador:**
 - Descanso por clase: básico 180, ancla 150, accesorio 120 s, ajustables en Config.

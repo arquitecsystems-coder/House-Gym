@@ -278,6 +278,11 @@
     gap: 10px;
   }
   .exercise-header > div:first-child { flex: 1; min-width: 0; }
+  .rir-pill {
+    display: inline-block; margin-left: 7px; padding: 1px 7px; vertical-align: middle;
+    border: 1px solid var(--accent); border-radius: 10px; color: var(--accent);
+    font-family: var(--font-mono); font-size: 11px; font-weight: 600; white-space: nowrap;
+  }
   .exercise-lado { display: flex; flex-direction: column; align-items: center; gap: 4px; flex-shrink: 0; align-self: flex-start; }
 
   .exercise-name {
@@ -2605,7 +2610,7 @@ const RMS_REFERENCIA = {
 const USUARIOS = {
   samuel: { mesociclos: ['M4', 'M5', 'M6', 'M7', 'M8'], tieneRehab: true,  renderTest: null, tieneEquipo: true },
   dolly:  { mesociclos: ['D1','D2','D3'], tieneRehab: false, renderTest: null },
-  nata:   { mesociclos: ['N1','N2','N3','N4'], tieneRehab: false, renderTest: null, tieneHabitos: true, tieneDemos: true },
+  nata:   { mesociclos: ['N1','N2','N3','N4'], tieneRehab: false, renderTest: null, tieneHabitos: true },
 };
 
 // ============================================================
@@ -3641,14 +3646,12 @@ function renderEjercicioCard(ej, meso, semana, dia) {
   return `<div class="exercise-card">
     <div class="exercise-header">
       <div>
-        <div class="exercise-name">${ej.nombre}${ej.info ? `<button class="info-btn" onclick="event.stopPropagation();toggleInfo(this)" aria-label="Qué es este ejercicio">i</button>` : ""}</div>
+        <div class="exercise-name">${ej.nombre}${ej.info ? `<button class="info-btn" onclick="event.stopPropagation();toggleInfo(this)" aria-label="Qué es este ejercicio">i</button>` : ""}${rirPillHtml(ej, meso, semana)}</div>
         ${ej.info ? `<div class="info-panel" style="display:none">${ej.info}</div>` : ""}
         ${demoHtmlPanel(ej, meso)}
-        <div class="exercise-meta">${ej.opcional ? "Opcional · " : ""}${MESOCICLOS[meso]?.modelo === "doble_progresion" ? CLASE_LABEL[claseEjercicio(ej)] + " · " : ""}${ej.series} series — objetivo: ${planActual}${(function(o) { return o ? ' · RIR ' + o.txt : ''; })(rirObjetivo(ej, meso, semana))}</div>
+        <div class="exercise-meta">${ej.opcional ? "Opcional · " : ""}${MESOCICLOS[meso]?.modelo === "doble_progresion" ? CLASE_LABEL[claseEjercicio(ej)] + " · " : ""}${ej.series} series — objetivo: ${planActual}</div>
       </div>
-      ${demoVisible(meso)
-        ? `<div class="exercise-lado">${demoHtmlBoton(ej, meso)}${allChecked ? `<div class="exercise-badge done">✓ hecho</div>` : ""}</div>`
-        : `<div class="exercise-badge ${allChecked ? 'done' : ''}">${allChecked ? "✓ hecho" : (ej.series + "s")}</div>`}
+      <div class="exercise-lado">${demoHtmlBoton(ej, meso)}${allChecked ? `<div class="exercise-badge done">✓ hecho</div>` : ""}</div>
     </div>
     <div class="plan-weeks">${weeksHtml}</div>
     <div class="exercise-body">
@@ -3660,7 +3663,20 @@ function renderEjercicioCard(ej, meso, semana, dia) {
   </div>`;
 }
 
-// ── DEMOS ANIMADAS (usuarios con tieneDemos) ──
+// RIR de la sesion al lado del nombre (antes iba en gris en la linea de abajo).
+// rirObjetivo cubre los mesos con rirObjetivo: true; el RDL por RIR trae el suyo en prog.rirPlan.
+function rirPillHtml(ej, meso, semana) {
+  const o = rirObjetivo(ej, meso, semana);
+  let txt = o ? o.txt : null;
+  if (!txt && ej.prog?.tipo === "rir" && Array.isArray(ej.prog.rirPlan)) {
+    const v = ej.prog.rirPlan[semana - 1];
+    if (v != null) txt = String(v);
+  }
+  if (!txt) return "";
+  return `<span class="rir-pill">RIR ${txt.replace(", última al fallo", " · última al fallo")}</span>`;
+}
+
+// ── DEMOS ANIMADAS (todos los usuarios, solo en su mesociclo activo) ──
 // GIF ilustrados de ExerciseDB (API publica oss.exercisedb.dev; se enlazan, no se copian al repo).
 // Clave = nombre del ejercicio en minusculas y sin tildes; valor = id o lista de ids (Y-T = dos GIF).
 // Un ejercicio puede fijar ej.demo. Sin entrada: solo el enlace de busqueda.
@@ -3686,6 +3702,39 @@ const DEMOS = {
   "y-t banco inclinado": ["PbzNu7c", "jgbvVJ0"],
   "zancada estatica (barra)": "HBYyX94",
   "zancada (barra)": "t8iSghb",
+  // Samuel (M8)
+  "press banca (barra)": "EIeI8Vf",
+  "press banca respaldo (barra)": "EIeI8Vf",
+  "press banca pausada (barra)": "EIeI8Vf",
+  "press inclinado (db)": "ns0SIbU",
+  "sentadilla (barra + cuna)": "qXTaZnJ",
+  "rdl sin flexion de rodilla (barra)": "hrVQWvE",
+  "elevacion lateral (db)": "DsgkuIt",
+  "curl martillo (db)": "2NpxjC1",
+  "elevacion de talon a una pierna (db)": "1kB3Wmk",
+  "remo unilateral (db)": "C0MA9bC",
+  "aperturas (db)": "ESOd5Pl",
+  "pullover (db)": "9XjtHvS",
+  "bulgara (db)": "qx4fgX7",
+  "copa a una mano (db)": "BCUR88E",
+  "crunch abdominal": "TFqbd8t",
+  // Dolly (D3)
+  "isometrico arriba (doble banda)": "r1XNRYB",
+  "isometrico arriba (banda gruesa)": "r1XNRYB",
+  "retracciones escapulares colgada": "uTBt1HV",
+  "dominada asistida (doble banda)": "r1XNRYB",
+  "dominada asistida (practica)": "r1XNRYB",
+  "flexion inclinada (mesa) + negativas en banco": "B1EVP9F",
+  "flexion inclinada (banco)": "B1EVP9F",
+  "zancada inversa con mancuerna": "SSsBDwB",
+  "curl biceps con mancuerna": "NbVPDMW",
+  "lateral inclinado contra pared": "DsgkuIt",
+  "remo unilateral con mancuerna": "C0MA9bC",
+  "rdl unilateral con apoyo": "daBmy1Y",
+  "sentadilla goblet con banco": "yn8yg1r",
+  "sentadilla goblet": "yn8yg1r",
+  "negativas de fondo (banco)": "9WTm7dq",
+  "press inclinado mancuerna (unilateral)": "rDAiRf9",
 };
 
 function demoClave(nombre) {
@@ -3708,7 +3757,7 @@ function demoMesoActivo() {
   return null;
 }
 function demoVisible(meso) {
-  return !!USUARIOS[state.currentUser]?.tieneDemos && meso === demoMesoActivo();
+  return meso === demoMesoActivo();
 }
 function demoHtmlBoton(ej, meso) {
   if (!demoVisible(meso)) return "";
