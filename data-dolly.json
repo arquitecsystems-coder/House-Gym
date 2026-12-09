@@ -3176,8 +3176,8 @@
       "checked": true
     },
     "D3-S3-sab-Zancada inversa con mancuerna-1": {
-      "reps": "10",
-      "timestamp": "2026-12-09T10:05:50.130Z",
+      "reps": "10.10",
+      "timestamp": "2026-12-09T10:10:31.461Z",
       "rir": "3",
       "checked": true
     },
@@ -3310,5 +3310,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-09T10:09:37.612Z"
+  "timestamp": "2026-12-09T10:10:34.481Z"
 }
