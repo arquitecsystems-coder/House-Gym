@@ -709,10 +709,12 @@
   .info-btn.open { background: var(--accent); border-color: var(--accent); color: #fff; }
   .demo-btn { font-style: normal; font-size: 8px; padding-left: 1px; }
   .demo-panel { margin: 6px 0 2px; }
-  .demo-panel img {
-    display: block; width: 100%; max-width: 360px; aspect-ratio: 3 / 2; object-fit: cover;
-    border: 1px solid var(--border); border-radius: 6px; background: var(--bg);
+  .demo-gifs { display: flex; gap: 6px; flex-wrap: wrap; }
+  .demo-gifs img {
+    display: block; width: 180px; max-width: calc(50% - 3px); aspect-ratio: 1; flex: 0 1 auto;
+    border: 1px solid var(--border); border-radius: 6px; background: #fff;
   }
+  .demo-gifs img:only-child { width: 220px; max-width: 100%; }
   .demo-pie { display: flex; justify-content: space-between; gap: 8px; margin-top: 4px; font-size: 11px; color: var(--muted); }
   .demo-pie a { color: var(--accent); text-decoration: none; white-space: nowrap; }
   .info-panel {
@@ -3654,39 +3656,39 @@ function renderEjercicioCard(ej, meso, semana, dia) {
 }
 
 // ── DEMOS ANIMADAS (usuarios con tieneDemos) ──
-// Fotos de free-exercise-db (dominio publico, Unlicense): 2 cuadros por ejercicio
-// (0.jpg inicio, 1.jpg final) que se alternan para simular el GIF.
-// Clave = nombre del ejercicio en minusculas y sin tildes. Un ejercicio puede fijar ej.demo.
-const DEMO_BASE = "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/";
+// GIF ilustrados de ExerciseDB (API publica oss.exercisedb.dev; se enlazan, no se copian al repo).
+// Clave = nombre del ejercicio en minusculas y sin tildes; valor = id o lista de ids (Y-T = dos GIF).
+// Un ejercicio puede fijar ej.demo. Sin entrada: solo el enlace de busqueda.
+// Ojo: no todos los ids de la API tienen GIF (algunos dan 404); verificar antes de agregar uno.
+const DEMO_BASE = "https://static.exercisedb.dev/media/";
 const DEMOS = {
-  "sentadilla trasera (barra)": "Barbell_Squat",
-  "press inclinado (barra)": "Barbell_Incline_Bench_Press_-_Medium_Grip",
-  "curl biceps (2 mancuernas → barra)": "Dumbbell_Bicep_Curl",
-  "curl biceps (2 mancuernas)": "Dumbbell_Bicep_Curl",
-  "curl biceps (barra)": "Barbell_Curl",
-  "elevacion de piernas": "Flat_Bench_Lying_Leg_Raise",
-  "elevacion lateral (mancuerna)": "Side_Lateral_Raise",
-  "hip thrust (barra)": "Barbell_Hip_Thrust",
-  "rdl (barra)": "Romanian_Deadlift",
-  "remo pendlay (barra)": "Bent_Over_Barbell_Row",
-  "curl nordico asistido (banda)": "Natural_Glute_Ham_Raise",
-  "crunch con peso": "Weighted_Crunches",
-  "pullover (mancuerna)": "Bent-Arm_Dumbbell_Pullover",
-  "pullover (mancuerna, banco)": "Bent-Arm_Dumbbell_Pullover",
-  "press frances (barra)": "Lying_Triceps_Press",
-  "aperturas en banco (mancuerna)": "Dumbbell_Flyes",
-  "plancha (core)": "Plank",
-  "y-t banco inclinado": "Straight_Raises_on_Incline_Bench",
-  "zancada estatica (barra)": "Split_Squats",
+  "sentadilla trasera (barra)": "qXTaZnJ",
+  "press inclinado (barra)": "3TZduzM",
+  "curl biceps (2 mancuernas → barra)": "NbVPDMW",
+  "curl biceps (2 mancuernas)": "NbVPDMW",
+  "curl biceps (barra)": "25GPyDY",
+  "elevacion de piernas": "WhuFnR7",
+  "elevacion lateral (mancuerna)": "DsgkuIt",
+  "hip thrust (barra)": "qg2PGl6",
+  "rdl (barra)": "hrVQWvE",
+  "remo pendlay (barra)": "r0z6xzQ",
+  "crunch con peso": "s8nrDXF",
+  "pullover (mancuerna)": "9XjtHvS",
+  "pullover (mancuerna, banco)": "9XjtHvS",
+  "press frances (barra)": "h8LFzo9",
+  "aperturas en banco (mancuerna)": "ESOd5Pl",
+  "plancha (core)": "VBAWRPG",
+  "y-t banco inclinado": ["PbzNu7c", "jgbvVJ0"],
+  "zancada estatica (barra)": "HBYyX94",
+  "zancada (barra)": "t8iSghb",
 };
-let demoIntervalo = null;
 
 function demoClave(nombre) {
   return String(nombre).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
 }
-function demoId(ej) {
-  if (!USUARIOS[state.currentUser]?.tieneDemos) return null;
-  return ej.demo || DEMOS[demoClave(ej.nombre)] || null;
+function demoIds(ej) {
+  const v = ej.demo || DEMOS[demoClave(ej.nombre)];
+  return !v ? [] : Array.isArray(v) ? v : [v];
 }
 function demoBusqueda(ej) {
   return "https://www.google.com/search?tbm=isch&q=" + encodeURIComponent(ej.nombre.replace(/\(.*?\)/g, "") + " ejercicio gif");
@@ -3697,33 +3699,23 @@ function demoHtmlBoton(ej) {
 }
 function demoHtmlPanel(ej) {
   if (!USUARIOS[state.currentUser]?.tieneDemos) return "";
-  const id = demoId(ej);
-  const img = id ? `<img alt="${ej.nombre}" data-demo="${id}">` : "";
-  const pie = id ? "Foto de referencia" : "Sin imagen guardada";
-  return `<div class="demo-panel" style="display:none" onclick="event.stopPropagation()">${img}<div class="demo-pie"><span>${pie}</span><a href="${demoBusqueda(ej)}" target="_blank" rel="noopener">Buscar GIF ↗</a></div></div>`;
+  const ids = demoIds(ej);
+  const gifs = ids.length ? `<div class="demo-gifs">${ids.map(id => `<img alt="${ej.nombre}" data-src="${DEMO_BASE + id}.gif">`).join("")}</div>` : "";
+  const pie = ids.length ? "" : "Sin GIF guardado";
+  return `<div class="demo-panel" style="display:none" onclick="event.stopPropagation()">${gifs}<div class="demo-pie"><span>${pie}</span><a href="${demoBusqueda(ej)}" target="_blank" rel="noopener">Buscar GIF ↗</a></div></div>`;
 }
 function toggleDemo(btn) {
   const panel = btn.closest(".exercise-header")?.querySelector(".demo-panel");
   if (!panel) return;
   const abrir = panel.style.display === "none";
-  // Un solo panel abierto a la vez: cierra los demas y su animacion
+  // Un solo panel abierto a la vez
   document.querySelectorAll(".demo-panel").forEach(p => { p.style.display = "none"; });
   document.querySelectorAll(".demo-btn.open").forEach(b => b.classList.remove("open"));
-  clearInterval(demoIntervalo); demoIntervalo = null;
   if (!abrir) return;
   panel.style.display = "block";
   btn.classList.add("open");
-  const img = panel.querySelector("img[data-demo]");
-  if (!img) return;
-  const base = DEMO_BASE + img.dataset.demo + "/";
-  let cuadro = 0;
-  img.src = base + "0.jpg";
-  new Image().src = base + "1.jpg";
-  demoIntervalo = setInterval(() => {
-    if (!document.body.contains(img)) { clearInterval(demoIntervalo); demoIntervalo = null; return; }
-    cuadro = 1 - cuadro;
-    img.src = base + cuadro + ".jpg";
-  }, 900);
+  // El GIF se carga solo al abrir (no gasta datos al renderizar la sesion)
+  panel.querySelectorAll("img[data-src]").forEach(img => { if (!img.src) img.src = img.dataset.src; });
 }
 
 function toggleInfo(btn) {

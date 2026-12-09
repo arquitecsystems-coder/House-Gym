@@ -97,10 +97,11 @@ Headers de sección usan mayúscula solo en la primera letra ("Pesos", "Objetivo
 
 ## Demos animadas (Nata, 9 dic 2026)
 
-- Botón ▶ junto al nombre del ejercicio (al lado del "i") solo para usuarios con `tieneDemos` en `USUARIOS` (hoy, Nata). Abre una imagen que alterna dos cuadros (inicio y final) cada 0.9 s, a modo de GIF, más un enlace "Buscar GIF ↗" (búsqueda de imágenes en Google con el nombre del ejercicio).
-- Fuente: free-exercise-db (yuhonas, dominio público / Unlicense), servida desde `raw.githubusercontent.com` (el sw.js deja pasar dominios externos sin caché: sin red no hay imagen). Se eligió porque los GIF que salen en internet tienen derechos de autor y no se pueden enlazar ni copiar al repo de forma confiable.
-- Mapa `DEMOS` (nombre en minúsculas y sin tildes → id de la base); un ejercicio puede fijar `demo: "<id>"`. Ejercicio nuevo de Nata sin entrada en `DEMOS`: el panel muestra solo el enlace de búsqueda. Aproximaciones: Y-T = Straight_Raises_on_Incline_Bench, zancada estática = Split_Squats (sin barra), curl nórdico = Natural_Glute_Ham_Raise.
-- Un solo panel abierto a la vez; la animación se detiene al cerrar o al re-renderizar.
+- Botón ▶ junto al nombre del ejercicio (al lado del "i") solo para usuarios con `tieneDemos` en `USUARIOS` (hoy, Nata). Abre el GIF ilustrado del ejercicio (figura 3D con el músculo marcado, el estilo que pidió el usuario; NO fotos) y un enlace "Buscar GIF ↗" (búsqueda de imágenes en Google).
+- Fuente: ExerciseDB, API pública `oss.exercisedb.dev`; los GIF se ENLAZAN desde `static.exercisedb.dev/media/{id}.gif` (no se copian al repo: son de ExerciseDB). El GIF se carga solo al abrir el panel. El sw.js deja pasar dominios externos sin caché: sin red no hay GIF.
+- Mapa `DEMOS` (nombre en minúsculas y sin tildes → id o lista de ids; Y-T muestra dos GIF). Un ejercicio puede fijar `demo`. Sin entrada, el panel muestra solo el enlace. Hoy sin GIF: curl nórdico asistido (N3) y curl femoral deslizante (N4); no hay uno fiel en la base.
+- Ojo al agregar ids: varios ids de la API dan 404 en el GIF (p. ej. el RDL con barra `o6LqKKP`). Verificar que la URL devuelva un GIF antes de usarlo. Aproximaciones: RDL = straight-leg deadlift con barra, aperturas = versión inclinada, plancha = la de la base (con disco).
+- Primero se probaron fotos de free-exercise-db (dominio público) alternando dos cuadros; el usuario las rechazó: quiere los GIF.
 
 ## Generador de mesociclos (implementado 30 oct 2026)
 

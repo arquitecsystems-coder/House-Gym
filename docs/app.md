@@ -175,8 +175,8 @@ Ese resumen se ve en Config y viaja en `data-samuel.json`.
 - **`setup.ts`:** en el pull, el setup local más nuevo gana junto con sus semanales.
 
 **Demos animadas** (usuarios con `tieneDemos`, hoy Nata):
-- Botón ▶ al lado del "i": dos fotos de free-exercise-db (dominio público) que se alternan cada 0.9 s, más el enlace "Buscar GIF ↗".
-- Mapa `DEMOS` (nombre sin tildes → id) o `ej.demo`. Sin entrada, solo el enlace. Detalle en `CLAUDE.md`.
+- Botón ▶ al lado del "i": GIF ilustrado de ExerciseDB (enlazado desde `static.exercisedb.dev`, carga al abrir), más el enlace "Buscar GIF ↗".
+- Mapa `DEMOS` (nombre sin tildes → id o lista de ids) o `ej.demo`. Sin entrada, solo el enlace. Verificar que el id tenga GIF (algunos dan 404). Detalle en `CLAUDE.md`.
 
 **Temporizador:**
 - Descanso por clase: básico 180, ancla 150, accesorio 120 s, ajustables en Config.
