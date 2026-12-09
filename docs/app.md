@@ -2,7 +2,7 @@
 
 Este documento arranca un chat de **desarrollo de la app** Forge (PWA): funciones nuevas, pantallas, diseño, usuarios, sync o la estructura de los datos. Aquí se describe cómo está construida y cómo se trabaja en ella.
 
-**Primer mensaje sugerido:** "Lee `docs/app.md`. Quiero…".
+**Primer mensaje sugerido:** "Lee `docs/app.md`. Quiero…". Se abre en una sesión de **Claude Code** con el repo `arquitecsystems-coder/House-Gym`; fuera del repo no hay acceso al código.
 
 **Los ajustes del plan de entrenamiento y los arreglos que bloquean el entrenamiento** (el generador falla, una sugerencia sale mal) se pueden hacer también desde el chat de entrenamiento. Ver `docs/entrenamiento.md`, sección 0.
 
