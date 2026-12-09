@@ -3183,7 +3183,9 @@
     },
     "D3-S3-sab-Zancada inversa con mancuerna-2": {
       "reps": "10",
-      "timestamp": "2026-12-09T10:09:29.183Z"
+      "timestamp": "2026-12-09T10:09:34.605Z",
+      "rir": "2",
+      "checked": true
     }
   },
   "rehab": {
@@ -3308,5 +3310,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-09T10:09:32.219Z"
+  "timestamp": "2026-12-09T10:09:37.612Z"
 }
