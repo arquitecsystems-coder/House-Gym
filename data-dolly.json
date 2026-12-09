@@ -3120,6 +3120,12 @@
       "timestamp": "2026-12-07T10:08:51.466Z",
       "rir": "2",
       "checked": true
+    },
+    "D3-S3-sab-Dominada asistida (doble banda)-1": {
+      "reps": "5",
+      "timestamp": "2026-12-09T02:49:15.124Z",
+      "rir": "2",
+      "checked": true
     }
   },
   "rehab": {
@@ -3244,5 +3250,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-07T10:08:54.474Z"
+  "timestamp": "2026-12-09T02:49:18.151Z"
 }
