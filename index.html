@@ -1736,12 +1736,12 @@ const MESOCICLOS = {
     }
   },
   "N3": {
-    label: "N3 — Nata",
-    tipo: "activo",
+    label: "N3 — Nata (interrumpido)",
+    tipo: "completado",
     semanas: 8,
     modelo: "doble_progresion",
     notaEquipo: "EQUIPO: barra 15kg, discos kg en pasos de 10, microdiscos lb (0.5/1.25/2.5/5lb, un par de cada, combinables). Mancuernas FIJAS 5/10/15/20kg: sin incremento fino, progresan por reps.",
-    nota: "Bloque de powerbuilding, 8 semanas (7 construcción + 1 descarga). Arranque por e1RM real (Epley desde el mejor set con RIR confirmado en N2, no desde el último peso entrenado) al 70-75% — Sentadilla, Press Inclinado, RDL y Remo Pendlay venían entrenando al 87-92% de su e1RM real sin margen, lo que explica el estancamiento de N2. Hip Thrust y Curl Nórdico no tienen e1RM real (cero sets con dato completo en todo N2): arrancan como recalibración/test, no como continuación. Entreno A/B/C en vez de lun/mié/vie — sin 'fechas', para que la posición no salte al día del calendario si una sesión quedó pendiente (el avance automático al completar sigue pendiente de construir aparte). Deltoide posterior: entra Y-T en banco inclinado (mismo hueco que se resolvió en el M6 de Samuel).",
+    nota: "INTERRUMPIDO tras 2 semanas completas (6 de 6 sesiones, 21 oct a 4 nov); sin registros desde entonces. Lo continúa N4 (reingreso). Bloque de powerbuilding, 8 semanas (7 construcción + 1 descarga). Arranque por e1RM real (Epley desde el mejor set con RIR confirmado en N2, no desde el último peso entrenado) al 70-75% — Sentadilla, Press Inclinado, RDL y Remo Pendlay venían entrenando al 87-92% de su e1RM real sin margen, lo que explica el estancamiento de N2. Hip Thrust y Curl Nórdico no tienen e1RM real (cero sets con dato completo en todo N2): arrancan como recalibración/test, no como continuación. Entreno A/B/C en vez de lun/mié/vie — sin 'fechas', para que la posición no salte al día del calendario si una sesión quedó pendiente (el avance automático al completar sigue pendiente de construir aparte). Deltoide posterior: entra Y-T en banco inclinado (mismo hueco que se resolvió en el M6 de Samuel).",
     dias: [
       { key: "a", label: "Entreno A", titulo: "Full Body A — Pesado" },
       { key: "b", label: "Entreno B", titulo: "Full Body B — Tracción" },
@@ -1800,6 +1800,74 @@ const MESOCICLOS = {
         { nombre: "Elevación Lateral (mancuerna)", orden: 5, rol: "accesorio", series: 2,
           nota: "Segunda frecuencia semanal — mismo criterio que Entreno A.",
           semanas: ["5kg x 12","5kg x 14","5kg x 16","5kg x 18","5kg x 20","5kg x 20+","5kg x 20+ (pico)","5kg x 12 (descarga)"] },
+      ]
+    }
+  },
+  "N4": {
+    label: "N4 — Nata",
+    tipo: "activo",
+    semanas: 4,
+    modelo: "doble_progresion",
+    notaEquipo: "EQUIPO: barra 15kg, discos kg en pasos de 10, microdiscos lb (0.5/1.25/2.5/5lb, un par de cada, combinables). Mancuernas FIJAS 5/10/15/20kg: sin incremento fino, progresan por reps. Todo ejercicio de este bloque se hace SOLA: sin ayudante y sin anclaje.",
+    nota: "Bloque de REINGRESO tras la pausa de N3 (2 semanas completas, 6 de 6 sesiones; sin registros desde el 4 nov). Meta del bloque = ADHERENCIA, no progresión: éxito = al menos 8 de 12 sesiones. 4 semanas (S1-S2 construcción, S3 pico/test, S4 descarga). Sesiones de ~45 min: básicos + 2 accesorios obligatorios; lo marcado Opcional no cuenta para completar el día. Arranque por debajo de la S1 de N3, a RIR 3-4 (en N3 la S1 salió a RIR 1-2): sentadilla 45, inclinado 20, Pendlay 19.5, RDL 25. Cambios frente a N3 por ejecutabilidad (criterio: hacerlo sola): el Hip Thrust con barra necesitaba que le pusieran la barra y el Nórdico asistido necesitaba ayuda y un anclaje para la banda; entran zancada (ya la cargó en N1) y curl femoral deslizante con toalla. Hip Thrust con barra queda como Opcional en C: se monta rodando la barra por los muslos, probar una vez. Y-T pasa a Opcional, sin carga y al inicio de B (causa de que no lo hiciera sin confirmar; la mancuerna mínima es 5kg, demasiado para un Y-T). Entreno A/B/C sin 'fechas'. Si tras la sesión de prueba la zancada molesta la rodilla, pasa a zancada inversa.",
+    dias: [
+      { key: "a", label: "Entreno A", titulo: "Full Body A — Pesado" },
+      { key: "b", label: "Entreno B", titulo: "Full Body B — Tracción" },
+      { key: "c", label: "Entreno C", titulo: "Full Body C — Técnico" },
+    ],
+    plan: {
+      a: [
+        { nombre: "Sentadilla trasera (barra)", orden: 1, rol: "fuerza", series: 4,
+          prog: { tipo: "lineal", reps: 5, inc: 2.27, cierre: "triple", ref: { peso: 52.9, reps: 7, rir: 0, label: "N2 52.9x7 RIR0 (S2)" } },
+          nota: "Reingreso: arranca en 45kg (~70% del e1RM real de ~65kg), por debajo de los 48.6kg que hizo en la S1 de N3 a RIR 1-2. Objetivo S1: RIR 3-4. Reps fijas 5. Semana sin 4x5 completas: se cierra la subida y la siguiente es triple pesado.",
+          semanas: ["45kg x 5","47.3kg x 5","Triple pesado RIR 0-1 (pico)","35kg x 5 (descarga)"] },
+        { nombre: "Press Inclinado (barra)", orden: 2, rol: "fuerza", series: 3,
+          prog: { tipo: "lineal", reps: 6, inc: 1.13, cierre: "amrap", ref: { peso: 25, reps: 6, rir: 1, label: "N2 25x6 RIR1 (S1 retest)" } },
+          nota: "Reingreso: arranca en 20kg (en N3 S1 hizo 21.8kg). Objetivo S1: RIR 3-4.",
+          semanas: ["20kg x 6","21.1kg x 6","AMRAP con último peso completado (pico)","15kg x 10 (descarga)"] },
+        { nombre: "Curl Bíceps (barra)", orden: 3, rol: "accesorio", series: 3,
+          nota: "Barra 15kg (el escalón que ya usa desde N2). Doble progresión por reps 8-12.",
+          semanas: ["15kg x 8-12","15kg x 8-12","15kg x 8-12 (pico)","2x5kg x 15 (descarga)"] },
+        { nombre: "Elevación Lateral (mancuerna)", orden: 4, rol: "accesorio", series: 2,
+          nota: "Topada en equipo (5-10-20kg sin intermedio). Progresión por reps.",
+          semanas: ["5kg x 12","5kg x 15","5kg x 18 (pico)","5kg x 12 (descarga)"] },
+        { nombre: "Elevación de Piernas", orden: 5, rol: "core", series: 3, opcional: true,
+          semanas: ["x 12","x 14","x 15 (pico)","x 10 (descarga)"] },
+      ],
+      b: [
+        { nombre: "Y-T banco inclinado", orden: 1, rol: "accesorio", series: 2, opcional: true,
+          nota: "OPCIONAL, sin carga y al INICIO de la sesión (en N3 era el último de B y no lo hizo; causa sin confirmar). Prioridad técnica. La mancuerna mínima (5kg) es demasiado para este ejercicio.",
+          semanas: ["sin peso x 12","sin peso x 15","sin peso x 15 (pico)","sin peso x 10 (descarga)"] },
+        { nombre: "RDL (barra)", orden: 2, rol: "fuerza", series: 4,
+          prog: { tipo: "rir", reps: 8, rirPlan: [4, 3, 2] },
+          nota: "Reingreso: 25kg x 8 a RIR 4 (e1RM real ~36kg). Progresión por RIR, nunca a RIR 0 (límite duro del RDL).",
+          semanas: ["25kg x 8 (RIR 4)","x 8 (RIR 3)","x 8 (RIR 2, pico)","18kg x 10 (descarga)"] },
+        { nombre: "Remo Pendlay (barra)", orden: 3, rol: "fuerza", series: 3,
+          prog: { tipo: "lineal", reps: 8, inc: 1.13, cierre: "amrap", ref: { peso: 22.94, reps: 9, rir: 0, label: "N2 22.94x9 RIR0 (S1)" } },
+          nota: "Reingreso: arranca en 19.5kg (en N3 S1 hizo 21.1kg). Objetivo S1: RIR 3-4.",
+          semanas: ["19.5kg x 8","20.6kg x 8","AMRAP con último peso completado (pico)","15kg x 10 (descarga)"] },
+        { nombre: "Press Francés (barra)", orden: 4, rol: "accesorio", series: 3,
+          semanas: ["15kg x 8-12","15kg x 8-12","15kg x 8-12 (pico)","12.5kg x 12 (descarga)"] },
+        { nombre: "Pullover (mancuerna)", orden: 5, rol: "accesorio", series: 3,
+          nota: "7.5kg es el peso real de trabajo con la técnica corregida (hombros estirados, no retraídos).",
+          semanas: ["7.5kg x 10","7.5kg x 12","7.5kg x 12-15 (pico)","7.5kg x 12 (descarga)"] },
+        { nombre: "Aperturas en banco (mancuerna)", orden: 6, rol: "accesorio", series: 3, opcional: true,
+          semanas: ["5kg x 10","5kg x 12","5kg x 14 (pico)","5kg x 10 (descarga)"] },
+      ],
+      c: [
+        { nombre: "Curl Femoral Deslizante", orden: 1, rol: "patron_motor", series: 3,
+          nota: "Reemplaza al Nórdico asistido (necesitaba ayuda y anclaje). En puente de glúteo, talones sobre una toalla en suelo liso (o sliders), llevas los talones hacia los glúteos y vuelves controlado. Solo con peso corporal; a futuro se pasa a excéntrica a una pierna y luego a una pierna. REGISTRAR las reps de cada serie, no solo el check.",
+          semanas: ["Calibración: 8-12 reps controladas (anotar reps)","8-12 reps (anotar reps)","8-12 reps (pico)","6-8 reps (descarga)"] },
+        { nombre: "Sentadilla trasera (barra)", orden: 2, rol: "tecnico", series: 3,
+          semanas: ["35kg x 5","35kg x 5","35kg x 5 (pico)","25kg x 5 (descarga)"] },
+        { nombre: "Zancada (barra)", orden: 3, rol: "accesorio", series: 3,
+          nota: "Reemplaza al Hip Thrust en el estímulo de glúteo (el Hip Thrust necesitaba que le pusieran la barra). Zancada estática o caminando con paso largo y torso levemente inclinado; ya la cargó en N1 (22.5 a 27.5kg). Calibrar la carga en S1 a RIR 3. Si molesta la rodilla: zancada inversa. Anota las reps de cada pierna.",
+          semanas: ["15kg x 8-10","15kg x 8-10","15kg x 8-10 (pico)","15kg x 8 (descarga)"] },
+        { nombre: "Crunch con peso", orden: 4, rol: "core", series: 3,
+          semanas: ["20kg x 20","20kg x 22","22.5kg x 18 (pico)","15kg x 20 (descarga)"] },
+        { nombre: "Hip Thrust (barra)", orden: 5, rol: "accesorio", series: 3, opcional: true,
+          nota: "OPCIONAL, para PROBAR una vez. Se monta SOLA rodando la barra cargada por los muslos hasta la cadera (con una colchoneta o toalla de pad); si sale limpio vuelve al plan. Arranque conservador, sin e1RM.",
+          semanas: ["30kg x 8-12","30kg x 8-12","35kg x 8-12 (pico)","25kg x 12 (descarga)"] },
       ]
     }
   },
@@ -2530,7 +2598,7 @@ const RMS_REFERENCIA = {
 const USUARIOS = {
   samuel: { mesociclos: ['M4', 'M5', 'M6', 'M7', 'M8'], tieneRehab: true,  renderTest: null, tieneEquipo: true },
   dolly:  { mesociclos: ['D1','D2','D3'], tieneRehab: false, renderTest: null },
-  nata:   { mesociclos: ['N1','N2','N3'], tieneRehab: false, renderTest: null, tieneHabitos: true, tieneDemos: true },
+  nata:   { mesociclos: ['N1','N2','N3','N4'], tieneRehab: false, renderTest: null, tieneHabitos: true, tieneDemos: true },
 };
 
 // ============================================================
