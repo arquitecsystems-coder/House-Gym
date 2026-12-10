@@ -205,6 +205,8 @@
     scrollbar-width: none;
   }
   .day-tabs::-webkit-scrollbar { display: none; }
+  /* Con más de 5 días (M8: A-D + G1-G3) las pestañas se angostan para caber sin scroll oculto */
+  .day-tabs.muchos .day-tab { min-width: 44px; padding: 10px 2px; }
 
   .day-tab {
     flex: 1;
@@ -1400,6 +1402,22 @@
 // DATOS DEL PLAN
 // ============================================================
 
+// Gemelo izquierdo del M8 (9 dic): la misma sesión en G1, G2 y G3, los días sin entreno.
+// Tres días aparte porque la clave del registro es por semana y día: un solo día E guardaba una sesión por semana.
+function gemeloIzqM8() {
+  return [
+    { nombre: "Isométrico arriba gemelo izq (DB)", series: 4, rol: "accesorio",
+      info: "Solo izquierda. Sube con los dos pies, quita el derecho y sostén en la punta. En reps anota los SEGUNDOS; sin carga anota 0. Manos en la pared solo para el equilibrio, sin empujar. Con 30 s en las 4 series: mancuerna en la mano del lado izquierdo.",
+      semanas: ["Peso corporal x 20-30","x 20-30","x 20-30","x 20-30","Peso corporal x 20-30","Peso corporal x 20-30"] },
+    { nombre: "Parciales gemelo izq desde el piso (DB)", series: 3, rol: "accesorio",
+      info: "Solo izquierda, a una pierna desde el piso plano, hasta donde llegues. Reps al máximo. En la nota de la sesión anota hasta dónde subes (mitad, 3/4, completa). Cada semana intenta subir un poco más.",
+      semanas: ["Peso corporal x máx","x máx","x máx","x máx","Peso corporal x máx","Peso corporal x máx"] },
+    { nombre: "Sóleo sentado talón colgando (DB)", series: 3, rol: "accesorio",
+      info: "Solo izquierda. Sentado, punta del pie sobre un disco o escalón y el talón colgando por debajo; mancuerna sobre la rodilla. Baja hasta donde no aparezca el dolor del frente del tobillo.",
+      semanas: ["45 lb x 12-15","x 12-15","x 12-15","x 12-15","45 lb x 12-15","45 lb x 12-15"] },
+  ];
+}
+
 const MESOCICLOS = {
   "M3": {
     label: "M3 — Prelesión",
@@ -2506,7 +2524,9 @@ const MESOCICLOS = {
       { key: "b", label: "B", titulo: "Pierna — Pesado" },
       { key: "c", label: "C", titulo: "Torso — Técnico" },
       { key: "d", label: "D", titulo: "Pierna — Volumen" },
-      { key: "e", label: "E", titulo: "Gemelo izquierdo (días sin entreno)", extra: true },
+      { key: "g1", label: "G1", titulo: "Gemelo izquierdo 1 (día sin entreno)", extra: true },
+      { key: "g2", label: "G2", titulo: "Gemelo izquierdo 2 (día sin entreno)", extra: true },
+      { key: "g3", label: "G3", titulo: "Gemelo izquierdo 3 (día sin entreno)", extra: true },
     ],
     plan: {
       a: [
@@ -2576,17 +2596,9 @@ const MESOCICLOS = {
         { nombre: "Crunch Abdominal", series: 2, rol: "core",
           semanas: ["20kg x 12-20","x 12-20","x 12-20","x 12-20","x 12-20 (pico)","15kg x 15 (descarga)"] },
       ],
-      e: [
-        { nombre: "Isométrico arriba gemelo izq (DB)", series: 4, rol: "accesorio",
-          info: "Solo izquierda. Sube con los dos pies, quita el derecho y sostén en la punta. En reps anota los SEGUNDOS; sin carga anota 0. Manos en la pared solo para el equilibrio, sin empujar. Con 30 s en las 4 series: mancuerna en la mano del lado izquierdo.",
-          semanas: ["Peso corporal x 20-30","x 20-30","x 20-30","x 20-30","Peso corporal x 20-30","Peso corporal x 20-30"] },
-        { nombre: "Parciales gemelo izq desde el piso (DB)", series: 3, rol: "accesorio",
-          info: "Solo izquierda, a una pierna desde el piso plano, hasta donde llegues. Reps al máximo. En la nota de la sesión anota hasta dónde subes (mitad, 3/4, completa). Cada semana intenta subir un poco más.",
-          semanas: ["Peso corporal x máx","x máx","x máx","x máx","Peso corporal x máx","Peso corporal x máx"] },
-        { nombre: "Sóleo sentado talón colgando (DB)", series: 3, rol: "accesorio",
-          info: "Solo izquierda. Sentado, punta del pie sobre un disco o escalón y el talón colgando por debajo; mancuerna sobre la rodilla. Baja hasta donde no aparezca el dolor del frente del tobillo.",
-          semanas: ["45 lb x 12-15","x 12-15","x 12-15","x 12-15","45 lb x 12-15","45 lb x 12-15"] },
-      ],
+      g1: gemeloIzqM8(),
+      g2: gemeloIzqM8(),
+      g3: gemeloIzqM8(),
     }
   },
 };
@@ -3111,7 +3123,7 @@ function renderSession(main) {
   html += `</div>`;
 
   // Day tabs
-  html += `<div class="day-tabs">`;
+  html += `<div class="day-tabs${meso.dias.length > 5 ? " muchos" : ""}">`;
   meso.dias.forEach(d => {
     const done = diaCompleto(state.meso, state.semana, d.key);
     html += `<div class="day-tab ${state.dia === d.key ? "active" : ""}"
