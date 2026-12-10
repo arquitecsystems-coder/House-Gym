@@ -5720,6 +5720,13 @@
     "nota-sesion-M8-S5-g1": {
       "nota": "2/4 del recorrido ",
       "timestamp": "2026-12-10T01:09:21.648Z"
+    },
+    "M8-S5-g1-Parciales gemelo izq desde el piso (DB)-2": {
+      "reps": "6",
+      "timestamp": "2026-12-10T01:11:34.160Z",
+      "checked": true,
+      "rir": "0",
+      "peso": "0"
     }
   },
   "rehab": {
@@ -10650,5 +10657,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-10T01:09:24.650Z"
+  "timestamp": "2026-12-10T01:11:37.169Z"
 }
