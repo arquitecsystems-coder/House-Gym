@@ -5684,8 +5684,8 @@
     },
     "M8-S5-g1-Isométrico arriba gemelo izq (DB)-1": {
       "peso": "0",
-      "timestamp": "2026-12-10T00:58:40.999Z",
-      "reps": "15",
+      "timestamp": "2026-12-10T01:04:21.863Z",
+      "reps": "18",
       "checked": true,
       "rir": "0"
     },
@@ -10631,5 +10631,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-10T01:04:20.878Z"
+  "timestamp": "2026-12-10T01:04:24.873Z"
 }
