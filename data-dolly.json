@@ -3192,6 +3192,10 @@
       "timestamp": "2026-12-10T02:09:23.192Z",
       "rir": "0",
       "checked": true
+    },
+    "D3-S3-sab-Curl bíceps con mancuerna-1": {
+      "reps": "10.10",
+      "timestamp": "2026-12-10T02:13:33.183Z"
     }
   },
   "rehab": {
@@ -3316,5 +3320,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-10T02:09:26.203Z"
+  "timestamp": "2026-12-10T02:13:36.195Z"
 }
