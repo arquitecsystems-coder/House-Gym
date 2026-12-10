@@ -5737,15 +5737,22 @@
     },
     "M8-S5-g1-Sóleo sentado talón colgando (DB)-1": {
       "peso": "10",
-      "timestamp": "2026-12-10T01:35:48.310Z",
+      "timestamp": "2026-12-10T01:40:43.761Z",
       "reps": "15",
       "checked": true,
-      "rir": "0"
+      "rir": "4"
     },
     "M8-S5-g1-Sóleo sentado talón colgando (DB)-2": {
       "peso": "10",
-      "timestamp": "2026-12-10T01:37:12.823Z",
+      "timestamp": "2026-12-10T01:40:45.121Z",
       "reps": "15",
+      "checked": true,
+      "rir": "4"
+    },
+    "M8-S5-g1-Sóleo sentado talón colgando (DB)-3": {
+      "peso": "10",
+      "timestamp": "2026-12-10T01:40:42.300Z",
+      "reps": "27",
       "checked": true,
       "rir": "0"
     }
@@ -10678,5 +10685,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-10T01:37:15.828Z"
+  "timestamp": "2026-12-10T01:40:48.124Z"
 }
