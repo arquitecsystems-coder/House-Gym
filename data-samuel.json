@@ -5881,6 +5881,13 @@
       "reps": "5",
       "checked": true,
       "rir": "1"
+    },
+    "M8-S5-g2-Parciales gemelo izq desde el piso (DB)-3": {
+      "peso": "0",
+      "timestamp": "2026-12-10T20:32:49.133Z",
+      "reps": "5",
+      "checked": true,
+      "rir": "1"
     }
   },
   "rehab": {
@@ -10818,5 +10825,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-10T20:28:31.254Z"
+  "timestamp": "2026-12-10T20:32:52.140Z"
 }
