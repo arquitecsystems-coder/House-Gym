@@ -2506,6 +2506,7 @@ const MESOCICLOS = {
       { key: "b", label: "B", titulo: "Pierna — Pesado" },
       { key: "c", label: "C", titulo: "Torso — Técnico" },
       { key: "d", label: "D", titulo: "Pierna — Volumen" },
+      { key: "e", label: "E", titulo: "Gemelo izquierdo (días sin entreno)", extra: true },
     ],
     plan: {
       a: [
@@ -2574,6 +2575,17 @@ const MESOCICLOS = {
           semanas: ["Peso corporal x 6-15","x 6-15","x 6-15","x 6-15","x 6-15 (pico)","Peso corporal x 6 (descarga)"] },
         { nombre: "Crunch Abdominal", series: 2, rol: "core",
           semanas: ["20kg x 12-20","x 12-20","x 12-20","x 12-20","x 12-20 (pico)","15kg x 15 (descarga)"] },
+      ],
+      e: [
+        { nombre: "Isométrico arriba gemelo izq (DB)", series: 4, rol: "accesorio",
+          info: "Solo izquierda. Sube con los dos pies, quita el derecho y sostén en la punta. En reps anota los SEGUNDOS; sin carga anota 0. Manos en la pared solo para el equilibrio, sin empujar. Con 30 s en las 4 series: mancuerna en la mano del lado izquierdo.",
+          semanas: ["Peso corporal x 20-30","x 20-30","x 20-30","x 20-30","Peso corporal x 20-30","Peso corporal x 20-30"] },
+        { nombre: "Parciales gemelo izq desde el piso (DB)", series: 3, rol: "accesorio",
+          info: "Solo izquierda, a una pierna desde el piso plano, hasta donde llegues. Reps al máximo. En la nota de la sesión anota hasta dónde subes (mitad, 3/4, completa). Cada semana intenta subir un poco más.",
+          semanas: ["Peso corporal x máx","x máx","x máx","x máx","Peso corporal x máx","Peso corporal x máx"] },
+        { nombre: "Sóleo sentado talón colgando (DB)", series: 3, rol: "accesorio",
+          info: "Solo izquierda. Sentado, punta del pie sobre un disco o escalón y el talón colgando por debajo; mancuerna sobre la rodilla. Baja hasta donde no aparezca el dolor del frente del tobillo.",
+          semanas: ["45 lb x 12-15","x 12-15","x 12-15","x 12-15","45 lb x 12-15","45 lb x 12-15"] },
       ],
     }
   },
@@ -7436,6 +7448,7 @@ function generarSiguienteMeso(baseKey) {
   let hechos = 0, total = 0;
   for (let w = 1; w < base.semanas; w++) {
     base.dias.forEach(function(d) {
+      if (d.extra) return;
       total++;
       if ((base.plan[d.key] || []).some(function(ej) { return seriesSemana(ej, baseKey, w, d.key); })) hechos++;
     });
@@ -8110,7 +8123,8 @@ function initApp() {
     state.semana = pos.semana;
     const diasSemana = ['dom','lun','mar','mie','jue','vie','sab'];
     const diaSemana = diasSemana[new Date().getDay()];
-    const diasMeso = MESOCICLOS[pos.meso].dias.map(d => d.key);
+    // Los días "extra" (p. ej. E · Gemelo del M8, en días sin entreno) no cuentan para elegir el día que toca
+    const diasMeso = MESOCICLOS[pos.meso].dias.filter(d => !d.extra).map(d => d.key);
     // Días flotantes (M8+): abre el primer día de la semana que no esté completo
     state.dia = MESOCICLOS[pos.meso].flotante
       ? (diasMeso.find(k => !diaCompleto(pos.meso, pos.semana, k)) || diasMeso[diasMeso.length - 1])

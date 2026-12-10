@@ -43,7 +43,7 @@ Convenciones: **Hecho** = medido o registrado. **Inferencia** = conclusión razo
 - cerrar con un plan concreto;
 - si pregunta para revisar o pensar, no se cambia nada.
 
-Actualizado al 9 dic 2026: M8 en la semana 5 (pico).
+Actualizado al 9 dic 2026: M8 en la semana 5 (pico). Entra el día E · Gemelo izquierdo (6.3, punto 12).
 
 ---
 
@@ -248,6 +248,9 @@ Cada tarjeta muestra el RIR en el que debería quedar la serie esa semana.
 | | Copa a una mano | 2×10-15 | 25 lb (**supuesto**) | Perilla |
 | | Elevación de talón a una pierna | 2×6-15 | Peso corporal | Igual que en B |
 | | Crunch | 2×12-20 | 20 kg | Doble progresión |
+| **E · Gemelo izquierdo** (desde la S5; en días sin entreno, ~10 min) | Isométrico arriba, solo izquierda | 4×20-30 s | Peso corporal | Segundos en la casilla de reps; con 30 s en las 4, mancuerna |
+| | Parciales desde el piso, solo izquierda | 3×máx | Peso corporal | Hasta donde suba; anotar la altura en la nota |
+| | Sóleo sentado con el talón colgando | 3×12-15 | 45 lb | Perilla |
 
 **Descarga (S6):** ~60-75% de la carga y menos reps.
 
@@ -297,6 +300,14 @@ Cada tarjeta muestra el RIR en el que debería quedar la serie esa semana.
 9. **Deltoide lateral 3+3.**
 10. **Deltoide posterior:** el usuario **no quiere** trabajo directo. Queda en ~3 series indirectas por los remos. **No volver a proponerlo.**
 11. **Cuádriceps en 6 series.** Subir más requiere tiempo que no hay. Se decide en el M9 según cómo responda a la búlgara.
+12. **Día E · Gemelo izquierdo (9 dic, desde la S5).** Viene del chat "Plan Tobillo".
+    - **Hecho:** elevación en escalón: derecha 10, izquierda 0. Desde el piso, la izquierda llega a la mitad del recorrido. La bajada ya la controla; falla la subida. Sóleo sentado con el pie plano y 10 kg: 25/25, parejo (esa prueba no discrimina).
+    - **Inferencia (diagnóstico del chat):** el dolor del frente del tobillo los días de mucha caminata es la cápsula anterior irritada por **falta de amortiguación del gemelo**, no por falta de rango. Al fatigarse la pantorrilla (km 4-5) la tibia avanza sin freno sobre el pie. Eso le impide sostener los pasos diarios y, con ellos, la pérdida de grasa.
+    - **Hecho (9 dic, caminata en Cristo Rey):** tras 365 escalones, cuádriceps derecho mucho más cargado; al día siguiente, más agujetas en el gemelo derecho. **Inferencia:** la derecha compensa a la izquierda.
+    - **Formato, decisión del usuario:** sesión aparte de ~10 min en los días sin entreno (3 por semana), porque las sesiones A-D ya se le hacen largas. El **excéntrico se queda en B y D** (la elevación de talón actual) y no se repite en E. Arranca completo en el pico y la descarga, sin versión ligera: dos semanas más de frecuencia sobre un músculo casi en cero.
+    - **En la app:** el día lleva `extra: true`. No cuenta para elegir el día que toca (el flotante sigue A → B → C → D) ni para la adherencia del generador. Sí marca el punto de completado en su pestaña.
+    - **Regla práctica:** no hacerlo el día antes del día B (triple pesado en el pico).
+    - **Hitos para el M9** (cada 2 semanas): primera elevación completa a una pierna en el piso con la izquierda → igualar a la derecha en el piso (~15-20) → primera completa en escalón → igualar en escalón (~10).
 
 ### 6.4 Volumen semanal efectivo del M8
 
@@ -490,6 +501,7 @@ En la app es el módulo "movilidad"; internamente se llama "rehab".
    - el nivel del dragon flag.
 5. **Cut:** pliegues y fotos una vez al mes, siempre en las mismas condiciones. Un DEXA opcional para calibrar.
 6. **Movilidad:** retomar la sesión diaria y medir el tobillo, el straddle y los splits.
+7. **Día E (gemelo izquierdo):** hacerlo en los días sin entreno de la S5 y la S6. En la S6, test en los dos lados: reps completas a una pierna en el piso y en el escalón. En el M9, programarlo con los hitos (6.3, punto 12). El generador avisa "sin registros" en el isométrico porque el peso es 0: revisarlo a mano.
 
 ## 11. Cómo funciona la app (para leer y revisar)
 
