@@ -5744,7 +5744,10 @@
     },
     "M8-S5-g1-Sóleo sentado talón colgando (DB)-2": {
       "peso": "10",
-      "timestamp": "2026-12-10T01:37:02.254Z"
+      "timestamp": "2026-12-10T01:37:12.823Z",
+      "reps": "15",
+      "checked": true,
+      "rir": "0"
     }
   },
   "rehab": {
@@ -10675,5 +10678,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-10T01:37:05.266Z"
+  "timestamp": "2026-12-10T01:37:15.828Z"
 }
