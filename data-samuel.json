@@ -5807,10 +5807,10 @@
     },
     "M8-S5-a-Press Inclinado (DB)-1": {
       "peso": "50",
-      "timestamp": "2026-12-10T19:56:06.224Z",
+      "timestamp": "2026-12-10T20:07:59.779Z",
       "reps": "9",
       "checked": true,
-      "rir": "2"
+      "rir": "3"
     },
     "M8-S5-g2-Isométrico arriba gemelo izq (DB)-2": {
       "peso": "0",
@@ -5835,7 +5835,10 @@
     },
     "M8-S5-a-Press Inclinado (DB)-3": {
       "peso": "50",
-      "timestamp": "2026-12-10T20:07:50.671Z"
+      "timestamp": "2026-12-10T20:07:57.059Z",
+      "reps": "9",
+      "checked": true,
+      "rir": "1"
     }
   },
   "rehab": {
@@ -10773,5 +10776,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-10T20:07:53.683Z"
+  "timestamp": "2026-12-10T20:08:02.789Z"
 }
