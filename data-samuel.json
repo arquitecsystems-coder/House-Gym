@@ -5716,6 +5716,10 @@
       "reps": "6",
       "checked": true,
       "rir": "0"
+    },
+    "nota-sesion-M8-S5-g1": {
+      "nota": "2/4 del recorrido ",
+      "timestamp": "2026-12-10T01:09:21.648Z"
     }
   },
   "rehab": {
@@ -10646,5 +10650,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-10T01:08:58.819Z"
+  "timestamp": "2026-12-10T01:09:24.650Z"
 }
