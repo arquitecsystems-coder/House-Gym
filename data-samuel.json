@@ -5863,14 +5863,22 @@
     },
     "M8-S5-g2-Parciales gemelo izq desde el piso (DB)-1": {
       "reps": "6",
-      "timestamp": "2026-12-10T20:24:36.566Z",
+      "timestamp": "2026-12-10T20:28:25.095Z",
       "rir": "1",
-      "checked": true
+      "checked": true,
+      "peso": "0"
     },
     "M8-S5-a-Curl Bíceps (barra)-3": {
       "peso": "31,1",
       "timestamp": "2026-12-10T20:27:37.862Z",
       "reps": "6",
+      "checked": true,
+      "rir": "1"
+    },
+    "M8-S5-g2-Parciales gemelo izq desde el piso (DB)-2": {
+      "peso": "0",
+      "timestamp": "2026-12-10T20:28:28.248Z",
+      "reps": "5",
       "checked": true,
       "rir": "1"
     }
@@ -10810,5 +10818,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-10T20:27:40.867Z"
+  "timestamp": "2026-12-10T20:28:31.254Z"
 }
