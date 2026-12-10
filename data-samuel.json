@@ -8780,6 +8780,10 @@
       "2026-12-06": {
         "ayunas": 76.8,
         "noche": null
+      },
+      "2026-12-10": {
+        "ayunas": 76.2,
+        "noche": null
       }
     },
     "registrosSemanales": {
@@ -8789,6 +8793,9 @@
       },
       "S2": {
         "promAyunas": 76.8
+      },
+      "S3": {
+        "promAyunas": 76.2
       }
     },
     "registrosMensuales": {},
@@ -10685,5 +10692,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-10T12:20:44.629Z"
+  "timestamp": "2026-12-10T18:13:47.162Z"
 }
