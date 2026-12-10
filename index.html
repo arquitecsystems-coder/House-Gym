@@ -2524,9 +2524,9 @@ const MESOCICLOS = {
       { key: "b", label: "B", titulo: "Pierna — Pesado" },
       { key: "c", label: "C", titulo: "Torso — Técnico" },
       { key: "d", label: "D", titulo: "Pierna — Volumen" },
-      { key: "g1", label: "G1", titulo: "Gemelo izquierdo 1 (día sin entreno)", extra: true },
-      { key: "g2", label: "G2", titulo: "Gemelo izquierdo 2 (día sin entreno)", extra: true },
-      { key: "g3", label: "G3", titulo: "Gemelo izquierdo 3 (día sin entreno)", extra: true },
+      { key: "g1", label: "G1", titulo: "Gemelo izquierdo 1 (día sin entreno)", extra: true, desdeSemana: 5 },
+      { key: "g2", label: "G2", titulo: "Gemelo izquierdo 2 (día sin entreno)", extra: true, desdeSemana: 5 },
+      { key: "g3", label: "G3", titulo: "Gemelo izquierdo 3 (día sin entreno)", extra: true, desdeSemana: 5 },
     ],
     plan: {
       a: [
@@ -3123,8 +3123,9 @@ function renderSession(main) {
   html += `</div>`;
 
   // Day tabs
-  html += `<div class="day-tabs${meso.dias.length > 5 ? " muchos" : ""}">`;
-  meso.dias.forEach(d => {
+  const diasVis = diasVisibles(meso, state.semana);
+  html += `<div class="day-tabs${diasVis.length > 5 ? " muchos" : ""}">`;
+  diasVis.forEach(d => {
     const done = diaCompleto(state.meso, state.semana, d.key);
     html += `<div class="day-tab ${state.dia === d.key ? "active" : ""}"
       onclick="setDia('${d.key}')">
@@ -3160,8 +3161,16 @@ function renderSession(main) {
   main.innerHTML += content;
 }
 
+// Días visibles en una semana: un día con desdeSemana (los G del M8 entraron en la S5) no aparece antes,
+// para que las semanas anteriores no parezcan sesiones faltantes.
+function diasVisibles(meso, semana) {
+  return (meso?.dias || []).filter(d => !d.desdeSemana || semana >= d.desdeSemana);
+}
+
 function setSemana(s) {
   state.semana = s;
+  const vis = diasVisibles(MESOCICLOS[state.meso], s);
+  if (!vis.some(d => d.key === state.dia)) state.dia = vis[0]?.key || state.dia;
   render();
 }
 
@@ -3453,8 +3462,10 @@ function chipsSemanas(ej, mesoKey, semana, dia, planActual) {
   const meso = MESOCICLOS[mesoKey];
   const lin = ej.prog?.tipo === "lineal" && meso?.modelo === "doble_progresion" ? analizarLineal(ej, mesoKey, semana, dia) : null;
   const rirA = ej.prog?.tipo === "rir" && meso?.modelo === "doble_progresion" ? analizarRir(ej, mesoKey, semana, dia) : null;
+  const desde = meso?.dias?.find(d => d.key === dia)?.desdeSemana || 1;
   return ej.semanas.map((w, i) => {
     const n = i + 1;
+    if (n < desde) return "no aplica"; // el día entró después (G del M8 desde la S5)
     if (n === semana) return planActual;
     if (n < semana) {
       const sets = seriesSemana(ej, mesoKey, n, dia);
@@ -7469,7 +7480,7 @@ function generarSiguienteMeso(baseKey) {
   const anio = (fechas[0].match(/20\d\d/) || ['2026'])[0];
   return { key: key, meso: {
     label: key + ' — ' + anio, semanas: base.semanas, fechas: fechas, modelo: base.modelo,
-    mancuernas: base.mancuernas, flotante: base.flotante, rirObjetivo: base.rirObjetivo, dias: JSON.parse(JSON.stringify(base.dias)), plan: plan,
+    mancuernas: base.mancuernas, flotante: base.flotante, rirObjetivo: base.rirObjetivo, dias: JSON.parse(JSON.stringify(base.dias)).map(function(d) { delete d.desdeSemana; return d; }), plan: plan,
     generado: { desde: baseKey, fecha: (function(h) { return h.getFullYear() + '-' + String(h.getMonth() + 1).padStart(2, '0') + '-' + String(h.getDate()).padStart(2, '0'); })(new Date()), ts: new Date().toISOString(),
       resumen: ctx.resumen, avisos: ctx.avisos, adherencia: hechos + '/' + total + ' sesiones' },
   } };
