@@ -3210,6 +3210,12 @@
     "nota-sesion-D3-S3-sab": {
       "nota": "Están chéveres los vídeos. ",
       "timestamp": "2026-12-10T02:16:03.583Z"
+    },
+    "D3-S3-sab-Lateral inclinado contra pared-1": {
+      "peso": "5.5",
+      "timestamp": "2026-12-10T02:22:23.031Z",
+      "reps": "15",
+      "checked": true
     }
   },
   "rehab": {
@@ -3334,5 +3340,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-10T02:19:48.519Z"
+  "timestamp": "2026-12-10T02:22:22.583Z"
 }
