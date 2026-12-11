@@ -3280,6 +3280,10 @@
       "rir": "1",
       "checked": true,
       "peso": "30"
+    },
+    "D3-S3-dom-Remo unilateral con mancuerna-2": {
+      "peso": "25",
+      "timestamp": "2026-12-11T00:39:18.013Z"
     }
   },
   "rehab": {
@@ -3404,5 +3408,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-11T00:37:51.242Z"
+  "timestamp": "2026-12-11T00:39:21.023Z"
 }
