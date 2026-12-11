@@ -5912,8 +5912,22 @@
     },
     "M8-S5-b-Sentadilla (barra + cuña)-1": {
       "peso": "105",
-      "timestamp": "2026-12-11T21:50:25.566Z",
+      "timestamp": "2026-12-11T21:55:11.855Z",
       "reps": "2",
+      "checked": true,
+      "rir": "1"
+    },
+    "M8-S5-b-Sentadilla (barra + cuña)-2": {
+      "peso": "105",
+      "timestamp": "2026-12-11T21:55:13.084Z",
+      "reps": "2",
+      "checked": true,
+      "rir": "0"
+    },
+    "M8-S5-b-Sentadilla (barra + cuña)-3": {
+      "peso": "105",
+      "timestamp": "2026-12-11T22:06:16.384Z",
+      "reps": "1",
       "checked": true,
       "rir": "0"
     }
@@ -10853,5 +10867,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-11T21:50:28.624Z"
+  "timestamp": "2026-12-11T22:06:19.393Z"
 }
