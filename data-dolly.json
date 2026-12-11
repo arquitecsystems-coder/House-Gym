@@ -3267,6 +3267,12 @@
       "timestamp": "2026-12-11T00:30:46.391Z",
       "rir": "2",
       "checked": true
+    },
+    "D3-S3-dom-Dominada asistida (práctica)-2": {
+      "reps": "4",
+      "timestamp": "2026-12-11T00:33:56.197Z",
+      "rir": "0",
+      "checked": true
     }
   },
   "rehab": {
@@ -3391,5 +3397,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-11T00:30:49.409Z"
+  "timestamp": "2026-12-11T00:33:55.379Z"
 }
