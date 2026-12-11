@@ -5979,6 +5979,10 @@
       "reps": "0",
       "checked": true,
       "rir": "1"
+    },
+    "M8-S5-b-Dragon Flag-1": {
+      "peso": "4",
+      "timestamp": "2026-12-11T23:02:35.602Z"
     }
   },
   "rehab": {
@@ -10916,5 +10920,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-11T22:58:26.728Z"
+  "timestamp": "2026-12-11T23:02:38.614Z"
 }
