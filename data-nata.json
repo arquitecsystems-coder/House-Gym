@@ -3430,7 +3430,9 @@
     },
     "N4-S1-a-Sentadilla trasera (barra)-2": {
       "peso": "45",
-      "timestamp": "2026-12-11T23:17:14.680Z"
+      "timestamp": "2026-12-11T23:23:16.144Z",
+      "reps": "5",
+      "checked": true
     },
     "N4-S1-a-Sentadilla trasera (barra)-3": {
       "peso": "45",
@@ -4321,5 +4323,5 @@
   },
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-11T23:20:09.584Z"
+  "timestamp": "2026-12-11T23:23:19.278Z"
 }
