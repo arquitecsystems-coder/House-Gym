@@ -3465,7 +3465,9 @@
     },
     "N4-S1-a-Press Inclinado (barra)-3": {
       "peso": "20",
-      "timestamp": "2026-12-11T23:44:56.080Z"
+      "timestamp": "2026-12-11T23:53:44.653Z",
+      "reps": "6",
+      "checked": true
     }
   },
   "rehab": {},
@@ -4348,5 +4350,5 @@
   },
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-11T23:50:23.929Z"
+  "timestamp": "2026-12-11T23:53:47.674Z"
 }
