@@ -3420,6 +3420,18 @@
       "timestamp": "2026-11-04T11:46:46.284Z",
       "reps": "22",
       "checked": true
+    },
+    "N4-S1-a-Sentadilla trasera (barra)-1": {
+      "peso": "45",
+      "timestamp": "2026-12-11T23:17:11.732Z"
+    },
+    "N4-S1-a-Sentadilla trasera (barra)-2": {
+      "peso": "45",
+      "timestamp": "2026-12-11T23:17:14.680Z"
+    },
+    "N4-S1-a-Sentadilla trasera (barra)-3": {
+      "peso": "45",
+      "timestamp": "2026-12-11T23:17:17.142Z"
     }
   },
   "rehab": {},
@@ -3600,7 +3612,7 @@
       }
     },
     "registrosMensuales": {},
-    "_syncTs": "2026-10-18T23:40:28.612Z"
+    "_syncTs": "2026-11-04T11:46:49.300Z"
   },
   "test": {
     "test": {
@@ -4302,5 +4314,5 @@
   },
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-11-04T11:46:49.300Z"
+  "timestamp": "2026-12-11T23:17:20.156Z"
 }
