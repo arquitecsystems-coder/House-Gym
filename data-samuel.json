@@ -5951,6 +5951,13 @@
       "reps": "11",
       "checked": true,
       "rir": "0"
+    },
+    "M8-S5-b-RDL sin flexión de rodilla (barra)-3": {
+      "peso": "80",
+      "timestamp": "2026-12-11T22:46:58.552Z",
+      "reps": "3",
+      "checked": true,
+      "rir": "0"
     }
   },
   "rehab": {
@@ -10888,5 +10895,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-11T22:37:54.608Z"
+  "timestamp": "2026-12-11T22:47:01.559Z"
 }
