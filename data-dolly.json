@@ -3283,9 +3283,9 @@
     },
     "D3-S3-dom-Remo unilateral con mancuerna-2": {
       "peso": "25",
-      "timestamp": "2026-12-11T00:45:24.175Z",
+      "timestamp": "2026-12-11T00:45:24.922Z",
       "reps": "8.8",
-      "checked": false,
+      "checked": true,
       "rir": "2"
     },
     "D3-S3-dom-Remo unilateral con mancuerna-3": {
@@ -3418,5 +3418,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-11T00:45:24.119Z"
+  "timestamp": "2026-12-11T00:45:27.933Z"
 }
