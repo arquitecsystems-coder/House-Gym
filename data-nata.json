@@ -3451,7 +3451,18 @@
     },
     "N4-S1-a-Press Inclinado (barra)-1": {
       "peso": "20",
-      "timestamp": "2026-12-11T23:43:19.623Z"
+      "timestamp": "2026-12-11T23:45:01.114Z",
+      "reps": "6",
+      "checked": true,
+      "rir": "2"
+    },
+    "N4-S1-a-Press Inclinado (barra)-2": {
+      "peso": "20",
+      "timestamp": "2026-12-11T23:44:53.989Z"
+    },
+    "N4-S1-a-Press Inclinado (barra)-3": {
+      "peso": "20",
+      "timestamp": "2026-12-11T23:44:56.080Z"
     }
   },
   "rehab": {},
@@ -4334,5 +4345,5 @@
   },
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-11T23:43:23.379Z"
+  "timestamp": "2026-12-11T23:45:04.136Z"
 }
