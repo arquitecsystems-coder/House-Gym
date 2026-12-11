@@ -3297,10 +3297,14 @@
     },
     "D3-S3-dom-Press inclinado mancuerna (unilateral)-1": {
       "peso": "15",
-      "timestamp": "2026-12-11T00:55:20.739Z",
-      "reps": "8",
+      "timestamp": "2026-12-11T01:01:10.249Z",
+      "reps": "8.8",
       "checked": true,
       "rir": "2"
+    },
+    "D3-S3-dom-Press inclinado mancuerna (unilateral)-2": {
+      "peso": "15",
+      "timestamp": "2026-12-11T01:01:13.967Z"
     }
   },
   "rehab": {
@@ -3425,5 +3429,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-11T00:55:23.755Z"
+  "timestamp": "2026-12-11T01:01:13.269Z"
 }
