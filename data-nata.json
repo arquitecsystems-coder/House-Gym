@@ -3469,6 +3469,18 @@
       "reps": "6",
       "checked": true,
       "rir": "1"
+    },
+    "N4-S1-a-Curl Bíceps (barra)-1": {
+      "peso": "15",
+      "timestamp": "2026-12-11T23:55:01.300Z"
+    },
+    "N4-S1-a-Curl Bíceps (barra)-2": {
+      "peso": "15",
+      "timestamp": "2026-12-11T23:55:03.642Z"
+    },
+    "N4-S1-a-Curl Bíceps (barra)-3": {
+      "peso": "15",
+      "timestamp": "2026-12-11T23:55:06.555Z"
     }
   },
   "rehab": {},
@@ -4351,5 +4363,5 @@
   },
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-11T23:53:59.793Z"
+  "timestamp": "2026-12-11T23:55:09.570Z"
 }
