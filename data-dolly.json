@@ -3471,9 +3471,10 @@
     },
     "D3-S4-sab-Lateral inclinado contra pared-1": {
       "peso": "5.5",
-      "timestamp": "2026-12-12T16:44:12.111Z",
+      "timestamp": "2026-12-12T16:44:14.923Z",
       "reps": "10",
-      "checked": true
+      "checked": true,
+      "rir": "2"
     }
   },
   "rehab": {
@@ -3598,5 +3599,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-12T16:44:11.543Z"
+  "timestamp": "2026-12-12T16:44:17.941Z"
 }
