@@ -3490,6 +3490,14 @@
       "reps": "5",
       "checked": true,
       "rir": "0"
+    },
+    "N4-S1-a-Elevación Lateral (mancuerna)-1": {
+      "peso": "5",
+      "timestamp": "2026-12-12T00:08:16.199Z"
+    },
+    "N4-S1-a-Elevación Lateral (mancuerna)-2": {
+      "peso": "5",
+      "timestamp": "2026-12-12T00:08:19.576Z"
     }
   },
   "rehab": {},
@@ -4372,5 +4380,5 @@
   },
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-12T00:06:10.530Z"
+  "timestamp": "2026-12-12T00:08:19.230Z"
 }
