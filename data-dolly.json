@@ -3332,9 +3332,10 @@
     },
     "D3-S3-dom-RDL unilateral con apoyo-3": {
       "peso": "45",
-      "timestamp": "2026-12-12T04:06:11.243Z",
+      "timestamp": "2026-12-12T04:06:15.622Z",
       "reps": "9.9",
-      "checked": true
+      "checked": true,
+      "rir": "0"
     }
   },
   "rehab": {
@@ -3459,5 +3460,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-12T04:06:10.738Z"
+  "timestamp": "2026-12-12T04:06:18.639Z"
 }
