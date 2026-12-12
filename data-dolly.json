@@ -3454,6 +3454,10 @@
       "reps": "12.12",
       "checked": true,
       "rir": "0"
+    },
+    "D3-S4-sab-Curl bíceps con mancuerna-1": {
+      "peso": "15",
+      "timestamp": "2026-12-12T16:33:32.542Z"
     }
   },
   "rehab": {
@@ -3578,5 +3582,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-12T16:28:51.246Z"
+  "timestamp": "2026-12-12T16:33:35.588Z"
 }
