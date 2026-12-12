@@ -3339,10 +3339,10 @@
     },
     "D3-S3-dom-Sentadilla goblet con banco-1": {
       "peso": "30",
-      "timestamp": "2026-12-12T04:10:43.261Z",
+      "timestamp": "2026-12-12T04:10:47.979Z",
       "reps": "10",
       "checked": true,
-      "rir": "1"
+      "rir": "0"
     }
   },
   "rehab": {
@@ -3467,5 +3467,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-12T04:10:46.280Z"
+  "timestamp": "2026-12-12T04:10:50.993Z"
 }
