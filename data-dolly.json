@@ -3357,6 +3357,12 @@
       "reps": "9",
       "checked": true,
       "rir": "0"
+    },
+    "D3-S3-dom-Negativas de fondo (banco)-1": {
+      "reps": "5",
+      "timestamp": "2026-12-12T04:21:00.140Z",
+      "rir": "1",
+      "checked": true
     }
   },
   "rehab": {
@@ -3481,5 +3487,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-12T04:18:13.858Z"
+  "timestamp": "2026-12-12T04:21:03.152Z"
 }
