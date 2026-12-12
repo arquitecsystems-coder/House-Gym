@@ -3514,6 +3514,11 @@
       "reps": "12",
       "timestamp": "2026-12-12T00:22:04.851Z",
       "checked": true
+    },
+    "N4-S1-a-Elevación de Piernas-3": {
+      "reps": "12",
+      "timestamp": "2026-12-12T00:35:17.618Z",
+      "checked": true
     }
   },
   "rehab": {},
@@ -4396,5 +4401,5 @@
   },
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-12T00:22:07.866Z"
+  "timestamp": "2026-12-12T00:35:20.630Z"
 }
