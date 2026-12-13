@@ -6046,7 +6046,14 @@
     },
     "M8-S5-c-Remo Unilateral (DB)-1": {
       "peso": "50",
-      "timestamp": "2026-12-13T01:12:11.956Z",
+      "timestamp": "2026-12-13T01:18:03.194Z",
+      "reps": "13",
+      "checked": true,
+      "rir": "0"
+    },
+    "M8-S5-c-Remo Unilateral (DB)-2": {
+      "peso": "50",
+      "timestamp": "2026-12-13T01:18:04.452Z",
       "reps": "10",
       "checked": true,
       "rir": "1"
@@ -10987,5 +10994,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-13T01:12:14.968Z"
+  "timestamp": "2026-12-13T01:18:07.466Z"
 }
