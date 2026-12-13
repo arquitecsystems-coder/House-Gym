@@ -6024,8 +6024,15 @@
       "timestamp": "2026-12-13T00:17:39.806Z"
     },
     "M8-S5-c-Press Banca pausada (barra)-1": {
+      "peso": "65",
+      "timestamp": "2026-12-13T00:50:45.451Z",
+      "reps": "8",
+      "checked": true,
+      "rir": "1"
+    },
+    "M8-S5-c-Press Banca pausada (barra)-2": {
       "peso": "62,3",
-      "timestamp": "2026-12-13T00:43:25.390Z",
+      "timestamp": "2026-12-13T00:50:28.369Z",
       "reps": "8",
       "checked": true,
       "rir": "0"
@@ -10966,5 +10973,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-13T00:43:28.393Z"
+  "timestamp": "2026-12-13T00:50:32.626Z"
 }
