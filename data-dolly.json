@@ -3582,7 +3582,9 @@
     },
     "D3-S4-dom-Press inclinado mancuerna (unilateral)-1": {
       "peso": "15",
-      "timestamp": "2026-12-13T14:04:48.139Z"
+      "timestamp": "2026-12-13T14:05:01.634Z",
+      "reps": "6.9",
+      "checked": true
     }
   },
   "rehab": {
@@ -3707,5 +3709,5 @@
   "userProfile": {},
   "foodLibrary": [],
   "mesociclos": {},
-  "timestamp": "2026-12-13T14:04:51.162Z"
+  "timestamp": "2026-12-13T14:05:04.646Z"
 }
