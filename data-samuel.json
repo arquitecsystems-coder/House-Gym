@@ -6057,6 +6057,13 @@
       "reps": "10",
       "checked": true,
       "rir": "1"
+    },
+    "M8-S5-c-Remo Unilateral (DB)-3": {
+      "peso": "50",
+      "timestamp": "2026-12-13T01:25:34.413Z",
+      "reps": "9",
+      "checked": true,
+      "rir": "1"
     }
   },
   "rehab": {
@@ -10994,5 +11001,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-13T01:18:07.466Z"
+  "timestamp": "2026-12-13T01:25:37.421Z"
 }
