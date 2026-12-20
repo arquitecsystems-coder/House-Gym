@@ -6184,6 +6184,12 @@
       "reps": "10",
       "checked": true,
       "rir": "4"
+    },
+    "M8-S6-a-Press Inclinado (DB)-3": {
+      "peso": "33",
+      "timestamp": "2026-12-20T14:20:40.629Z",
+      "reps": "10",
+      "checked": true
     }
   },
   "rehab": {
@@ -11128,5 +11134,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-20T14:19:46.446Z"
+  "timestamp": "2026-12-20T14:20:43.639Z"
 }
