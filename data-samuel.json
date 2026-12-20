@@ -6163,6 +6163,12 @@
       "reps": "8",
       "checked": true,
       "rir": "4"
+    },
+    "M8-S6-a-Remo Pendlay (barra)-3": {
+      "peso": "45",
+      "timestamp": "2026-12-20T13:57:07.550Z",
+      "reps": "8",
+      "checked": true
     }
   },
   "rehab": {
@@ -11107,5 +11113,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-20T13:55:17.648Z"
+  "timestamp": "2026-12-20T13:57:07.081Z"
 }
