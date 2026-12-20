@@ -6170,6 +6170,20 @@
       "reps": "8",
       "checked": true,
       "rir": "3"
+    },
+    "M8-S6-a-Press Inclinado (DB)-1": {
+      "peso": "33",
+      "timestamp": "2026-12-20T14:19:43.432Z",
+      "reps": "10",
+      "checked": true,
+      "rir": "4"
+    },
+    "M8-S6-a-Press Inclinado (DB)-2": {
+      "peso": "33",
+      "timestamp": "2026-12-20T14:19:42.379Z",
+      "reps": "10",
+      "checked": true,
+      "rir": "4"
     }
   },
   "rehab": {
@@ -11114,5 +11128,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-20T13:57:12.345Z"
+  "timestamp": "2026-12-20T14:19:46.446Z"
 }
