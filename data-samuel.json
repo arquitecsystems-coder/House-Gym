@@ -6135,6 +6135,20 @@
       "reps": "5",
       "checked": true,
       "rir": "4"
+    },
+    "M8-S6-a-Press Banca respaldo (barra)-1": {
+      "peso": "45",
+      "timestamp": "2026-12-20T13:40:01.482Z",
+      "reps": "8",
+      "checked": true,
+      "rir": "4"
+    },
+    "M8-S6-a-Press Banca respaldo (barra)-2": {
+      "peso": "45",
+      "timestamp": "2026-12-20T13:40:05.325Z",
+      "reps": "8",
+      "checked": true,
+      "rir": "4"
     }
   },
   "rehab": {
@@ -11079,5 +11093,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-20T13:39:55.835Z"
+  "timestamp": "2026-12-20T13:40:08.330Z"
 }
