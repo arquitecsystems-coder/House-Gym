@@ -6247,6 +6247,13 @@
       "reps": "3",
       "checked": true,
       "rir": "4"
+    },
+    "M8-S6-b-Sentadilla (barra + cuña)-3": {
+      "peso": "65",
+      "timestamp": "2026-12-21T17:21:49.270Z",
+      "reps": "3",
+      "checked": true,
+      "rir": "4"
     }
   },
   "rehab": {
@@ -11191,5 +11198,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-21T17:15:52.085Z"
+  "timestamp": "2026-12-21T17:21:52.278Z"
 }
