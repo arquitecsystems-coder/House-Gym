@@ -6316,6 +6316,10 @@
       "timestamp": "2026-12-21T17:50:19.425Z",
       "reps": "6",
       "checked": true
+    },
+    "nota-sesion-M8-S6-b": {
+      "nota": "Gemelo: Saque 3, 6 y 2 con el pie izquierdo, no requerí ayuda del otro pie para subir solo izquierdo con rom completo arriba y abajo, tal vez un poco de ayuda de manos. Creo que es una mejora abismal.",
+      "timestamp": "2026-12-21T17:51:24.355Z"
     }
   },
   "rehab": {
@@ -11260,5 +11264,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-21T17:50:22.435Z"
+  "timestamp": "2026-12-21T17:51:27.357Z"
 }
