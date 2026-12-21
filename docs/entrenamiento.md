@@ -43,7 +43,7 @@ Convenciones: **Hecho** = medido o registrado. **Inferencia** = conclusión razo
 - cerrar con un plan concreto;
 - si pregunta para revisar o pensar, no se cambia nada.
 
-Actualizado al 9 dic 2026: M8 en la semana 5 (pico). Entran los días G1-G3 · Gemelo izquierdo (6.3, punto 12).
+Actualizado al 21 dic 2026: M8 cerrado; el M9 lleva los días G nuevos (6.3, punto 13).
 
 ---
 
@@ -308,6 +308,16 @@ Cada tarjeta muestra el RIR en el que debería quedar la serie esa semana.
     - **En la app:** son tres días (G1, G2, G3) con la misma sesión, porque la clave del registro es por semana y día: un solo día guardaba una sesión por semana y la segunda pisaba la primera. Se hacen en orden; si una semana salen dos, el G3 queda vacío. Cada uno lleva `extra: true` y `desdeSemana: 5`: de la S1 a la S4 no aparecen (y sus chips dicen "no aplica"), para que el balance del M8 no los lea como sesiones faltantes; es un cambio solo del pico y la descarga. En el M9 existen desde la S1. No cuenta para elegir el día que toca (el flotante sigue A → B → C → D) ni para la adherencia del generador. Sí marca el punto de completado en su pestaña.
     - **Regla práctica:** no hacerlo el día antes del día B (triple pesado en el pico).
     - **Hitos para el M9** (cada 2 semanas): primera elevación completa a una pierna en el piso con la izquierda → igualar a la derecha en el piso (~15-20) → primera completa en escalón → igualar en escalón (~10).
+13. **Días G del M9 (21 dic): loma + bloque en casa.**
+    - **Hecho:** en el M8 solo se hicieron 2 de 6 días G (9 y 10 dic; después, la mudanza). Sóleo con 10 lb (27 reps): demasiado liviano.
+    - **Hecho (nota del B de la S6, 21 dic):** con la izquierda sola, en el **escalón** y con recorrido completo, 3, 6 y 2 reps, con algo de apoyo de manos. El 9 dic llegaba a 2/4 del recorrido. **Hito 3 del Plan Tobillo** (primera elevación completa en escalón). **Inferencia:** avance sobre todo neural, más la caminata diaria en loma; los G casi no se hicieron.
+    - **Semana del usuario:** A · G · B · G · C · G · D. Cada G va entre dos días de pesas: loma día de por medio (regla del Plan Tobillo) y 48 h entre estímulos de antebrazo, cuello y trapecio. No queda día libre: por eso los G van a RIR 1-2, nunca al fallo; si el tobillo no pasa la regla de 24-48 h, ese G se hace sin loma.
+    - **Loma:** 1 km de bajada + 1 km de subida para empezar; +10-15% por semana si se cumple la regla de 24 h dos veces seguidas. Subir en zigzag y con pasos cortos; bajar con pasos cortos, sin trotar. En la nota: distancia y desnivel. Ortopedista si a las 72 h no mejora, hinchazón que no baja, dolor puntual sobre la placa externa o dolor en reposo.
+    - **Bloque en casa, después de la loma (~25-30 min, en pares):** elevación a una pierna izq en escalón 3×3-15 (con 15 en las 3: mancuerna); sóleo sentado con el talón colgando 3×12-15 (33 lb); curl de muñeca 3×12-20 + extensión de muñeca 2×12-20; agarre 3 series (colgado en G1 y G3, sostén de barra doble prono con más peso que el RDL en G2; segundos en reps); encogimientos 3×10-20 con pausa arriba; cuello en 4 direcciones (flexión, extensión, laterales), disco con toalla, 15-25 reps, **1 serie en S1-S2** y 2 desde la S3.
+    - **Por qué cada cosa:** agujetas de antebrazo y trapecio tras la mudanza (**hecho**; las agujetas marcan estímulo nuevo, no debilidad, pero los flexores de muñeca y el trapecio superior tenían 0 series dinámicas). En el RDL a ~75 kg se le abre la mano: falta de **agarre de sostén**, que no se arregla con curl de muñeca sino sosteniendo carga. El peso muerto convencional no cubre el trapecio superior mejor que el RDL (los dos son isométricos para él). Cuello: el entrenamiento normal no lo hace crecer (Conley y colaboradores, 1997); entrenar excéntrico y concéntrico por separado no tiene respaldo para tamaño.
+    - **Salen:** isométrico arriba y parciales (superados por el hito). El excéntrico en escalón sigue en B y D.
+    - **Volumen semanal:** gemelo izquierdo 9 series, flexores de muñeca 9, extensores 6, agarre 9, trapecio 9, cuello 3 (S1-S2) a 6 por dirección.
+    - **En la app:** el M8 lleva `siguiente` (plan y títulos de G1-G3); el generador los pone en el M9 en vez de copiar los G del M8.
 
 ### 6.4 Volumen semanal efectivo del M8
 
@@ -502,6 +512,7 @@ En la app es el módulo "movilidad"; internamente se llama "rehab".
 5. **Cut:** pliegues y fotos una vez al mes, siempre en las mismas condiciones. Un DEXA opcional para calibrar.
 6. **Movilidad:** retomar la sesión diaria y medir el tobillo, el straddle y los splits.
 7. **Días G1-G3 (gemelo izquierdo):** hacerlo en los días sin entreno de la S5 y la S6. En la S6, test en los dos lados: reps completas a una pierna en el piso y en el escalón. En el M9, programarlo con los hitos (6.3, punto 12). El generador avisa "sin registros" en el isométrico porque el peso es 0: revisarlo a mano.
+8. **M9, días G:** primera semana para calibrar cargas (sóleo, muñeca, encogimientos, sostén de barra son supuestos). Revisar en la S2: cuello a 2 series, y si el G anterior al B baja la sentadilla o el RDL. La elevación de talón de B y D sigue con el texto viejo ("sube con los dos pies"): la izquierda ya completa en escalón.
 
 ## 11. Cómo funciona la app (para leer y revisar)
 

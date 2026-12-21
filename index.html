@@ -1404,6 +1404,45 @@
 
 // Gemelo izquierdo del M8 (9 dic): la misma sesión en G1, G2 y G3, los días sin entreno.
 // Tres días aparte porque la clave del registro es por semana y día: un solo día E guardaba una sesión por semana.
+// Días G del bloque siguiente al M8 (decidido el 21 dic): loma + bloque en casa, A · G · B · G · C · G · D.
+// El generador los usa en lugar de copiar los G del M8 (siguiente.plan). Agarre: colgado en G1 y G3, sostén de barra en G2.
+function bloqueGM9(agarre) {
+  const cuello = function(dir, pos) {
+    return { nombre: "Cuello " + dir + " (disco)", series: 2, rol: "accesorio",
+      info: pos + " Disco sobre una toalla; recorrido completo, lento, sin rebote. Anota las libras del disco en el peso. S1 y S2: UNA sola serie con 0-2.5 lb (deja la segunda vacía). Desde la S3, las dos. Con 25 reps limpias, sube un microdisco.",
+      semanas: ["0-2.5 lb x 15-25 (1 serie)","x 15-25 (1 serie)","x 15-25","x 15-25","x 15-25","x 15 (descarga)"] };
+  };
+  const g = [
+    { nombre: "Elevación a una pierna izq en escalón (DB)", series: 3, rol: "accesorio",
+      info: "Solo izquierda, en el escalón: talón abajo hasta donde no aparezca el dolor del frente del tobillo y arriba hasta la punta. Manos solo para el equilibrio, sin empujar. Reps completas; anota 0 en el peso. Con 15 en las 3 series: mancuerna. Después de la loma, nunca antes.",
+      semanas: ["Peso corporal x 3-15","x 3-15","x 3-15","x 3-15","x 3-15","Peso corporal x 5 (descarga)"] },
+    { nombre: "Sóleo sentado talón colgando (DB)", series: 3, rol: "accesorio",
+      info: "Solo izquierda. Sentado, punta sobre un disco o escalón y el talón colgando; mancuerna sobre la rodilla. En el M8 se hizo con 10 lb (27 reps): demasiado liviano.",
+      semanas: ["33 lb x 12-15","x 12-15","x 12-15","x 12-15","x 12-15","25 lb x 12 (descarga)"] },
+    { nombre: "Curl de muñeca (DB)", series: 3, rol: "accesorio",
+      info: "Flexores (la parte de abajo del antebrazo). Sentado, antebrazos sobre los muslos, palmas arriba; baja la mancuerna hasta abrir un poco los dedos y sube. En par con la extensión de muñeca.",
+      semanas: ["20 lb x 12-20","x 12-20","x 12-20","x 12-20","x 12-20","15 lb x 12 (descarga)"] },
+    { nombre: "Extensión de muñeca (DB)", series: 2, rol: "accesorio",
+      info: "Extensores (la parte de arriba del antebrazo). Igual que el curl de muñeca pero con las palmas hacia abajo.",
+      semanas: ["10 lb x 12-20","x 12-20","x 12-20","x 12-20","x 12-20","10 lb x 10 (descarga)"] },
+    agarre === "sosten"
+      ? { nombre: "Sostén de barra doble prono (barra)", series: 3, rol: "accesorio",
+          info: "Agarre de sostén para dejar los straps en el RDL. Las dos palmas hacia ti, barra a la altura de los muslos (desde el rack o bloques), sin moverla. En reps anota los SEGUNDOS. Más peso que el RDL.",
+          semanas: ["80kg x 10-20","x 10-20","x 10-20","x 10-20","x 10-20","60kg x 10 (descarga)"] }
+      : { nombre: "Colgado en barra", series: 3, rol: "accesorio",
+          info: "Agarre de sostén. Colgado con las dos manos, brazos estirados. En reps anota los SEGUNDOS, al máximo. Con más de 60 s en las 3: agrega peso.",
+          semanas: ["Peso corporal x máx","x máx","x máx","x máx","x máx","x 20 s (descarga)"] },
+    { nombre: "Encogimientos (DB)", series: 3, rol: "accesorio",
+      info: "Trapecio superior: el RDL y el peso muerto solo lo trabajan en isométrico. Pausa de 1 s arriba. En par con el cuello.",
+      semanas: ["60 lb x 10-20","x 10-20","x 10-20","x 10-20","x 10-20","45 lb x 12 (descarga)"] },
+    cuello("flexión", "Boca arriba en el banco, cabeza fuera, disco sobre la frente; mentón al pecho."),
+    cuello("extensión", "Boca abajo en el banco, cabeza fuera, disco en la nuca."),
+    cuello("lateral izquierda", "De lado sobre el lado derecho, disco en la sien izquierda; oreja al hombro izquierdo."),
+    cuello("lateral derecha", "De lado sobre el lado izquierdo, disco en la sien derecha; oreja al hombro derecho."),
+  ];
+  return g;
+}
+
 function gemeloIzqM8() {
   return [
     { nombre: "Isométrico arriba gemelo izq (DB)", series: 4, rol: "accesorio",
@@ -2519,6 +2558,11 @@ const MESOCICLOS = {
     mancuernas: "ajustables",
     flotante: true,
     rirObjetivo: true,
+    // Lo que el generador pone en el bloque siguiente en lugar de copiar estos días (chat del 21 dic)
+    siguiente: {
+      titulos: { g1: "G1 · Loma + gemelo, antebrazo, cuello", g2: "G2 · Loma + gemelo, antebrazo, cuello", g3: "G3 · Loma + gemelo, antebrazo, cuello" },
+      plan: { g1: bloqueGM9("colgado"), g2: bloqueGM9("sosten"), g3: bloqueGM9("colgado") },
+    },
     dias: [
       { key: "a", label: "A", titulo: "Torso — Pesado" },
       { key: "b", label: "B", titulo: "Pierna — Pesado" },
@@ -7465,6 +7509,8 @@ function generarSiguienteMeso(baseKey) {
   const ctx = { resumen: [], avisos: [], arranques: {}, cambios: {} };
   const plan = {};
   base.dias.forEach(function(d) {
+    const nuevoDia = base.siguiente && base.siguiente.plan && base.siguiente.plan[d.key];
+    if (nuevoDia) { plan[d.key] = JSON.parse(JSON.stringify(nuevoDia)); ctx.resumen.push('Día ' + d.label + ': bloque nuevo diseñado en el chat (' + nuevoDia.length + ' ejercicios), no se calcula desde el ' + baseKey + '.'); return; } // diseñado en el chat, sin progresión desde el bloque anterior
     plan[d.key] = (base.plan[d.key] || []).map(function(ej) { return generarEjercicio(ej, baseKey, d.key, ctx); });
   });
   // Adherencia: días con algún registro vs días planeados (sin la descarga)
@@ -7480,7 +7526,7 @@ function generarSiguienteMeso(baseKey) {
   const anio = (fechas[0].match(/20\d\d/) || ['2026'])[0];
   return { key: key, meso: {
     label: key + ' — ' + anio, semanas: base.semanas, fechas: fechas, modelo: base.modelo,
-    mancuernas: base.mancuernas, flotante: base.flotante, rirObjetivo: base.rirObjetivo, dias: JSON.parse(JSON.stringify(base.dias)).map(function(d) { delete d.desdeSemana; return d; }), plan: plan,
+    mancuernas: base.mancuernas, flotante: base.flotante, rirObjetivo: base.rirObjetivo, dias: JSON.parse(JSON.stringify(base.dias)).map(function(d) { delete d.desdeSemana; if (base.siguiente && base.siguiente.titulos && base.siguiente.titulos[d.key]) d.titulo = base.siguiente.titulos[d.key]; return d; }), plan: plan,
     generado: { desde: baseKey, fecha: (function(h) { return h.getFullYear() + '-' + String(h.getMonth() + 1).padStart(2, '0') + '-' + String(h.getDate()).padStart(2, '0'); })(new Date()), ts: new Date().toISOString(),
       resumen: ctx.resumen, avisos: ctx.avisos, adherencia: hechos + '/' + total + ' sesiones' },
   } };
