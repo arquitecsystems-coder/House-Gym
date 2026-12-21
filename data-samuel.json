@@ -6226,6 +6226,13 @@
       "reps": "6",
       "checked": true,
       "rir": "4"
+    },
+    "M8-S6-a-Press Francés (barra)-3": {
+      "peso": "25",
+      "timestamp": "2026-12-20T17:02:24.655Z",
+      "reps": "6",
+      "checked": true,
+      "rir": "4"
     }
   },
   "rehab": {
@@ -11170,5 +11177,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-20T14:33:42.157Z"
+  "timestamp": "2026-12-21T16:54:22.123Z"
 }
