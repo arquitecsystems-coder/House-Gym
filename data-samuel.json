@@ -6327,6 +6327,13 @@
       "reps": "10",
       "checked": true,
       "rir": "3"
+    },
+    "M8-S6-b-Curl Martillo (DB)-2": {
+      "peso": "20",
+      "timestamp": "2026-12-21T17:56:14.042Z",
+      "reps": "10",
+      "checked": true,
+      "rir": "4"
     }
   },
   "rehab": {
@@ -11271,5 +11278,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-21T17:53:09.122Z"
+  "timestamp": "2026-12-21T17:56:17.051Z"
 }
