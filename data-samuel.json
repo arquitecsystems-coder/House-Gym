@@ -6432,21 +6432,21 @@
       "checked": true,
       "rir": "2"
     },
-    "MC-S1-a-Copa a dos manos (DB)-1": {
+    "MC-S1-a-Press Francés (barra)-1": {
       "peso": "41,5",
       "timestamp": "2026-12-22T17:21:24.567Z",
       "reps": "8",
       "checked": true,
       "rir": "3"
     },
-    "MC-S1-a-Copa a dos manos (DB)-2": {
+    "MC-S1-a-Press Francés (barra)-2": {
       "peso": "41,5",
       "timestamp": "2026-12-22T17:21:35.807Z",
       "reps": "7",
       "checked": true,
       "rir": "3"
     },
-    "MC-S1-a-Copa a dos manos (DB)-3": {
+    "MC-S1-a-Press Francés (barra)-3": {
       "peso": "41,5",
       "timestamp": "2026-12-22T17:29:23.083Z",
       "reps": "7",
@@ -11403,5 +11403,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-22T18:23:37.000Z"
+  "timestamp": "2026-12-22T19:12:56.363Z"
 }
