@@ -6371,7 +6371,9 @@
     },
     "MC-S1-a-Dominada (viga)-1": {
       "peso": "0",
-      "timestamp": "2026-12-22T16:34:22.596Z"
+      "timestamp": "2026-12-22T16:34:24.011Z",
+      "reps": "8",
+      "checked": true
     }
   },
   "rehab": {
@@ -11316,5 +11318,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-22T16:34:21.636Z"
+  "timestamp": "2026-12-22T16:34:27.022Z"
 }
