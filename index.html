@@ -2645,6 +2645,99 @@ const MESOCICLOS = {
       g3: gemeloIzqM8(),
     }
   },
+  "MC": {
+    label: "MC \u2014 Calibraci\u00f3n",
+    semanas: 2,
+    fechas: ["22\u201328 dic","29 dic\u20134 ene 2027"],
+    modelo: "doble_progresion",
+    mancuernas: "ajustables",
+    flotante: true,
+    nota: "Miniciclo de calibraci\u00f3n (22 dic \u2013 4 ene). No hay progresi\u00f3n: el objetivo es convertir seis supuestos en datos y medir la banca real. Cargas al nivel de la S4 del M8, RIR 2-3, salvo banca. Rotaci\u00f3n continua A\u2192B\u2192C\u2192D: el d\u00eda no se reinicia cada semana.",
+    dias: [
+      { key: "a", label: "A", titulo: "Torso \u2014 Pesado" },
+      { key: "b", label: "B", titulo: "Pierna \u2014 Pesado" },
+      { key: "c", label: "C", titulo: "Torso \u2014 T\u00e9cnico" },
+      { key: "d", label: "D", titulo: "Calibraci\u00f3n" },
+    ],
+    plan: {
+      a: [
+        { nombre: "Press Banca (barra)", series: 1, rol: "fuerza",
+          info: "SERIE TOP. Rampa: 15x8, 35x5, 45x4, 55x3, 65x2, 71.8x1. Luego UNA serie buscando RIR 1, no un peso fijo: el single de 71.8 te dice si ir a 77.3 o bajar a 75. Escapulas retraidas y deprimidas ANTES de sacar la barra; si se pierde la posicion o aparece el punzon del manguito, la serie termina ahi. Graba de lado.",
+          semanas: ["~77.3kg x 5 (RIR 1) \u2014 buscar el RIR, no el peso","Single o triple: lo decide la S1"] },
+        { nombre: "Press Banca 2a pesada (barra)", series: 1, rol: "fuerza",
+          info: "Mismo peso de la serie top. Reps maximas parando a RIR 1. No al fallo.",
+          semanas: ["Mismo peso del top, AMRAP a RIR 1","Mismo peso del top, AMRAP a RIR 1"] },
+        { nombre: "Press Banca respaldo (barra)", series: 1, rol: "fuerza",
+          info: "85% del peso de la serie top del dia, redondeado hacia abajo a carga real. Top 77.3 -> 65kg. Top 75 -> 63.4kg.",
+          semanas: ["85% del top x 8","85% del top x 8"] },
+        { nombre: "Dominada (viga)", series: 3, rol: "accesorio",
+          info: "CALIBRAR. Reps maximas parando a RIR 1, no al fallo. Si no salen 5, banda de asistencia colgada de la viga. Anota reps de cada serie y si usaste banda. Agarre grueso: el antebrazo puede ceder antes que el dorsal, es esperado.",
+          semanas: ["Peso corporal x maximas (RIR 1)","x maximas (RIR 1)"] },
+        { nombre: "Press Inclinado (DB)", series: 3, rol: "secundario",
+          semanas: ["50 lb x 8-12 (RIR 2-3)","x 8-12 (RIR 2-3)"] },
+        { nombre: "Curl B\u00edceps (barra)", series: 3, rol: "accesorio", ancla: true,
+          semanas: ["31.1kg x 6-8 (RIR 2-3)","x 6-8 (RIR 2-3)"] },
+        { nombre: "Press Franc\u00e9s (barra)", series: 3, rol: "accesorio", ancla: true,
+          info: "Ultimo bloque con este ejercicio: en el M9 lo reemplazan los fondos. Topa en el codo por la torsion de la barra recta, no en el triceps.",
+          semanas: ["31.1kg x 6-8 (RIR 2-3)","x 6-8 (RIR 2-3)"] },
+      ],
+      b: [
+        { nombre: "Sentadilla (barra + cu\u00f1a)", series: 3, rol: "fuerza",
+          semanas: ["98.9kg x 3 (RIR 2)","x 3 (RIR 2)"] },
+        { nombre: "RDL sin flexi\u00f3n de rodilla (barra)", series: 3, rol: "fuerza",
+          info: "Limite duro: nunca RIR 0. Si la serie va a quedar en RIR 0, corta en la rep anterior.",
+          semanas: ["75kg x 5 (RIR 2-3)","x 5 (RIR 2-3)"] },
+        { nombre: "Elevaci\u00f3n Lateral (DB)", series: 3, rol: "accesorio",
+          info: "SUBE de 20 a 25 lb. Llevaba 5 sesiones atascada en 20: el salto de perilla es del 25% y el minimo del rango lo hacia imposible. Espera 8-10 reps y reconstruye. Caer bajo el rango es el diseno, no un fallo.",
+          semanas: ["25 lb x 8-20","x 8-20"] },
+        { nombre: "Curl Martillo (DB)", series: 2, rol: "accesorio",
+          info: "SUBE de 28.5 a 33 lb. En la S5 del M8 dio 13 de 15 reps. Salto del 15.8%, aterriza dentro de rango.",
+          semanas: ["33 lb x 8-15","x 8-15"] },
+        { nombre: "Elevaci\u00f3n de tal\u00f3n a una pierna (DB)", series: 3, rol: "accesorio",
+          info: "ACTUALIZADO (21 dic): la izquierda YA completa el recorrido en escalon sin apoyo del otro pie (3, 6 y 2 reps). Las dos piernas a una pierna normal, en escalon y con rango completo. Sin carga anota 0; reps de la izquierda.",
+          semanas: ["Peso corporal x 6-15","x 6-15"] },
+        { nombre: "Dragon Flag", series: 3, rol: "core",
+          info: "Nivel 4 (muslo a 135 grados). El nivel 3 anotado en S3-S4 del M8 fue error de registro: todo el bloque fue nivel 4. Anota el NIVEL en la casilla de peso.",
+          semanas: ["Nivel 4 x 6-10","x 6-10"] },
+      ],
+      c: [
+        { nombre: "Press Banca pausada (barra)", series: 3, rol: "tecnico",
+          info: "1-2 s de pausa en el pecho. Es lo que mas te ha ayudado con la salida del pecho; se queda.",
+          semanas: ["65kg x 6-8 (RIR 2)","x 6-8 (RIR 2)"] },
+        { nombre: "Remo Unilateral (DB)", series: 3, rol: "secundario",
+          info: "SUBE de 50 a 55 lb: en la S5 del M8 la serie 1 dio 13 reps, por encima del tope del rango.",
+          semanas: ["55 lb x 8-12","x 8-12"] },
+        { nombre: "Aperturas (DB)", series: 3, rol: "accesorio",
+          info: "Acaba de saltar a 25 lb en la S5 del M8 (+16.8% en el bloque). Dejar asentar.",
+          semanas: ["25 lb x 10-20","x 10-20"] },
+        { nombre: "Pullover (DB)", series: 3, rol: "accesorio",
+          info: "NO subir. Viene en caida (-6.7% en el M8) y es 4o del dia: eso es fatiga de posicion, no falta de carga. Mantener 33 lb y observar.",
+          semanas: ["33 lb x 10-15","x 10-15"] },
+        { nombre: "Curl B\u00edceps (barra)", series: 2, rol: "tecnico",
+          semanas: ["25kg x 10-15","x 10-15"] },
+        { nombre: "Press Franc\u00e9s (barra)", series: 2, rol: "tecnico",
+          semanas: ["25kg x 10-15","x 10-15"] },
+      ],
+      d: [
+        { nombre: "Curl N\u00f3rdico Asistido", series: 3, rol: "patron_motor",
+          info: "CALIBRAR. Banda colgada de la viga por delante y arriba, pasada bajo el pecho. Los pies van anclados aparte (barra cargada en el piso detras de los talones): la banda da asistencia, no sujeta los pies. Busca la banda que te deje controlar la bajada 5-6 reps. Anota que banda usaste. VA PRIMERO del dia: no tiene perilla para absorber fatiga.",
+          semanas: ["Banda x 5-8 \u2014 calibrar montaje","x 5-8"] },
+        { nombre: "Hip Thrust (barra)", series: 3, rol: "accesorio",
+          info: "CALIBRAR. Arranca en 55kg. Si sale a RIR 4+ sube a 70 la proxima; si no llegas a 8 reps baja a 45. ANOTA SIEMPRE EL PESO TOTAL CON BARRA INCLUIDA: en el M8 quedo 25kg y en el M7 45kg, y no sabemos cual convencion era.",
+          semanas: ["55kg x 8-12 (RIR 2-3)","x 8-12"] },
+        { nombre: "B\u00falgara (DB)", series: 3, rol: "accesorio",
+          info: "CALIBRAR. Sube un escalon, de 25 a 28.5 lb. La nota de 'demasiado liviana' salia solo de la serie 1 (RIR 4); las series 2 y 3 quedaron a RIR 3 y 2 dentro de rango. Mismo peso en las dos piernas; anota las reps de la IZQUIERDA.",
+          semanas: ["28.5 lb x 8-12","x 8-12"] },
+        { nombre: "Copa a una mano (DB)", series: 2, rol: "accesorio",
+          info: "CALIBRAR. BAJA de 25 a 20 lb: en el M8 dio 9 reps a RIR 1 con rango 10-15, por debajo del minimo. Estaba pesada, no liviana.",
+          semanas: ["20 lb x 10-15","x 10-15"] },
+        { nombre: "Elevaci\u00f3n de tal\u00f3n a una pierna (DB)", series: 2, rol: "accesorio",
+          semanas: ["Peso corporal x 6-15","x 6-15"] },
+        { nombre: "Crunch Abdominal", series: 2, rol: "core",
+          semanas: ["20kg x 12-20","x 12-20"] },
+      ],
+    }
+  },
 };
 
 // RMs de referencia
@@ -2676,7 +2769,7 @@ const RMS_REFERENCIA = {
 // CONFIG POR USUARIO
 // ============================================================
 const USUARIOS = {
-  samuel: { mesociclos: ['M4', 'M5', 'M6', 'M7', 'M8'], tieneRehab: true,  renderTest: null, tieneEquipo: true },
+  samuel: { mesociclos: ['M4', 'M5', 'M6', 'M7', 'M8', 'MC'], tieneRehab: true,  renderTest: null, tieneEquipo: true },
   dolly:  { mesociclos: ['D1','D2','D3'], tieneRehab: false, renderTest: null },
   nata:   { mesociclos: ['N1','N2','N3','N4'], tieneRehab: false, renderTest: null, tieneHabitos: true },
 };
@@ -3801,6 +3894,7 @@ const DEMOS = {
   "isometrico arriba (doble banda)": "r1XNRYB",
   "isometrico arriba (banda gruesa)": "r1XNRYB",
   "retracciones escapulares colgada": "uTBt1HV",
+  "dominada (viga)": "r1XNRYB",
   "dominada asistida (doble banda)": "r1XNRYB",
   "dominada asistida (practica)": "r1XNRYB",
   "flexion inclinada (mesa) + negativas en banco": "B1EVP9F",
@@ -7679,6 +7773,31 @@ function diaCompleto(meso, semana, dia) {
   );
 }
 
+// Rotacion continua de dias flotantes (22 dic 2026).
+// Antes el dia se elegia como "el primer dia de LA SEMANA sin completar", asi que
+// cada lunes el ciclo volvia a empezar en A. Con 3 sesiones reales por semana eso
+// mataba siempre el mismo dia: en el M8 el dia D se hizo 1 de 6 veces (A 6/6, B 6/6,
+// C 4/6, D 1/6) y con el se fueron isquios (43% del plan) y gluteo (41%).
+// Ahora el ciclo A->B->C->D continua donde quedo, sin reiniciarse por semana.
+// La alternancia torso/pierna la garantiza el propio ciclo, no el reinicio.
+function proximoDiaCiclo(meso, dias) {
+  if (!dias.length) return null;
+  let ultTs = '', ultDia = null, ultSem = null;
+  const pref = meso + '-S';
+  for (const k in state.registros) {
+    if (k.indexOf(pref) !== 0) continue;
+    const r = state.registros[k];
+    if (!r || !r.timestamp) continue;
+    const p = k.split('-');
+    if (dias.indexOf(p[2]) === -1) continue;
+    if (r.timestamp > ultTs) { ultTs = r.timestamp; ultDia = p[2]; ultSem = parseInt(p[1].slice(1)); }
+  }
+  if (!ultDia) return dias[0];
+  // Si la ultima sesion quedo a medias, seguir en ella en vez de avanzar
+  if (!diaCompleto(meso, ultSem, ultDia)) return ultDia;
+  return dias[(dias.indexOf(ultDia) + 1) % dias.length];
+}
+
 // ============================================================
 // PERSISTENCIA LOCAL
 // ============================================================
@@ -8196,7 +8315,7 @@ function initApp() {
     const diasMeso = MESOCICLOS[pos.meso].dias.filter(d => !d.extra).map(d => d.key);
     // Días flotantes (M8+): abre el primer día de la semana que no esté completo
     state.dia = MESOCICLOS[pos.meso].flotante
-      ? (diasMeso.find(k => !diaCompleto(pos.meso, pos.semana, k)) || diasMeso[diasMeso.length - 1])
+      ? (proximoDiaCiclo(pos.meso, diasMeso) || diasMeso[0])
       : (diasMeso.includes(diaSemana) ? diaSemana : diasMeso[0]);
   } else if (userMesos.length > 0) {
     const saved = localStorage.getItem(uk('forge-position'));
