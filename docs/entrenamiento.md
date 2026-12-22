@@ -317,7 +317,7 @@ Cada tarjeta muestra el RIR en el que debería quedar la serie esa semana.
     - **Bloque en casa, después de la loma (~25-30 min, en pares):** elevación a una pierna izq en escalón 3×3-15 (con 15 en las 3: mancuerna); sóleo sentado con el talón colgando 3×12-15 (33 lb); curl de muñeca 3×12-20 + extensión de muñeca 2×12-20; agarre 3 series (colgado en G1 y G3, sostén de barra doble prono con más peso que el RDL en G2; segundos en reps); encogimientos 3×10-20 con pausa arriba; cuello en 4 direcciones (flexión, extensión, laterales), disco con toalla, 15-25 reps, **1 serie por dirección en el MC** (estímulo nuevo) y 2 desde el M9.
     - **Por qué cada cosa:** agujetas de antebrazo y trapecio tras la mudanza (**hecho**; las agujetas marcan estímulo nuevo, no debilidad, pero los flexores de muñeca y el trapecio superior tenían 0 series dinámicas). En el RDL a ~75 kg se le abre la mano: falta de **agarre de sostén**, que no se arregla con curl de muñeca sino sosteniendo carga. El peso muerto convencional no cubre el trapecio superior mejor que el RDL (los dos son isométricos para él). Cuello: el entrenamiento normal no lo hace crecer (Conley y colaboradores, 1997); entrenar excéntrico y concéntrico por separado no tiene respaldo para tamaño.
     - **Salen:** isométrico arriba y parciales (superados por el hito). El excéntrico en escalón sigue en B y D.
-    - **Volumen semanal:** gemelo izquierdo 9 series, flexores de muñeca 9, extensores 6, agarre 9, trapecio 9, cuello 3 (S1-S2) a 6 por dirección.
+    - **Volumen semanal:** gemelo izquierdo 9 series, flexores de muñeca 9, extensores 6, agarre 9, trapecio 9, cuello 3 por dirección en el MC y 6 en el M9.
     - **En la app:** G1-G3 están en el MC con `extra: true` (la rotación continua A → B → C → D los ignora; en un día G se entra a su pestaña). Las cargas del MC son supuestos a calibrar. El M9 los hereda del MC con el generador; `siguiente.ejercicios` del MC sube el cuello a 2 series.
 
 ### 6.4 Volumen semanal efectivo del M8
@@ -559,7 +559,7 @@ Por eso el MC mide la banca de verdad (sección 9.6) y el M9 pasa a **2 series p
 
 **Protocolo de banca:** ver `CLAUDE.md`, sección de progresión. Resumen: serie top buscando RIR 1 (no un peso fijo) + 2ª pesada al mismo peso a RIR 1 + 1×8 al 85%. La sesión A1 decide si la A2 es **single real con 95 de objetivo** o triple a RIR 0-1.
 
-**Lo que no entra:** días G (el gemelo sigue en B y D; los G con loma vuelven en el M9) y nórdico inverso (2 series en todo el M8, opcional, ocupa espacio en el día que menos tiene).
+**Días G: sí entran** (decisión del usuario del 22 dic, que reemplaza lo planeado aquí de dejarlos para el M9): G1-G3 con loma y el bloque de 6.3, punto 13, cuello a 1 serie por dirección; sirven también para calibrar sus cargas. **Lo que no entra:** nórdico inverso (2 series en todo el M8, opcional, ocupa espacio en el día que menos tiene).
 
 ## 10. Pendientes
 
@@ -571,7 +571,7 @@ Por eso el MC mide la banca de verdad (sección 9.6) y el M9 pasa a **2 series p
 6. **Peso muerto: decisión aplazada al final del cut.** Con su equipo, bisagra de cadera cargada = RDL o peso muerto, no hay tercera opción (nórdico y curles son flexión de rodilla; hip thrust es glúteo en posición corta; buenos días es más costo lumbar, no menos). Lo que el peso muerto suma sobre el RDL es trapecio, agarre y masa general — las tres ya están como accesorios sueltos en los días G del M9. Lo que resta es estímulo de isquio en largo y presupuesto lumbar y nervioso, que en déficit es la peor relación beneficio/fatiga del programa.
 7. **Cut:** 8 pesajes en 6 semanas; la "semana 4" del plan es **una sola medición**. Sin pliegues nuevos desde el reinicio del 24 nov. Pesarse a diario es lo más barato de la lista y es lo que decide si el cut llega al 7% en febrero.
 8. **Movilidad:** 7 días de 41 en la ventana del M8 (17%), último registro el 4 dic. Retomar y medir tobillo, straddle y splits.
-9. **Días G del M9:** primera semana para calibrar cargas (sóleo, muñeca, encogimientos, sostén de barra son supuestos). Revisar en la S2 si el G anterior al B baja la sentadilla o el RDL.
+9. **Días G (desde el MC):** primera vez de cada ejercicio = calibración (sóleo, muñeca, encogimientos y sostén de barra son supuestos). Al cerrar el MC, revisar si el G anterior al B baja la sentadilla o el RDL. En el M9 el cuello pasa a 2 series por dirección.
 10. **Búlgara y nórdico inverso siguen sin datos** (3 y 2 series en todo el M8). Cualquier decisión sobre ellos en el M9 es a ciegas hasta que el MC los mida.
 
 ## 11. Cómo funciona la app (para leer y revisar)
