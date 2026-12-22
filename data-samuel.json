@@ -6455,9 +6455,24 @@
     },
     "MC-S1-a-Copa a dos manos (DB)-1": {
       "peso": "41,5",
-      "timestamp": "2026-12-22T19:14:25.489Z",
+      "timestamp": "2026-12-22T19:14:28.009Z",
       "reps": "8",
-      "checked": true
+      "checked": true,
+      "rir": "3"
+    },
+    "MC-S1-a-Copa a dos manos (DB)-2": {
+      "peso": "41,5",
+      "timestamp": "2026-12-22T19:14:37.983Z",
+      "reps": "7",
+      "checked": true,
+      "rir": "3"
+    },
+    "MC-S1-a-Copa a dos manos (DB)-3": {
+      "peso": "41,5",
+      "timestamp": "2026-12-22T19:14:41.431Z",
+      "reps": "7",
+      "checked": true,
+      "rir": "2"
     }
   },
   "rehab": {
@@ -11409,5 +11424,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-22T19:14:24.887Z"
+  "timestamp": "2026-12-22T19:14:44.436Z"
 }
