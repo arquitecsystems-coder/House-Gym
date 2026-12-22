@@ -6348,6 +6348,10 @@
       "reps": "6",
       "checked": true,
       "rir": "4"
+    },
+    "MC-S1-a-Press Banca (barra)-1": {
+      "peso": "75",
+      "timestamp": "2026-12-22T15:58:52.426Z"
     }
   },
   "rehab": {
@@ -11292,5 +11296,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-22T15:44:17.290Z"
+  "timestamp": "2026-12-22T15:58:55.450Z"
 }
