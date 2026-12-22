@@ -6445,6 +6445,13 @@
       "reps": "7",
       "checked": true,
       "rir": "3"
+    },
+    "MC-S1-a-Press Francés (barra)-3": {
+      "peso": "41,5",
+      "timestamp": "2026-12-22T17:29:23.083Z",
+      "reps": "7",
+      "checked": true,
+      "rir": "2"
     }
   },
   "rehab": {
@@ -11396,5 +11403,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-22T17:21:38.811Z"
+  "timestamp": "2026-12-22T17:29:26.093Z"
 }
