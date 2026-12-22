@@ -113,6 +113,16 @@ Headers de sección usan mayúscula solo en la primera letra ("Pesos", "Objetivo
 - Se quitó el contador "4s" de la derecha (eran 4 SERIES, no segundos; repetía "4 series" de la línea de abajo). A la derecha: botón ▶ y, con todas las series marcadas, "✓ hecho".
 - El RIR de la sesión va en una pastilla verde al lado del nombre (`rirPillHtml`), no en gris en la línea de abajo. Sale de `rirObjetivo` (mesos con `rirObjetivo: true`, hoy solo el M8) o, en el RDL por RIR, de `prog.rirPlan`. En el pico de los lineales no hay pastilla (es test). Los mesos de Dolly y Nata no tienen RIR objetivo salvo el RDL de N3/N4.
 
+## Series de aproximación (22 dic 2026, ensayo en el MC; Samuel)
+
+- Usuarios con `aproximacion: true` en `USUARIOS` (hoy solo Samuel): el botón ↗ de la tarjeta reemplaza al GIF (a Samuel el GIF no le sirve) y abre las series de aproximación. Dolly y Nata siguen con el GIF. Solo en el mesociclo activo (`demoVisible`).
+- Se CALCULAN cada sesión (`apxSeries`) desde el peso de trabajo de hoy (`apxTrabajo`: objetivo de la sugerencia → peso escrito en la semana → último peso registrado en el bloque → plan de la S1). No se escriben en el plan, así el generador las arrastra solas al M9.
+- Regla (`apxTipo`, por patrón de movimiento `APX_PATRON` y en el orden del día): primer básico de su patrón → completa; patrón nuevo con la zona (torso/pierna) ya caliente, o barra no básica → corta; patrón ya hecho o accesorio → nada (sin botón). Mancuerna con patrón nuevo y no accesorio → una serie de entrada al ~60% en la perilla. Brazos (anclas): una serie solo si el patrón que los calienta (tracción para el curl, empuje para tríceps) no se hizo.
+- Esquemas: trabajo de 5 reps o menos: barra x8, 45% x5, 62% x3, 75% x2, 85% x1; de 6 a 8 reps: barra x8, 50% x5, 70% x3; más reps: barra x8, 60% x5. Corta: 60% x3 + 80% x2 (o 60% x5). Nunca por encima del 90%. Barra: solo discos de kg (escalones de 10) para cargar rápido; se muestra kg por lado. Sin aproximación con menos de 35 kg en barra o 30 lb en mancuerna.
+- Un ejercicio puede traer su rampa escrita en `aproximacion: [[kg, reps], ...]` (se usa en la S1): la banca del MC lleva la de su "i" (15x8 ... 71.8x1).
+- Tocar una fila la marca (solo en memoria, NO se guarda ni sincroniza: no son series de trabajo y ensuciarían el 1RM y el generador) y arranca un descanso de 60 s (90 s antes del trabajo).
+- Origen: el usuario aproxima siempre parecido pero sin estructura, y no necesita aproximar el inclinado tras la banca pero sí el remo. Los porcentajes son la práctica estándar, no una medición suya: si su forma real es distinta, se ajusta `apxSeries`.
+
 ## Generador de mesociclos (implementado 30 oct 2026)
 
 - Config > Generador (solo usuarios con `tieneEquipo`): arma el M{n+1} desde los registros del último mesociclo de la lista, con los mismos días y ejercicios. Detalle completo de las reglas en `docs/app.md` (sección 4).

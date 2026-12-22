@@ -180,6 +180,10 @@ Ese resumen se ve en Config y viaja en `data-samuel.json`.
 
 **Tarjetas de ejercicio:** no se pliegan (se quitó `toggleCard`); sin el contador "4s" (eran series y repetía la línea de abajo); el RIR de la sesión va en una pastilla al lado del nombre (`rirPillHtml`).
 
+**Series de aproximación** (Samuel, `aproximacion: true`; ensayo en el MC desde el 22 dic):
+- El botón ↗ reemplaza al GIF. `apxSeries` las calcula desde el peso de trabajo de hoy, con la regla por patrón de movimiento (`APX_PATRON`, `apxTipo`): completa, corta o nada. `ej.aproximacion` permite fijar una rampa escrita.
+- Los check van solo en memoria y arrancan un descanso corto. Detalle y esquemas en `CLAUDE.md`.
+
 **Temporizador:**
 - Descanso por clase: básico 180, ancla 150, accesorio 120 s, ajustables en Config.
 - `startTimerForKey` lee la clave `{meso}-S{w}-{día}-{nombre}-{serie}`: el día está en `parts[2]`.

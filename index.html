@@ -721,6 +721,22 @@
     border-color: var(--accent); color: var(--accent);
   }
   .demo-panel { margin: 6px 0 2px; }
+  .apx-btn { font-size: 18px; padding: 0; }
+  .apx-panel { margin: 6px 0 2px; border-left: 2px solid var(--accent); padding-left: 8px; }
+  .apx-titulo { font-size: 11px; color: var(--muted); margin-bottom: 4px; }
+  .apx-fila {
+    display: flex; align-items: center; gap: 8px; width: 100%; padding: 6px 0;
+    border: 0; border-bottom: 1px solid var(--border); background: none; color: var(--text);
+    font-family: var(--font-mono); font-size: 13px; text-align: left; cursor: pointer;
+  }
+  .apx-fila .apx-check {
+    width: 18px; height: 18px; flex-shrink: 0; border: 1px solid var(--border); border-radius: 4px;
+    display: inline-flex; align-items: center; justify-content: center; font-size: 11px;
+  }
+  .apx-fila.ok { color: var(--muted); }
+  .apx-fila.ok .apx-check { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .apx-lado { margin-left: auto; font-size: 11px; color: var(--muted); }
+  .apx-trabajo { padding: 6px 0 2px 26px; font-family: var(--font-mono); font-size: 13px; color: var(--accent); font-weight: 600; }
   .demo-gifs { display: flex; gap: 6px; flex-wrap: wrap; }
   .demo-gifs img {
     display: block; width: 180px; max-width: calc(50% - 3px); aspect-ratio: 1; flex: 0 1 auto;
@@ -2665,6 +2681,7 @@ const MESOCICLOS = {
     plan: {
       a: [
         { nombre: "Press Banca (barra)", series: 1, rol: "fuerza",
+          aproximacion: [[15, 8], [35, 5], [45, 4], [55, 3], [65, 2], [71.8, 1]],
           info: "SERIE TOP. Rampa: 15x8, 35x5, 45x4, 55x3, 65x2, 71.8x1. Luego UNA serie buscando RIR 1, no un peso fijo: el single de 71.8 te dice si ir a 77.3 o bajar a 75. Escapulas retraidas y deprimidas ANTES de sacar la barra; si se pierde la posicion o aparece el punzon del manguito, la serie termina ahi. Graba de lado.",
           semanas: ["~77.3kg x 5 (RIR 1) \u2014 buscar el RIR, no el peso","Single o triple: lo decide la S1"] },
         { nombre: "Press Banca 2a pesada (barra)", series: 1, rol: "fuerza",
@@ -2785,7 +2802,7 @@ const RMS_REFERENCIA = {
 // CONFIG POR USUARIO
 // ============================================================
 const USUARIOS = {
-  samuel: { mesociclos: ['M4', 'M5', 'M6', 'M7', 'M8', 'MC'], tieneRehab: true,  renderTest: null, tieneEquipo: true },
+  samuel: { mesociclos: ['M4', 'M5', 'M6', 'M7', 'M8', 'MC'], tieneRehab: true,  renderTest: null, tieneEquipo: true, aproximacion: true },
   dolly:  { mesociclos: ['D1','D2','D3'], tieneRehab: false, renderTest: null },
   nata:   { mesociclos: ['N1','N2','N3','N4'], tieneRehab: false, renderTest: null, tieneHabitos: true },
 };
@@ -3836,10 +3853,10 @@ function renderEjercicioCard(ej, meso, semana, dia) {
       <div>
         <div class="exercise-name">${ej.nombre}${ej.info ? `<button class="info-btn" onclick="event.stopPropagation();toggleInfo(this)" aria-label="Qué es este ejercicio">i</button>` : ""}${rirPillHtml(ej, meso, semana)}</div>
         ${ej.info ? `<div class="info-panel" style="display:none">${ej.info}</div>` : ""}
-        ${demoHtmlPanel(ej, meso)}
+        ${apxActivo() ? apxHtmlPanel(ej, meso, semana, dia) : demoHtmlPanel(ej, meso)}
         <div class="exercise-meta">${ej.opcional ? "Opcional · " : ""}${MESOCICLOS[meso]?.modelo === "doble_progresion" ? CLASE_LABEL[claseEjercicio(ej)] + " · " : ""}${ej.series} series — objetivo: ${planActual}</div>
       </div>
-      <div class="exercise-lado">${demoHtmlBoton(ej, meso)}${allChecked ? `<div class="exercise-badge done">✓ hecho</div>` : ""}</div>
+      <div class="exercise-lado">${apxActivo() ? apxHtmlBoton(ej, meso, semana, dia) : demoHtmlBoton(ej, meso)}${allChecked ? `<div class="exercise-badge done">✓ hecho</div>` : ""}</div>
     </div>
     <div class="plan-weeks">${weeksHtml}</div>
     <div class="exercise-body">
@@ -3974,6 +3991,123 @@ function toggleDemo(btn) {
   btn.classList.add("open");
   // El GIF se carga solo al abrir (no gasta datos al renderizar la sesion)
   panel.querySelectorAll("img[data-src]").forEach(img => { if (!img.src) img.src = img.dataset.src; });
+}
+
+// ── SERIES DE APROXIMACION (usuarios con aproximacion: true, hoy Samuel; reemplaza al GIF) ──
+// Se calculan solas cada sesion desde el peso de trabajo de ese dia. Regla por patron de movimiento,
+// en el orden del dia: primer basico de su patron -> completa; patron nuevo pero zona ya caliente
+// (torso o pierna) -> corta; patron ya hecho o accesorio -> nada (no sale boton).
+// Los check no se guardan ni se sincronizan: no son series de trabajo (ensuciarian el 1RM y el generador).
+const APX_PATRON = {
+  "press banca (barra)": "empuje", "press banca 2a pesada (barra)": "empuje",
+  "press banca respaldo (barra)": "empuje", "press banca pausada (barra)": "empuje",
+  "press inclinado (db)": "empuje", "press inclinado (barra)": "empuje", "aperturas (db)": "empuje",
+  "remo pendlay (barra)": "traccion", "remo unilateral (db)": "traccion", "dominada (viga)": "traccion",
+  "pullover (db)": "traccion",
+  "sentadilla (barra + cuna)": "rodilla", "bulgara (db)": "rodilla",
+  "rdl sin flexion de rodilla (barra)": "bisagra", "hip thrust (barra)": "bisagra",
+  "curl nordico asistido": "isquio",
+  "curl biceps (barra)": "flexcodo", "curl martillo (db)": "flexcodo",
+  "press frances (barra)": "extcodo", "copa a dos manos (db)": "extcodo", "copa a una mano (db)": "extcodo",
+};
+const APX_ZONA = { empuje: "torso", traccion: "torso", flexcodo: "torso", extcodo: "torso", rodilla: "pierna", bisagra: "pierna", isquio: "pierna" };
+const APX_BRAZO = { flexcodo: "traccion", extcodo: "empuje" }; // brazo ya caliente si se hizo este patron
+const apxHechas = {}; // check de esta sesion de la app (en memoria)
+
+function apxActivo() { return !!USUARIOS[state.currentUser]?.aproximacion; }
+
+// Peso y reps de trabajo de hoy: sugerencia del motor -> texto del plan de la semana ->
+// ultimo peso registrado en el bloque -> plan de la S1 (en el MC la S2 no trae peso escrito).
+function apxTrabajo(ej, meso, semana, dia) {
+  const m = MESOCICLOS[meso];
+  const lb = esMancuernaAjustable(ej, m);
+  const num = function(t) { const x = String(t || "").match(/(\d+(?:[.,]\d+)?)\s?(kg|lb)/i); return x ? parseFloat(x[1].replace(",", ".")) : null; };
+  const repsDe = function(t) { const x = String(t || "").match(/x (\d+)/); return x ? +x[1] : null; };
+  const sug = sugerenciaProgresion(ej, meso, semana, dia);
+  const txtSem = ej.semanas[semana - 1] || "", txt1 = ej.semanas[0] || "";
+  let peso = num(sug?.objetivo) ?? num(txtSem);
+  if (peso == null) { const u = ultimaSesion(ej, meso, semana, dia); peso = u?.sets.find(x => x.peso)?.peso ?? null; }
+  if (peso == null) peso = num(txt1);
+  let reps = ej.prog?.reps ?? repsDe(sug?.objetivo) ?? repsDe(txtSem) ?? repsDe(txt1) ?? 8;
+  if (/triple/i.test(sug?.objetivo || txtSem)) reps = 3;
+  return peso ? { peso, reps, lb } : null;
+}
+
+// Tipo de aproximacion que toca: "completa" | "corta" | "minima" | null, segun lo hecho antes en el dia
+function apxTipo(ej, meso, dia) {
+  const plan = MESOCICLOS[meso]?.plan?.[dia] || [];
+  const patrones = new Set(), zonas = new Set();
+  for (const x of plan) {
+    const p = APX_PATRON[demoClave(x.nombre)];
+    if (x === ej) {
+      if (!p || patrones.has(p)) return null;
+      const clase = claseEjercicio(ej);
+      if (APX_BRAZO[p]) return (patrones.has(APX_BRAZO[p]) || clase === "accesorio") ? null : "minima";
+      if (/\(DB\)/.test(ej.nombre)) return clase === "accesorio" ? null : "minima"; // patron nuevo con mancuerna: una serie de entrada
+      if (clase !== "basico" && !/\(barra/.test(ej.nombre)) return null;
+      return zonas.has(APX_ZONA[p]) || clase !== "basico" ? "corta" : "completa";
+    }
+    if (p) { patrones.add(p); zonas.add(APX_ZONA[p]); }
+  }
+  return null;
+}
+
+// Lista de series [{peso, reps}] (barra: kg; mancuerna: lb de la perilla). Barra: solo discos de kg
+// (escalones de 10) para cargar rapido; los microdiscos quedan para la serie de trabajo.
+function apxSeries(ej, meso, semana, dia) {
+  const tipo = apxTipo(ej, meso, dia);
+  if (!tipo) return null;
+  const t = apxTrabajo(ej, meso, semana, dia);
+  if (!t) return null;
+  if (ej.aproximacion && semana === 1) return { tipo: "escrita", t, series: ej.aproximacion.map(a => ({ peso: a[0], reps: a[1] })) };
+  if (t.lb) {
+    if (t.peso < 30) return null;
+    return { tipo, t, series: [{ peso: perillaHasta(t.peso * 0.6), reps: 6 }] };
+  }
+  if (t.peso < 35) return null;
+  const esquema = tipo === "completa"
+    ? (t.reps <= 5 ? [[0.45, 5], [0.62, 3], [0.75, 2], [0.85, 1]] : t.reps <= 8 ? [[0.5, 5], [0.7, 3]] : [[0.6, 5]])
+    : tipo === "corta" ? (t.reps <= 5 ? [[0.6, 3], [0.8, 2]] : [[0.6, 5]])
+    : [[0.6, 5]];
+  const series = [{ peso: BARRA_KG, reps: 8 }];
+  for (const [pct, reps] of esquema) {
+    const k = BARRA_KG + Math.round((t.peso * pct - BARRA_KG) / PASO_KG) * PASO_KG;
+    if (k <= series[series.length - 1].peso || k > t.peso * 0.9 + 0.01) continue;
+    series.push({ peso: k, reps });
+  }
+  if (tipo !== "completa" && series.length > 1) series.shift(); // corta: sin barra vacia
+  return { tipo, t, series };
+}
+
+function apxHtmlBoton(ej, meso, semana, dia) {
+  if (!demoVisible(meso) || !apxSeries(ej, meso, semana, dia)) return "";
+  return `<button class="info-btn demo-btn apx-btn" onclick="event.stopPropagation();toggleApx(this)" aria-label="Series de aproximación">↗</button>`;
+}
+function apxHtmlPanel(ej, meso, semana, dia) {
+  if (!demoVisible(meso)) return "";
+  const a = apxSeries(ej, meso, semana, dia);
+  if (!a) return "";
+  const fmt = function(p) {
+    if (a.t.lb) return `${fmtLb(p)} lb`;
+    return p <= BARRA_KG + 0.01 ? "Barra" : `${fmtKg(p)} kg`;
+  };
+  const lado = function(p) { return a.t.lb || p <= BARRA_KG + 0.01 ? "" : `${fmtKg((p - BARRA_KG) / 2)}/lado`; };
+  const titulo = { completa: "Aproximación completa", corta: "Aproximación corta (zona ya caliente)", minima: "Una serie de entrada", escrita: "Rampa del plan" }[a.tipo];
+  const filas = a.series.map(function(x, i) {
+    const k = `${meso}-S${semana}-${dia}-${ej.nombre}-apx${i}`;
+    const ok = !!apxHechas[k];
+    const ultima = i === a.series.length - 1;
+    return `<button class="apx-fila ${ok ? "ok" : ""}" onclick="apxMarcar(this, '${k.replace(/'/g, "\\'")}', ${ultima ? 90 : 60})"><span class="apx-check">${ok ? "✓" : ""}</span>${fmt(x.peso)} x ${x.reps}<span class="apx-lado">${lado(x.peso)}</span></button>`;
+  }).join("");
+  return `<div class="apx-panel demo-panel" style="display:none" onclick="event.stopPropagation()"><div class="apx-titulo">${titulo}</div>${filas}<div class="apx-trabajo">→ ${a.t.lb ? fmtLb(a.t.peso) + " lb" : fmtKg(a.t.peso) + " kg"} x ${a.t.reps}</div></div>`;
+}
+function toggleApx(btn) { toggleDemo(btn); }
+// Marca la serie (solo en memoria) y arranca un descanso corto: 60 s, 90 s antes del trabajo
+function apxMarcar(fila, k, seg) {
+  apxHechas[k] = !apxHechas[k];
+  fila.classList.toggle("ok", apxHechas[k]);
+  fila.querySelector(".apx-check").textContent = apxHechas[k] ? "✓" : "";
+  if (apxHechas[k]) startTimer(seg, "Aproximación");
 }
 
 function toggleInfo(btn) {
