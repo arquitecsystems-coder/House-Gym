@@ -43,7 +43,7 @@ Convenciones: **Hecho** = medido o registrado. **Inferencia** = conclusión razo
 - cerrar con un plan concreto;
 - si pregunta para revisar o pensar, no se cambia nada.
 
-Actualizado al 21 dic 2026: M8 cerrado; el M9 lleva los días G nuevos (6.3, punto 13).
+Actualizado al 22 dic 2026: M8 cerrado y revisado (sección 9); corre el **MC**, miniciclo de calibración del 22 dic al 4 ene (sección 9.1); el M9 arranca el 5 de enero y **no se construye hasta tener los datos del MC**.
 
 ---
 
@@ -54,7 +54,8 @@ Actualizado al 21 dic 2026: M8 cerrado; el M9 lleva los días G nuevos (6.3, pun
   - **Hecho:** la dorsiflexión izquierda está limitada.
   - **Hecho:** en la sentadilla usa una **cuña bajo el talón izquierdo**. Sin ella, el cuerpo compensa abriendo la postura (sumo funcional).
 - **Hombro:** el derecho limita en rotación interna, al llevar el brazo por detrás de la espalda desde abajo.
-- **Adherencia real:** 4 días por semana. En el M7 los viernes y sábados no se hicieron, y no fue por el pie.
+- **Adherencia real:** el objetivo son 4 días. En el M7 salieron 4.2/semana; en el M8, **2.8** (17 sesiones A-D en 6 semanas), y 3.0 incluso antes de la mudanza. El M8 coincidió con la búsqueda de vivienda rural (visitas a 2-3 h de Jamundí) y con la mudanza, así que el déficit es circunstancial y no una línea base nueva. **El MC lo prueba:** si no sostiene 4 días en dos semanas sin progresión y con cargas moderadas, el M9 se diseña para 3.
+- **Densidad por sesión:** el M7 movía 42 series/semana en 10.2 por sesión; el M8, 45 en **15.8**. Mismo volumen semanal, sesiones 55% más largas. De ahí las dos horas del día A contra un techo declarado de 45-55 min.
 - **Sesiones:** largas lo agotan. Tope de **~45-55 min**.
 - **Fase:** cutting en curso (módulo Cut de la app). Ver la sección 8.
 - **Nivel:** intermedio. Con el método Nippard progresa semana a semana en los básicos, pero ya no de forma lineal indefinida.
@@ -467,52 +468,111 @@ En la app es el módulo "movilidad"; internamente se llama "rehab".
 
 **Historial:** el 5 nov se anotó 70 kg por error; se corrigió a 77. Del 17 jul a fines de octubre el peso quedó plano en ~77 kg.
 
-## 9. Cómo va el M8 (al 9 dic: semana 5, pico)
+## 9. Cierre del M8 (9 nov – 19 dic)
 
-| Semana | A | B | C | D |
+### 9.1 Resultado: e1RM pico contra pico
+
+| Ejercicio | M6 | M7 | M8 | M7→M8 |
 |---|---|---|---|---|
-| S1 (9-14 nov) | ✓ | ✓ | ✓ | ✓ |
-| S2 (16-21 nov) | ✓ | ✓ | — | — |
-| S3 (23-28 nov) | ✓ | ✓ | ✓ | — |
-| S4 (30 nov-5 dic) | ✓ | ✓ | ✓ | — |
+| Sentadilla | 104.5 | 110.8 | **115.5** | **+4.2%** |
+| RDL | 84.0 | 86.3 | **93.3** | **+8.1%** |
+| Press banca | 82.5 | 90.0 | **95.0** | **+5.6%** |
+| Curl barra | 39.1 | 41.0 | 41.5 | +1.1% |
+| Press francés | 42.0 | 40.0 | 40.4 | +1.1% |
+| **Remo Pendlay** | 79.3 | 80.0 | **77.4** | **−3.3%** |
 
-**Hecho:** el día D se hizo solo en la S1, y el C faltó en la S2. Eso deja corto el volumen de cuádriceps, glúteo, isquios, gemelo y laterales de D. El generador lo contará en la adherencia.
+- **Sentadilla 105×2 RIR 1, y sin cuña desde la S1.** ~94% de la marca prelesión (115×2).
+- **La mejor banca del bloque no fue el pico, fue el AMRAP de la S3** (75×7 RIR 1 = 95). El pico (77.7×5 RIR 0) dio 90.6.
+- **Gemelo izquierdo, hito alcanzado** (nota del B de la S6, 21 dic): 3, 6 y 2 reps completas en escalón, solo izquierda, sin apoyo del otro pie. El 9 dic llegaba a 2/4 del recorrido. **La elevación de talón de B y D ya no va "subiendo con los dos pies": va a una pierna normal en las dos piernas.**
 
-**Básicos** (1RM estimado con Epley, sumando el RIR):
+### 9.2 El volumen real no fue el del papel
 
-| Ejercicio | S1 | S2 | S3 | S4 | Lectura |
-|---|---|---|---|---|---|
-| Banca pesada | 73.4×5 RIR 2 (~90.5) | 75×3 RIR 1 (~85) | **75×7 RIR 1 (~95, PR)** | 76.6×5 RIR 1 (~92) | El AMRAP de la S3 es su mejor marca (M7: ~90) |
-| Respaldo | 67.3×5/6 | 63.4×8/8 RIR 2 | 65×9/8 RIR 1 | 65×8/8 RIR 3/2 | Al 85% sale bien |
-| Pendlay | 59.5×5/7/5 | 59.5×8/7/6 | 59.5×7/7/7 | 56.1×8/8/8 RIR 2/2/1 | Plano; en la S1 faltaron las aproximaciones (40×5 y 50×3) |
-| Sentadilla (**sin cuña desde la S1**) | 93.4/91.8×3 RIR 2/2/1 | 95×3 RIR 2/1/1 | 97.3×3 RIR 2/1/1 | 98.9×3 ×**2 series** RIR 1 | ~110-115; en la S4 faltó una serie |
-| RDL | 67.3×5 RIR 3 | 68.4×5 RIR 3/3/2 | 69.5×5 RIR 2 | **75×5 RIR 2** (~92.5) | +7% contra el M7 (~86) |
-| Banca pausada | 62.3 ×6/7/5 | — | 62.3 ×8/7/6 | 62.3 ×8/8/6 | Cerca del tope (8) |
-| Curl ancla | 31.1 ×8/7 | 30 ×8/8 | 30 ×8/8/8 | 31.1 ×8/8/7 | En rango |
-| Francés ancla | 31.1 ×7/7 | 30 ×8/8 | 30 ×8/7 | 31.1 ×8/6 | En rango |
+**66 series semanales planeadas, 44 reales (67%).**
 
-**La banca del jueves 19 (~85) contra la del lunes 23 (~95):**
-- **Hecho:** la del jueves fue la sesión más temprana del bloque (11:10) y la del lunes, la más tardía (16:00).
-- **Hecho (evidencia):** la fuerza es ~3-8% más baja en la mañana (Grgic y colaboradores, 2019).
-- **Supuesto:** el resto lo explicarían el sueño, la comida y el estrés de esa semana, que no se registraron.
-- **Recomendación:** anotar en la nota de la sesión las horas de sueño, cuánto antes comió y cómo se siente del 1 al 10.
+| Músculo | Plan | Real | |
+|---|---|---|---|
+| Gemelo | 5.0 | 6.0 | 120% |
+| Dorsal/espalda | 9.0 | 7.0 | 78% |
+| Pecho | 13.5 | 9.8 | 73% |
+| Bíceps | 10.0 | 7.3 | 73% |
+| Core | 5.0 | 3.2 | 63% |
+| Tríceps | 11.5 | 7.0 | 61% |
+| Cuádriceps | 6.0 | 3.7 | 61% |
+| Delt lateral | 6.0 | 3.5 | 58% |
+| **Isquios** | 7.5 | 3.2 | **43%** |
+| **Glúteo** | 9.0 | 3.7 | **41%** |
 
-**Elevación de talón:** la izquierda no completa la elevación a una pierna ni sin peso. Por eso va excéntrica: sube con los dos pies y baja solo con la izquierda en 3-4 s. Lleva 7/6/4 → 9/6/5 → 9/7/6 → 10/8/6.
+**El 89% del déficit son días que no ocurrieron**, no sobreprogramación por sesión: día D ausente 5 de 6 semanas = 14.2 series/semana, día C ausente 2 de 6 = 5.3. Por eso el arreglo es la rotación continua y **no** recortar el M9. Si al cerrar el M9 el volumen sigue sin entregarse, ahí se recorta.
+
+**Dato duro: no hay un solo registro de curl nórdico en todo el M8.** El único "nórdico" registrado es el **inverso**, que es de cuádriceps. En el M7 aparece 6 series. En 12 semanas, el isquio entero fue el RDL.
+
+### 9.3 Todo lo que queda al final de un día pesado se degrada
+
+| Ejercicio | Posición | Resultado |
+|---|---|---|
+| Remo Pendlay | 4º del día A, tras 3 series de banca | Se cerró la subida, −3.3% |
+| Press francés | 6º del día A | Plano 2 bloques, 44% de sus series a RIR 0 |
+| Dragon flag | 6º del día B, tras sentadilla y RDL | 38 → 21 reps de la S2 a la S5 |
+
+No es coincidencia de tres ejercicios, es una característica del diseño. **Cuando se coloque la dominada, no puede heredar la posición del Pendlay.**
+
+**Sobre el Pendlay:** el −3.3% está confundido con la posición. En el M7 era el 1º del día de pull y sostenía 57.3×8/8/8 desde la S1; en el M8 arrancó en 59.5 (peso derivado de su rendimiento en fresco), no sostuvo 3×8 en tres semanas, la app recalibró a 56.1 en la S4 y terminó en 57.3. Comparación limpia M7 S4 vs M8 S4: mismas reps, mismo RIR, 1.2 kg menos.
+
+**Sobre el francés:** el M8 subió el volumen de tríceps de ~6 a ~11.5 series para romper el estancamiento. Pero **las dos exposiciones del francés quedaron detrás de trabajo de pecho** (día A: banca + respaldo + inclinado; día C: pausada + aperturas + pullover), cuando en el M7 vivía en días de pull con el tríceps fresco. Se comparó 6 series limpias contra 11.5 contaminadas: **la hipótesis del volumen no está refutada, está sin probar.** Lo que sí está cerrado es el limitante: te frena el codo, no el tríceps, por la torsión del agarre prono fijo en una barra olímpica de 2.2 m. Es problema de herramienta, no de programación.
+
+### 9.4 Correcciones de registro
+
+- **Dragon flag:** el nivel 3 anotado en S3-S4 fue **error de anotación**. Todo el bloque fue nivel 4. Con eso, la tendencia real es 28 → 38 → 28 → 23 → 21 reps: pico en S2 y caída sostenida (ver 9.3).
+- **Hip thrust:** registrado en 25 kg cuando el plan decía 45, y en el M7 llegó a 45×12. La explicación por fatiga no cuadra — en el M7 iba **3º tras sentadilla y RDL** y en el M8 **2º tras solo búlgara**: más peso en el día más fatigado. Las dos lecturas posibles son que se anotaran solo los discos (25 + 15 = 40 kg reales) o que ese día cargara liviano. **No se puede derivar de las otras marcas** (la relación hip thrust/sentadilla va de 0.8× a 1.5× según experiencia en el movimiento, y lleva ~11 series en dos bloques). Se calibra en el MC a 55 kg, y **de aquí en adelante se anota el peso total con barra incluida.**
+- Series sin RIR: 4% del bloque. Series a RIR 0: 31%, coherente con "última serie al fallo" en accesorios. Los únicos fuera de rango son el francés (44%, es un ancla que debería ir a RIR 2) y la elevación de talón (63%, se explica sola).
+
+### 9.5 Lo que el e1RM de banca no dice
+
+**El peso más alto que tocó en banca en todo el M8 es 77.7 kg.** El 95 nunca se levantó: salió de 75×7.
+
+| Serie | Epley | Brzycki | Lombardi |
+|---|---|---|---|
+| 77.7 ×5 RIR 0 | 90.7 | 87.4 | 91.3 |
+| 75 ×7 RIR 1 | 95.0 | 93.1 | 92.3 |
+| 65 ×12 RIR 1 | 93.2 | 97.5 | 84.0 |
+
+Desde series de 5 reps las estimaciones se agrupan en 87-92; desde las de 12 se abren de 84 a 97. **Esa dispersión es la respuesta.** Su queja de que "a cargas altas no va bien" es aritmética: con una sola serie pesada por semana, seis exposiciones en todo el bloque, y un máximo de referencia probablemente inflado ~5-10%, lo que llama 85% es en realidad 88-90%.
+
+Por eso el MC mide la banca de verdad (sección 9.6) y el M9 pasa a **2 series pesadas + 1 de respaldo**: el problema es el número de exposiciones, no la intensidad por serie.
+
+## 9.6 El MC — miniciclo de calibración (22 dic – 4 ene)
+
+**Qué es:** un bloque puente de 2 semanas, 4 días, rotación continua. **No tiene progresión.** Su trabajo es convertir seis supuestos en datos y medir la banca real, para que el M9 arranque el 5 de enero con números y no con adivinanzas. Cargas al nivel de la S4 del M8, RIR 2-3, salvo banca.
+
+**Los seis supuestos a resolver:** dominadas en la viga, nórdico con banda (montaje y banda), hip thrust (55 kg), búlgara (28.5 lb), copa a una mano (20 lb), y fondos — estos últimos **no se pueden calibrar hasta instalar la barra**, prevista para el 3-4 de enero. **Dejar una sesión de calibración el 4** o los fondos entran al M9 como séptimo supuesto.
+
+**Cambios de carga que entran ya:**
+
+| Ejercicio | M8 | MC | Por qué |
+|---|---|---|---|
+| Elevación lateral | 20 lb | **25 lb** | 5 sesiones atascada frente al acantilado del 25% |
+| Curl martillo | 28.5 lb | **33 lb** | S5 dio 13 de 15 reps; salto del 15.8% |
+| Remo unilateral | 50 lb | **55 lb** | S5 dio 13 reps, sobre el tope del rango |
+| Copa a una mano | 25 lb | **20 lb** | Estaba pesada: 9 reps a RIR 1 con rango 10-15 |
+| Búlgara | 25 lb | **28.5 lb** | Un escalón, no más (ver 9.4) |
+| Pullover | 33 lb | **33 lb** | **No subir:** viene en caída, es fatiga de posición |
+
+**Protocolo de banca:** ver `CLAUDE.md`, sección de progresión. Resumen: serie top buscando RIR 1 (no un peso fijo) + 2ª pesada al mismo peso a RIR 1 + 1×8 al 85%. La sesión A1 decide si la A2 es **single real con 95 de objetivo** o triple a RIR 0-1.
+
+**Lo que no entra:** días G (el gemelo sigue en B y D; los G con loma vuelven en el M9) y nórdico inverso (2 series en todo el M8, opcional, ocupa espacio en el día que menos tiene).
 
 ## 10. Pendientes
 
-1. **Esta semana:** pico del M8 (S5, 7-12 dic): AMRAP de banca y Pendlay, triple pesado de sentadilla, RDL a RIR 1. **Registrar todas las series y todos los pesos.**
-2. **14-19 dic:** descarga.
-3. **Generar el M9** (Config > Generador). Caería del 21 dic al 30 ene, con Navidad y Año Nuevo en las S1-S2: decidir si se corre el arranque o se hace una semana de transición.
-4. **Revisar al cerrar el M8:**
-   - adherencia del día D;
-   - volumen de cuádriceps (¿4 series de búlgara, o nórdico inverso fijo?);
-   - la búlgara: 25 lb ×12 a RIR 4/3/2 en la S1, demasiado liviana;
-   - el nivel del dragon flag.
-5. **Cut:** pliegues y fotos una vez al mes, siempre en las mismas condiciones. Un DEXA opcional para calibrar.
-6. **Movilidad:** retomar la sesión diaria y medir el tobillo, el straddle y los splits.
-7. **Días G1-G3 (gemelo izquierdo):** hacerlo en los días sin entreno de la S5 y la S6. En la S6, test en los dos lados: reps completas a una pierna en el piso y en el escalón. En el M9, programarlo con los hitos (6.3, punto 12). El generador avisa "sin registros" en el isométrico porque el peso es 0: revisarlo a mano.
-8. **M9, días G:** primera semana para calibrar cargas (sóleo, muñeca, encogimientos, sostén de barra son supuestos). Revisar en la S2: cuello a 2 series, y si el G anterior al B baja la sentadilla o el RDL. La elevación de talón de B y D sigue con el texto viejo ("sube con los dos pies"): la izquierda ya completa en escalón.
+1. **MC en curso (22 dic – 4 ene).** Registrar los seis supuestos y el peso real de cada serie. Sin esos números el M9 no se construye.
+2. **Instalar la barra multifuncional en la caseta, 3-4 ene.** Es el único muro sólido (ladrillo macizo); los demás son rollizos o paneles. Anclaje químico en el cuerpo del ladrillo, nunca en la junta; verificar antes que sea macizo de verdad (agujero piloto) y el espesor del muro. Si se puede acceder por detrás, **atornillar pasante con platina** — elimina el modo de falla por palanca, que es el real (una barra que proyecta 50 cm multiplica la tensión de los pernos superiores ~1.7×). Está a 40-60 m del gimnasio: **el bloque de dominadas y fondos va al final de la sesión, un solo viaje, no se vuelve.** Al desempacar el rack, revisar si los brazos de seguridad dan 55-65 cm: si sí, los fondos salen en el cobertizo y la caseta queda solo para dominadas lastradas.
+3. **Calibrar fondos el 4 de enero**, antes de que arranque el M9.
+4. **Construir el M9 (arranca el 5 ene).** Ya decidido: sale el Pendlay y entra la dominada; el remo unilateral se queda como tracción horizontal (cero costo lumbar); el nórdico asistido entra y **no en el día D**; los fondos reemplazan al press francés; la banca pasa a **2 pesadas + 1 respaldo** con el arranque calculado a **RIR 2 en vez de RIR 3** (el techo del bloque lo fija el arranque: el M8 salió de 73.4 con +1.13/semana y no podía pasar de 77.7). Se mantiene el RDL. **No lo construya el generador** — el bloque cambia de ejercicios.
+5. **Implementar la regla de salto de accesorios con mancuerna** (`sugerenciaMancuerna`): disparador por serie 1, rango como objetivo y no como reja, regla antiatasco de 3 sesiones. Detalle y datos en `CLAUDE.md`.
+6. **Peso muerto: decisión aplazada al final del cut.** Con su equipo, bisagra de cadera cargada = RDL o peso muerto, no hay tercera opción (nórdico y curles son flexión de rodilla; hip thrust es glúteo en posición corta; buenos días es más costo lumbar, no menos). Lo que el peso muerto suma sobre el RDL es trapecio, agarre y masa general — las tres ya están como accesorios sueltos en los días G del M9. Lo que resta es estímulo de isquio en largo y presupuesto lumbar y nervioso, que en déficit es la peor relación beneficio/fatiga del programa.
+7. **Cut:** 8 pesajes en 6 semanas; la "semana 4" del plan es **una sola medición**. Sin pliegues nuevos desde el reinicio del 24 nov. Pesarse a diario es lo más barato de la lista y es lo que decide si el cut llega al 7% en febrero.
+8. **Movilidad:** 7 días de 41 en la ventana del M8 (17%), último registro el 4 dic. Retomar y medir tobillo, straddle y splits.
+9. **Días G del M9:** primera semana para calibrar cargas (sóleo, muñeca, encogimientos, sostén de barra son supuestos). Revisar en la S2 si el G anterior al B baja la sentadilla o el RDL.
+10. **Búlgara y nórdico inverso siguen sin datos** (3 y 2 series en todo el M8). Cualquier decisión sobre ellos en el M9 es a ciegas hasta que el MC los mida.
 
 ## 11. Cómo funciona la app (para leer y revisar)
 
