@@ -6504,10 +6504,10 @@
     },
     "MC-S1-b-RDL sin flexión de rodilla (barra)-2": {
       "peso": "75",
-      "timestamp": "2026-12-23T18:40:14.120Z",
+      "timestamp": "2026-12-23T18:40:18.964Z",
       "reps": "5",
       "checked": true,
-      "rir": "3"
+      "rir": "2"
     }
   },
   "rehab": {
@@ -11459,5 +11459,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-23T18:40:17.126Z"
+  "timestamp": "2026-12-23T18:40:21.970Z"
 }
