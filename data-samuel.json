@@ -6480,6 +6480,12 @@
       "reps": "3",
       "checked": true,
       "rir": "2"
+    },
+    "MC-S1-b-Sentadilla (barra + cuña)-2": {
+      "peso": "95",
+      "timestamp": "2026-12-23T18:05:20.256Z",
+      "reps": "3",
+      "checked": true
     }
   },
   "rehab": {
@@ -11431,5 +11437,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-23T17:46:51.042Z"
+  "timestamp": "2026-12-23T18:05:19.774Z"
 }
