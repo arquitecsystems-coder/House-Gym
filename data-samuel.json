@@ -6554,6 +6554,13 @@
     "MC-S1-b-Elevación de talón der (DB)-3": {
       "peso": "0",
       "timestamp": "2026-12-23T18:58:23.666Z"
+    },
+    "MC-S1-b-Elevación Lateral (DB)-2": {
+      "peso": "25",
+      "timestamp": "2026-12-23T18:58:31.248Z",
+      "reps": "6",
+      "checked": true,
+      "rir": "0"
     }
   },
   "rehab": {
@@ -11505,5 +11512,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-23T18:58:26.677Z"
+  "timestamp": "2026-12-23T18:58:34.252Z"
 }
