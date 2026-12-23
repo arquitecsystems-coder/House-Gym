@@ -6518,10 +6518,10 @@
     },
     "MC-S1-b-Elevación de talón izq (DB)-1": {
       "peso": "0",
-      "timestamp": "2026-12-23T18:50:31.059Z",
+      "timestamp": "2026-12-23T18:53:42.393Z",
       "reps": "4",
       "checked": true,
-      "rir": "0"
+      "rir": "1"
     },
     "MC-S1-b-Elevación de talón der (DB)-1": {
       "peso": "0",
@@ -6534,6 +6534,13 @@
       "peso": "25",
       "timestamp": "2026-12-23T18:52:43.566Z",
       "reps": "7",
+      "checked": true,
+      "rir": "0"
+    },
+    "MC-S1-b-Elevación de talón izq (DB)-2": {
+      "peso": "0",
+      "timestamp": "2026-12-23T18:53:47.055Z",
+      "reps": "4",
       "checked": true,
       "rir": "0"
     }
@@ -11487,5 +11494,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-23T18:52:46.571Z"
+  "timestamp": "2026-12-23T18:53:50.060Z"
 }
