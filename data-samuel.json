@@ -6705,8 +6705,15 @@
     },
     "MC-S1-c-Copa a una mano (DB)-1": {
       "peso": "20",
-      "timestamp": "2026-12-24T18:04:08.515Z",
+      "timestamp": "2026-12-24T18:08:47.395Z",
       "reps": "15",
+      "checked": true,
+      "rir": "1"
+    },
+    "MC-S1-c-Copa a una mano (DB)-2": {
+      "peso": "20",
+      "timestamp": "2026-12-24T18:09:00.306Z",
+      "reps": "11",
       "checked": true,
       "rir": "2"
     }
@@ -11660,5 +11667,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-24T18:04:11.521Z"
+  "timestamp": "2026-12-24T18:08:59.472Z"
 }
