@@ -6660,6 +6660,13 @@
       "reps": "10",
       "checked": true,
       "rir": "1"
+    },
+    "MC-S1-c-Aperturas (DB)-2": {
+      "peso": "25",
+      "timestamp": "2026-12-24T17:28:30.723Z",
+      "reps": "9",
+      "checked": true,
+      "rir": "1"
     }
   },
   "rehab": {
@@ -11611,5 +11618,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-24T17:23:49.713Z"
+  "timestamp": "2026-12-24T17:28:33.727Z"
 }
