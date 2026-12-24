@@ -6688,6 +6688,13 @@
       "reps": "12",
       "checked": true,
       "rir": "2"
+    },
+    "MC-S1-c-Pullover (DB)-3": {
+      "peso": "33",
+      "timestamp": "2026-12-24T17:46:52.109Z",
+      "reps": "10",
+      "checked": true,
+      "rir": "1"
     }
   },
   "rehab": {
@@ -11639,5 +11646,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-24T17:42:32.078Z"
+  "timestamp": "2026-12-24T17:46:55.120Z"
 }
