@@ -6595,13 +6595,20 @@
     },
     "MC-S1-b-Curl Martillo (DB)-1": {
       "reps": "10",
-      "timestamp": "2026-12-23T19:13:21.187Z",
-      "checked": true
+      "timestamp": "2026-12-24T13:18:49.268Z",
+      "checked": true,
+      "rir": "1"
     },
     "MC-S1-b-Dragon Flag-3": {
       "peso": "4",
       "timestamp": "2026-12-23T19:17:42.319Z",
       "reps": "8",
+      "checked": true,
+      "rir": "1"
+    },
+    "MC-S1-b-Curl Martillo (DB)-2": {
+      "reps": "8",
+      "timestamp": "2026-12-24T13:18:52.690Z",
       "checked": true,
       "rir": "1"
     }
@@ -11555,5 +11562,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-24T13:18:42.156Z"
+  "timestamp": "2026-12-24T13:18:55.701Z"
 }
