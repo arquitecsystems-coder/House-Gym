@@ -6614,9 +6614,10 @@
     },
     "MC-S1-c-Press Banca pausada (barra)-1": {
       "peso": "65",
-      "timestamp": "2026-12-24T16:11:39.236Z",
+      "timestamp": "2026-12-24T16:11:40.634Z",
       "reps": "8",
-      "checked": true
+      "checked": true,
+      "rir": "1"
     }
   },
   "rehab": {
@@ -11568,5 +11569,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-24T16:11:38.932Z"
+  "timestamp": "2026-12-24T16:11:43.642Z"
 }
