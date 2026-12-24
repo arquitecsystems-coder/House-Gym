@@ -6639,6 +6639,13 @@
       "reps": "9",
       "checked": true,
       "rir": "2"
+    },
+    "MC-S1-c-Remo Unilateral (DB)-2": {
+      "peso": "55",
+      "timestamp": "2026-12-24T16:34:27.244Z",
+      "reps": "8",
+      "checked": true,
+      "rir": "2"
     }
   },
   "rehab": {
@@ -11590,5 +11597,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-24T16:28:43.036Z"
+  "timestamp": "2026-12-24T16:34:30.251Z"
 }
