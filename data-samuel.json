@@ -6702,6 +6702,13 @@
       "reps": "15",
       "checked": true,
       "rir": "1"
+    },
+    "MC-S1-c-Copa a una mano (DB)-1": {
+      "peso": "20",
+      "timestamp": "2026-12-24T18:04:08.515Z",
+      "reps": "15",
+      "checked": true,
+      "rir": "2"
     }
   },
   "rehab": {
@@ -11653,5 +11660,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-24T18:00:06.770Z"
+  "timestamp": "2026-12-24T18:04:11.521Z"
 }
