@@ -6800,13 +6800,17 @@
     },
     "MC-S1-d-Crunch Abdominal-1": {
       "peso": "45",
-      "timestamp": "2026-12-25T15:35:30.429Z",
+      "timestamp": "2026-12-25T15:35:40.070Z",
       "reps": "16",
-      "checked": true
+      "checked": true,
+      "rir": "1"
     },
     "MC-S1-d-Crunch Abdominal-2": {
       "peso": "45",
-      "timestamp": "2026-12-25T15:35:34.139Z"
+      "timestamp": "2026-12-25T15:35:38.887Z",
+      "reps": "14",
+      "checked": true,
+      "rir": "0"
     }
   },
   "rehab": {
@@ -11762,5 +11766,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-25T15:35:33.438Z"
+  "timestamp": "2026-12-25T15:35:43.079Z"
 }
