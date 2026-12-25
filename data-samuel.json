@@ -6723,6 +6723,13 @@
       "reps": "12",
       "checked": true,
       "rir": "1"
+    },
+    "MC-S1-d-Curl Nórdico Asistido-1": {
+      "peso": "0",
+      "timestamp": "2026-12-25T14:41:44.027Z",
+      "reps": "8",
+      "checked": true,
+      "rir": "1"
     }
   },
   "rehab": {
@@ -11678,5 +11685,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-25T14:12:31.039Z"
+  "timestamp": "2026-12-25T14:41:47.037Z"
 }
