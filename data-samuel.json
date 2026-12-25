@@ -6762,6 +6762,13 @@
       "reps": "8",
       "checked": true,
       "rir": "1"
+    },
+    "MC-S1-d-Hip Thrust (barra)-3": {
+      "peso": "55",
+      "timestamp": "2026-12-25T15:18:30.617Z",
+      "reps": "7",
+      "checked": true,
+      "rir": "1"
     }
   },
   "rehab": {
@@ -11717,5 +11724,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-25T15:15:40.374Z"
+  "timestamp": "2026-12-25T15:18:33.622Z"
 }
