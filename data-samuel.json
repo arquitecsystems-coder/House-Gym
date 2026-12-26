@@ -6820,10 +6820,10 @@
       "rir": "0"
     },
     "MC-S1-g1-Sóleo sentado talón colgando (DB)-1": {
-      "peso": "0",
-      "timestamp": "2026-12-26T19:01:58.512Z",
-      "reps": "10",
-      "checked": true,
+      "peso": "",
+      "timestamp": "2026-12-26T19:37:43.198Z",
+      "reps": "",
+      "checked": false,
       "rir": "0"
     },
     "MC-S1-g1-Curl de muñeca (DB)-1": {
@@ -11836,5 +11836,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-26T19:37:35.978Z"
+  "timestamp": "2026-12-26T19:37:46.303Z"
 }
