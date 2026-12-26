@@ -1441,7 +1441,7 @@ function bloqueG(agarre) {
       semanas: ["10 lb x 12-20","x 12-20"] },
     { nombre: "Extensión de muñeca (DB)", series: 2, rol: "accesorio",
       info: "Extensores (la parte de arriba del antebrazo). Igual que el curl de muñeca, con las palmas hacia abajo. CALIBRAR.",
-      semanas: ["5 lb x 12-20","x 12-20"] },
+      semanas: ["10 lb x 12-20","x 12-20"] },
     agarre === "sosten"
       ? { nombre: "Sostén de barra doble prono (barra)", series: 3, rol: "accesorio",
           info: "Agarre de sostén para dejar los straps en el RDL. Las dos palmas hacia ti, barra a la altura de los muslos (desde el rack o bloques), sin moverla. En reps anota los SEGUNDOS. Más peso que el RDL. CALIBRAR.",
@@ -3377,9 +3377,13 @@ function perillaHasta(maxLb) {
   return ok.length ? ok[ok.length - 1] : EQUIPO.mancuernaLb[0];
 }
 
-function parsePeso(v) {
-  const n = parseFloat(String(v ?? "").replace(",", ".").replace(/kg/i, ""));
-  return isNaN(n) ? null : n;
+function parsePeso(v, enLb) {
+  const s = String(v ?? "").replace(",", ".");
+  const n = parseFloat(s.replace(/kg/i, ""));
+  if (isNaN(n)) return null;
+  // En bloques que van en libras, "5kg" significa 5 kg de mancuerna fija: se convierte.
+  if (enLb && /kg/i.test(s)) return n / LB_KG;
+  return n;
 }
 
 function fmtKg(n) {
@@ -3425,7 +3429,7 @@ function seriesSemana(ej, meso, w, dia) {
     const reg = state.registros[`${meso}-S${w}-${dia}-${ej.nombre}-${s}`];
     const reps = parseInt(reg?.reps);
     const rir = parseInt(reg?.rir);
-    if (reg && !isNaN(reps)) sets.push({ peso: parsePeso(reg.peso), reps, rir: isNaN(rir) ? null : rir });
+    if (reg && !isNaN(reps)) sets.push({ peso: parsePeso(reg.peso, esMancuernaAjustable(ej, MESOCICLOS[meso])), reps, rir: isNaN(rir) ? null : rir });
   }
   return sets.length ? sets : null;
 }
