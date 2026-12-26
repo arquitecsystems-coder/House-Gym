@@ -6827,8 +6827,8 @@
       "rir": "0"
     },
     "MC-S1-g1-Curl de muñeca (DB)-1": {
-      "peso": "0",
-      "timestamp": "2026-12-26T19:06:03.733Z",
+      "peso": "5",
+      "timestamp": "2026-12-26T19:37:31.495Z",
       "reps": "15",
       "checked": true,
       "rir": "1"
@@ -6841,8 +6841,8 @@
       "rir": "2"
     },
     "MC-S1-g1-Curl de muñeca (DB)-2": {
-      "peso": "0",
-      "timestamp": "2026-12-26T19:08:02.380Z",
+      "peso": "5",
+      "timestamp": "2026-12-26T19:37:32.958Z",
       "reps": "15",
       "checked": true,
       "rir": "1"
@@ -11836,5 +11836,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-26T19:18:27.257Z"
+  "timestamp": "2026-12-26T19:37:35.978Z"
 }
