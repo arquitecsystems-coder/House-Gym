@@ -6853,6 +6853,10 @@
       "reps": "10",
       "checked": true,
       "rir": "0"
+    },
+    "MC-S1-g1-Cuello extensión (disco)-1": {
+      "peso": "2,5",
+      "timestamp": "2026-12-26T19:12:20.012Z"
     }
   },
   "rehab": {
@@ -11808,5 +11812,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-26T19:09:17.374Z"
+  "timestamp": "2026-12-26T19:12:19.529Z"
 }
