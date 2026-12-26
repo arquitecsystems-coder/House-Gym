@@ -6811,6 +6811,13 @@
       "reps": "14",
       "checked": true,
       "rir": "0"
+    },
+    "MC-S1-g1-Elevación a una pierna izq en escalón (DB)-1": {
+      "peso": "0",
+      "timestamp": "2026-12-26T19:01:01.869Z",
+      "reps": "6",
+      "checked": true,
+      "rir": "0"
     }
   },
   "rehab": {
@@ -11766,5 +11773,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-26T18:21:33.304Z"
+  "timestamp": "2026-12-26T19:01:04.879Z"
 }
