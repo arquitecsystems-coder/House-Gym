@@ -6828,16 +6828,17 @@
     },
     "MC-S1-g1-Curl de muñeca (DB)-1": {
       "peso": "0",
-      "timestamp": "2026-12-26T19:03:38.269Z",
+      "timestamp": "2026-12-26T19:06:03.733Z",
       "reps": "15",
       "checked": true,
-      "rir": "0"
+      "rir": "1"
     },
     "MC-S1-g1-Extensión de muñeca (DB)-1": {
       "peso": "5",
-      "timestamp": "2026-12-26T19:05:59.250Z",
+      "timestamp": "2026-12-26T19:06:01.472Z",
       "reps": "10",
-      "checked": true
+      "checked": true,
+      "rir": "2"
     }
   },
   "rehab": {
@@ -11793,5 +11794,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-26T19:05:58.118Z"
+  "timestamp": "2026-12-26T19:06:06.742Z"
 }
