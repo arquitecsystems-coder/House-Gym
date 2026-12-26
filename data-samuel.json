@@ -6818,6 +6818,10 @@
       "reps": "6",
       "checked": true,
       "rir": "0"
+    },
+    "MC-S1-g1-Sóleo sentado talón colgando (DB)-1": {
+      "peso": "0",
+      "timestamp": "2026-12-26T19:01:49.534Z"
     }
   },
   "rehab": {
@@ -11773,5 +11777,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-26T19:01:04.879Z"
+  "timestamp": "2026-12-26T19:01:52.545Z"
 }
