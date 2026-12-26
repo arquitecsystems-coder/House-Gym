@@ -6867,6 +6867,20 @@
       "reps": "25",
       "checked": true,
       "rir": "2"
+    },
+    "MC-S1-g1-Cuello lateral izquierda (disco)-1": {
+      "peso": "2,5",
+      "timestamp": "2026-12-26T19:18:22.421Z",
+      "reps": "15",
+      "checked": true,
+      "rir": "0"
+    },
+    "MC-S1-g1-Cuello lateral derecha (disco)-1": {
+      "peso": "2,5",
+      "timestamp": "2026-12-26T19:18:24.248Z",
+      "reps": "15",
+      "checked": true,
+      "rir": "0"
     }
   },
   "rehab": {
@@ -11822,5 +11836,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-26T19:15:05.284Z"
+  "timestamp": "2026-12-26T19:18:27.257Z"
 }
