@@ -6832,6 +6832,12 @@
       "reps": "15",
       "checked": true,
       "rir": "0"
+    },
+    "MC-S1-g1-Extensión de muñeca (DB)-1": {
+      "peso": "5",
+      "timestamp": "2026-12-26T19:05:59.250Z",
+      "reps": "10",
+      "checked": true
     }
   },
   "rehab": {
@@ -11787,5 +11793,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-26T19:03:38.191Z"
+  "timestamp": "2026-12-26T19:05:58.118Z"
 }
