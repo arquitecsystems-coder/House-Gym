@@ -6839,6 +6839,13 @@
       "reps": "10",
       "checked": true,
       "rir": "2"
+    },
+    "MC-S1-g1-Curl de muñeca (DB)-2": {
+      "peso": "0",
+      "timestamp": "2026-12-26T19:08:02.380Z",
+      "reps": "15",
+      "checked": true,
+      "rir": "1"
     }
   },
   "rehab": {
@@ -11794,5 +11801,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-26T19:06:06.742Z"
+  "timestamp": "2026-12-26T19:08:05.386Z"
 }
