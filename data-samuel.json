@@ -6985,6 +6985,10 @@
       "reps": "2",
       "checked": true,
       "rir": "1"
+    },
+    "nota-sesion-MC-S2-a": {
+      "nota": "No tenía los Micro discos hoy",
+      "timestamp": "2026-12-28T19:33:21.326Z"
     }
   },
   "rehab": {
@@ -11940,5 +11944,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-28T19:33:15.820Z"
+  "timestamp": "2026-12-28T19:33:24.330Z"
 }
