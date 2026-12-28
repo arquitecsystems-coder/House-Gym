@@ -6950,6 +6950,13 @@
       "reps": "8",
       "checked": true,
       "rir": "2"
+    },
+    "MC-S2-a-Press Inclinado (DB)-2": {
+      "peso": "50",
+      "timestamp": "2026-12-28T19:12:24.948Z",
+      "reps": "8",
+      "checked": true,
+      "rir": "2"
     }
   },
   "rehab": {
@@ -11905,5 +11912,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-28T19:04:51.478Z"
+  "timestamp": "2026-12-28T19:12:27.955Z"
 }
