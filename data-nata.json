@@ -3441,7 +3441,9 @@
     },
     "N4-S1-a-Sentadilla trasera (barra)-4": {
       "peso": "40",
-      "timestamp": "2026-12-28T18:54:49.487Z"
+      "timestamp": "2026-12-28T19:12:29.533Z",
+      "reps": "8",
+      "checked": true
     },
     "N4-S1-a-Press Inclinado (barra)-1": {
       "peso": "20",
@@ -4398,5 +4400,5 @@
     "N4": "2026-12-28T18:39:30.108Z"
   },
   "mesociclos": {},
-  "timestamp": "2026-12-28T19:01:58.524Z"
+  "timestamp": "2026-12-28T19:12:32.567Z"
 }
