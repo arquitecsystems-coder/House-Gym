@@ -6989,6 +6989,13 @@
     "nota-sesion-MC-S2-a": {
       "nota": "No tenía los Micro discos hoy",
       "timestamp": "2026-12-28T19:33:21.326Z"
+    },
+    "MC-S2-a-Copa a dos manos (DB)-1": {
+      "peso": "41,5",
+      "timestamp": "2026-12-28T19:36:37.356Z",
+      "reps": "11",
+      "checked": true,
+      "rir": "2"
     }
   },
   "rehab": {
@@ -11944,5 +11951,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-28T19:33:24.330Z"
+  "timestamp": "2026-12-28T19:36:40.361Z"
 }
