@@ -6893,6 +6893,14 @@
     "MC-S1-d-Búlgara (DB)-3": {
       "checked": true,
       "timestamp": "2026-12-28T17:50:45.637Z"
+    },
+    "MC-S1-c-Copa a una mano (DB)-3": {
+      "checked": true,
+      "timestamp": "2026-12-28T17:50:50.129Z"
+    },
+    "MC-S1-c-Copa a una mano (DB)-4": {
+      "checked": true,
+      "timestamp": "2026-12-28T17:50:50.292Z"
     }
   },
   "rehab": {
@@ -11848,5 +11856,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-28T17:50:48.644Z"
+  "timestamp": "2026-12-28T17:50:53.361Z"
 }
