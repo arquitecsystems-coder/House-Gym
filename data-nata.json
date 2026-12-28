@@ -3492,10 +3492,7 @@
     },
     "N4-S1-a-Elevación Lateral (mancuerna)-2": {
       "peso": "5",
-      "timestamp": "2026-12-12T00:12:31.183Z",
-      "reps": "10",
-      "checked": true,
-      "rir": "0"
+      "timestamp": "2026-12-28T19:31:08.102Z"
     },
     "N4-S1-a-Elevación de Piernas-1": {
       "reps": "12",
@@ -4396,5 +4393,5 @@
     "N4": "2026-12-28T18:39:30.108Z"
   },
   "mesociclos": {},
-  "timestamp": "2026-12-28T19:31:06.685Z"
+  "timestamp": "2026-12-28T19:31:11.111Z"
 }
