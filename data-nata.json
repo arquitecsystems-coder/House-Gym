@@ -3446,25 +3446,22 @@
       "checked": true
     },
     "N4-S1-a-Press Inclinado (barra)-1": {
-      "peso": "20",
-      "timestamp": "2026-12-11T23:45:01.114Z",
+      "peso": "25",
+      "timestamp": "2026-12-28T20:13:01.808Z",
       "reps": "6",
-      "checked": true,
-      "rir": "2"
+      "checked": true
     },
     "N4-S1-a-Press Inclinado (barra)-2": {
-      "peso": "20",
-      "timestamp": "2026-12-11T23:50:20.905Z",
+      "peso": "25",
+      "timestamp": "2026-12-28T20:13:05.019Z",
       "reps": "6",
-      "checked": true,
-      "rir": "2"
+      "checked": true
     },
     "N4-S1-a-Press Inclinado (barra)-3": {
-      "peso": "20",
-      "timestamp": "2026-12-11T23:53:56.771Z",
+      "peso": "25",
+      "timestamp": "2026-12-28T20:13:09.265Z",
       "reps": "6",
-      "checked": true,
-      "rir": "1"
+      "checked": true
     },
     "N4-S1-a-Curl Bíceps (barra)-1": {
       "peso": "15",
@@ -4395,5 +4392,5 @@
     "N4": "2026-12-28T18:39:30.108Z"
   },
   "mesociclos": {},
-  "timestamp": "2026-12-28T19:57:44.573Z"
+  "timestamp": "2026-12-28T20:13:12.277Z"
 }
