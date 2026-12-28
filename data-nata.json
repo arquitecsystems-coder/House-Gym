@@ -3476,10 +3476,7 @@
     },
     "N4-S1-a-Curl Bíceps (barra)-3": {
       "peso": "15",
-      "timestamp": "2026-12-12T00:06:07.507Z",
-      "reps": "5",
-      "checked": true,
-      "rir": "0"
+      "timestamp": "2026-12-28T19:12:43.878Z"
     },
     "N4-S1-a-Elevación Lateral (mancuerna)-1": {
       "peso": "5",
@@ -4394,5 +4391,5 @@
     "N4": "2026-12-28T18:39:30.108Z"
   },
   "mesociclos": {},
-  "timestamp": "2026-12-28T19:12:40.232Z"
+  "timestamp": "2026-12-28T19:12:47.009Z"
 }
