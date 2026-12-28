@@ -6881,6 +6881,18 @@
       "reps": "15",
       "checked": true,
       "rir": "0"
+    },
+    "MC-S1-d-Búlgara (DB)-1": {
+      "checked": true,
+      "timestamp": "2026-12-28T17:50:45.156Z"
+    },
+    "MC-S1-d-Búlgara (DB)-2": {
+      "checked": true,
+      "timestamp": "2026-12-28T17:50:45.418Z"
+    },
+    "MC-S1-d-Búlgara (DB)-3": {
+      "checked": true,
+      "timestamp": "2026-12-28T17:50:45.637Z"
     }
   },
   "rehab": {
@@ -11836,5 +11848,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-28T17:50:40.944Z"
+  "timestamp": "2026-12-28T17:50:48.644Z"
 }
