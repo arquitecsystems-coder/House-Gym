@@ -99,6 +99,8 @@ Actualizado al 9 dic 2026.
 - **Peso corporal en mancuerna ajustable:** se anota 0. No sugiere perilla hasta el tope del rango.
 - **`opcional: true`** (nórdico inverso): no cuenta para `diaCompleto` ni genera avisos en el generador.
 - **Días flotantes (`flotante: true`):** al abrir la app se muestra el primer día de la semana sin completar.
+- **Reiniciar bloque:** `reiniciarBloque()` no borra nada. Guarda la hora en `reinicios[meso]`, que viaja en el sync, y `regVigente()` oculta los registros anteriores de ese bloque. Todas las lecturas de registros de sesión deben usar `regVigente`.
+- **Reps sin peso en un lineal:** esa semana no cuenta para la progresión (antes rompía `combinarDiscos`).
 
 ## 4. Generador de mesociclos (M9 en adelante)
 

@@ -3308,7 +3308,7 @@ function renderSession(main) {
   const planDia = meso.plan[state.dia] || [];
   const fecha = meso.fechas ? meso.fechas[state.semana - 1] : null;
   const noteKey = `nota-sesion-${state.meso}-S${state.semana}-${state.dia}`;
-  const notaActual = state.registros[noteKey]?.nota || "";
+  const notaActual = regVigente(noteKey)?.nota || "";
 
   let content = `<div style="padding:16px 16px 0">
     <div class="session-header">
@@ -3324,6 +3324,9 @@ function renderSession(main) {
     content += renderEjercicioCard(ejercicio, state.meso, state.semana, state.dia);
   });
 
+  content += `<div style="text-align:center;margin:18px 0 8px">
+    <button onclick="reiniciarBloque()" style="font-size:11px;font-family:var(--font-mono);color:var(--muted);background:none;border:1px solid var(--border);border-radius:6px;padding:5px 10px;cursor:pointer">↺ Reiniciar bloque</button>
+  </div>`;
   content += `</div>`;
   main.innerHTML += content;
 }
@@ -3426,7 +3429,7 @@ function incrementoDoble(ej) {
 function seriesSemana(ej, meso, w, dia) {
   const sets = [];
   for (let s = 1; s <= ej.series; s++) {
-    const reg = state.registros[`${meso}-S${w}-${dia}-${ej.nombre}-${s}`];
+    const reg = regVigente(`${meso}-S${w}-${dia}-${ej.nombre}-${s}`);
     const reps = parseInt(reg?.reps);
     const rir = parseInt(reg?.rir);
     if (reg && !isNaN(reps)) sets.push({ peso: parsePeso(reg.peso, esMancuernaAjustable(ej, MESOCICLOS[meso])), reps, rir: isNaN(rir) ? null : rir });
@@ -3509,6 +3512,7 @@ function analizarLineal(ej, mesoKey, semana, dia) {
     const sets = seriesSemana(ej, mesoKey, w, dia);
     if (!sets) continue;
     const peso = sets[0].peso;
+    if (peso == null) continue; // reps sin peso anotado: esa semana no cuenta para la progresión
     if (fase === "test" || (fase === "subida" && w === pico)) {
       const mejor = sets.reduce((m, x) => x.peso != null && e1rm(x.peso, x.reps, x.rir) > m.e ? { e: e1rm(x.peso, x.reps, x.rir), x } : m, { e: 0, x: null });
       let txt = `Test S${w}: ${fmtKg(mejor.x?.peso ?? 0)}kg x ${mejor.x?.reps ?? "-"} = 1RM est. ${fmtKg(mejor.e)}kg`;
@@ -3780,7 +3784,7 @@ function renderEjercicioCard(ej, meso, semana, dia) {
   const planActual = sug?.objetivo || ej.semanas[semana - 1] || "—";
   const key = (n, s) => `${meso}-S${semana}-${dia}-${ej.nombre}-${s}`;
   const allChecked = Array.from({length: ej.series}, (_, i) => i + 1)
-    .every(s => state.registros[key(ej.nombre, s)]?.checked);
+    .every(s => regVigente(key(ej.nombre, s))?.checked);
 
   // Progresión por semanas
   let weeksHtml = chipsSemanas(ej, meso, semana, dia, planActual).map((w, i) =>
@@ -3819,7 +3823,7 @@ function renderEjercicioCard(ej, meso, semana, dia) {
   let setsHtml = `<div class="sets-container">`;
   for (let s = 1; s <= ej.series; s++) {
     const k = key(ej.nombre, s);
-    const reg = state.registros[k] || {};
+    const reg = regVigente(k) || {};
     const filled = reg.peso || reg.reps;
     setsHtml += `<div class="set-row">
       <div class="set-num">${s}</div>
@@ -7893,8 +7897,41 @@ function renderConfig(main) {
 // ============================================================
 // REGISTRO
 // ============================================================
+// ── REINICIO DE BLOQUE ──
+// Reiniciar no borra: el sync solo agrega y actualiza, así que un borrado volvería con el
+// siguiente ↑ de otro dispositivo. Se guarda la hora del reinicio por mesociclo y los
+// registros anteriores dejan de contar (quedan en los datos como historial).
+let _reinicios = null;
+function getReinicios() {
+  if (_reinicios) return _reinicios;
+  try { _reinicios = JSON.parse(localStorage.getItem(uk('reinicios')) || '{}'); } catch(e) { _reinicios = {}; }
+  return _reinicios;
+}
+function saveReinicios(r) { _reinicios = r; localStorage.setItem(uk('reinicios'), JSON.stringify(r)); }
+function regVigente(key) {
+  const r = state.registros[key];
+  if (!r) return r;
+  const meso = key.indexOf('nota-sesion-') === 0 ? key.split('-')[2] : key.slice(0, key.indexOf('-'));
+  const t = getReinicios()[meso];
+  return t && (r.timestamp || '') < t ? undefined : r;
+}
+function reiniciarBloque() {
+  const meso = MESOCICLOS[state.meso];
+  if (!meso) return;
+  if (!confirm('¿Reiniciar ' + (meso.label || state.meso) + '? Lo registrado queda guardado como historial y el bloque vuelve a la semana 1.')) return;
+  const r = Object.assign({}, getReinicios());
+  r[state.meso] = new Date().toISOString();
+  saveReinicios(r);
+  state.semana = 1;
+  state.dia = meso.dias[0].key;
+  if (typeof savePosition === 'function') savePosition();
+  queueSync();
+  showToast(state.meso + ' reiniciado ✓', 'ok');
+  render();
+}
+
 function saveNota(key, value) {
-  if (!state.registros[key]) state.registros[key] = {};
+  if (!regVigente(key)) state.registros[key] = {};
   state.registros[key].nota = value;
   state.registros[key].timestamp = new Date().toISOString();
   saveLocal();
@@ -7902,7 +7939,7 @@ function saveNota(key, value) {
 }
 
 function saveField(key, field, value) {
-  if (!state.registros[key]) state.registros[key] = {};
+  if (!regVigente(key)) state.registros[key] = {};
   state.registros[key][field] = value;
   state.registros[key].timestamp = new Date().toISOString();
   const reg = state.registros[key];
@@ -7915,7 +7952,7 @@ function saveField(key, field, value) {
 }
 
 function toggleCheck(key) {
-  if (!state.registros[key]) state.registros[key] = {};
+  if (!regVigente(key)) state.registros[key] = {};
   const wasChecked = state.registros[key].checked;
   state.registros[key].checked = !wasChecked;
   state.registros[key].timestamp = new Date().toISOString();
@@ -7930,7 +7967,7 @@ function diaCompleto(meso, semana, dia) {
   if (!planDia.length) return false;
   return planDia.every(ej => ej.opcional ||
     Array.from({length: ej.series}, (_, i) => i + 1)
-      .every(s => state.registros[`${meso}-S${semana}-${dia}-${ej.nombre}-${s}`]?.checked)
+      .every(s => regVigente(`${meso}-S${semana}-${dia}-${ej.nombre}-${s}`)?.checked)
   );
 }
 
@@ -7947,7 +7984,7 @@ function proximoDiaCiclo(meso, dias) {
   const pref = meso + '-S';
   for (const k in state.registros) {
     if (k.indexOf(pref) !== 0) continue;
-    const r = state.registros[k];
+    const r = regVigente(k);
     if (!r || !r.timestamp) continue;
     const p = k.split('-');
     if (dias.indexOf(p[2]) === -1) continue;
@@ -8034,6 +8071,7 @@ async function pushToGithub() {
       habitos: JSON.parse(localStorage.getItem(uk("habitos-datos")) || "{}"),
       userProfile: JSON.parse(localStorage.getItem(uk("user-profile")) || "{}"),
       foodLibrary: JSON.parse(localStorage.getItem(state.currentUser + "-food-library") || "[]"),
+      reinicios: getReinicios(),
       mesociclos: getMesosGenerados(),
       timestamp: new Date().toISOString()
     };
@@ -8168,6 +8206,13 @@ async function pullFromGithub() {
       );
       localStorage.setItem(state.currentUser + "-food-library", JSON.stringify(merged));
       migrateFoodLibraryV2();
+    }
+
+    if (data.reinicios && Object.keys(data.reinicios).length > 0) {
+      // Reinicios de bloque: por mesociclo gana el más reciente
+      const r = Object.assign({}, getReinicios());
+      Object.entries(data.reinicios).forEach(([k, t]) => { if (!r[k] || t > r[k]) r[k] = t; });
+      saveReinicios(r);
     }
 
     if (data.mesociclos && Object.keys(data.mesociclos).length > 0) {
@@ -8534,6 +8579,7 @@ function renderUserPicker() {
 
 function selectUser(name) {
   state.currentUser = name;
+  _reinicios = null;
   localStorage.setItem("forge-currentUser", name);
   document.getElementById("userPicker").style.display = "none";
   initApp();
