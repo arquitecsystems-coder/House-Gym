@@ -6978,6 +6978,13 @@
       "reps": "3",
       "checked": true,
       "rir": "1"
+    },
+    "MC-S2-a-Curl Bíceps (barra)-3": {
+      "peso": "35",
+      "timestamp": "2026-12-28T19:33:12.816Z",
+      "reps": "2",
+      "checked": true,
+      "rir": "1"
     }
   },
   "rehab": {
@@ -11933,5 +11940,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-28T19:29:21.887Z"
+  "timestamp": "2026-12-28T19:33:15.820Z"
 }
