@@ -6996,6 +6996,20 @@
       "reps": "11",
       "checked": true,
       "rir": "2"
+    },
+    "MC-S2-a-Copa a dos manos (DB)-2": {
+      "peso": "41,5",
+      "timestamp": "2026-12-28T19:53:10.830Z",
+      "reps": "10",
+      "checked": true,
+      "rir": "2"
+    },
+    "MC-S2-a-Copa a dos manos (DB)-3": {
+      "peso": "41,5",
+      "timestamp": "2026-12-28T19:53:15.594Z",
+      "reps": "10",
+      "checked": true,
+      "rir": "2"
     }
   },
   "rehab": {
@@ -11951,5 +11965,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-28T19:36:40.361Z"
+  "timestamp": "2026-12-28T19:53:18.600Z"
 }
