@@ -6901,6 +6901,13 @@
     "MC-S1-c-Copa a una mano (DB)-4": {
       "checked": true,
       "timestamp": "2026-12-28T17:50:50.292Z"
+    },
+    "MC-S2-a-Press Banca (barra)-1": {
+      "peso": "85",
+      "timestamp": "2026-12-28T18:31:06.847Z",
+      "reps": "1",
+      "checked": true,
+      "rir": "1"
     }
   },
   "rehab": {
@@ -11856,5 +11863,5 @@
     }
   ],
   "mesociclos": {},
-  "timestamp": "2026-12-28T17:50:53.361Z"
+  "timestamp": "2026-12-28T18:31:09.852Z"
 }
