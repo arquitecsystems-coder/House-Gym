@@ -3498,11 +3498,13 @@
     },
     "N4-S1-a-Elevación de Piernas-1": {
       "reps": "12",
-      "timestamp": "2026-12-28T19:39:40.515Z"
+      "timestamp": "2026-12-28T19:52:25.613Z",
+      "checked": true
     },
     "N4-S1-a-Elevación de Piernas-2": {
       "reps": "12",
-      "timestamp": "2026-12-28T19:52:17.807Z"
+      "timestamp": "2026-12-28T19:52:25.953Z",
+      "checked": true
     },
     "N4-S1-a-Elevación de Piernas-3": {
       "reps": "12",
@@ -4393,5 +4395,5 @@
     "N4": "2026-12-28T18:39:30.108Z"
   },
   "mesociclos": {},
-  "timestamp": "2026-12-28T19:52:20.837Z"
+  "timestamp": "2026-12-28T19:52:28.975Z"
 }
