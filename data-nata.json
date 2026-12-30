@@ -3547,6 +3547,10 @@
     "N4-S1-b-Pullover (mancuerna)-1": {
       "peso": "8,5",
       "timestamp": "2026-12-30T16:28:21.321Z"
+    },
+    "N4-S1-b-Pullover (mancuerna)-2": {
+      "peso": "8,5",
+      "timestamp": "2026-12-30T16:28:48.387Z"
     }
   },
   "rehab": {},
@@ -4432,5 +4436,5 @@
     "N4": "2026-12-28T18:39:30.108Z"
   },
   "mesociclos": {},
-  "timestamp": "2026-12-30T16:28:24.363Z"
+  "timestamp": "2026-12-30T16:28:51.432Z"
 }
