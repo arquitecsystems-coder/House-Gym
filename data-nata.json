@@ -3616,9 +3616,10 @@
     },
     "N4-S1-b-Press Francés (barra)-1": {
       "peso": "15",
-      "timestamp": "2026-12-30T17:38:52.296Z",
+      "timestamp": "2026-12-30T17:38:57.659Z",
       "reps": "8",
-      "checked": true
+      "checked": true,
+      "rir": "0"
     },
     "N4-S1-b-Press Francés (barra)-2": {
       "peso": "15",
@@ -4512,5 +4513,5 @@
     "N4": "2026-12-28T18:39:30.108Z"
   },
   "mesociclos": {},
-  "timestamp": "2026-12-30T17:38:55.307Z"
+  "timestamp": "2026-12-30T17:39:00.687Z"
 }
