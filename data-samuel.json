@@ -7172,6 +7172,13 @@
       "reps": "5",
       "checked": true,
       "rir": "0"
+    },
+    "MC-S2-g1-Extensión de muñeca (DB)-2": {
+      "peso": "15",
+      "timestamp": "2026-12-30T18:16:59.531Z",
+      "reps": "3",
+      "checked": true,
+      "rir": "0"
     }
   },
   "rehab": {
@@ -12128,5 +12135,5 @@
   ],
   "reinicios": {},
   "mesociclos": {},
-  "timestamp": "2026-12-30T18:16:52.602Z"
+  "timestamp": "2026-12-30T18:17:02.537Z"
 }
