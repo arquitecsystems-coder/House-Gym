@@ -7151,6 +7151,13 @@
       "reps": "20",
       "checked": true,
       "rir": "0"
+    },
+    "MC-S2-b-Dragon Flag-1": {
+      "peso": "0",
+      "timestamp": "2026-12-30T18:09:16.831Z",
+      "reps": "8",
+      "checked": true,
+      "rir": "0"
     }
   },
   "rehab": {
@@ -12107,5 +12114,5 @@
   ],
   "reinicios": {},
   "mesociclos": {},
-  "timestamp": "2026-12-30T18:08:13.233Z"
+  "timestamp": "2026-12-30T18:09:14.968Z"
 }
