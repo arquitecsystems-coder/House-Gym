@@ -7080,15 +7080,29 @@
     },
     "MC-S2-b-Elevación de talón der (DB)-1": {
       "peso": "0",
-      "timestamp": "2026-12-30T17:20:37.216Z",
+      "timestamp": "2026-12-30T17:26:14.177Z",
       "reps": "12",
       "checked": true,
-      "rir": "1"
+      "rir": "0"
     },
     "MC-S2-b-Elevación Lateral (DB)-3": {
       "peso": "25",
       "timestamp": "2026-12-30T17:22:17.507Z",
       "reps": "6",
+      "checked": true,
+      "rir": "1"
+    },
+    "MC-S2-b-Elevación de talón der (DB)-2": {
+      "peso": "0",
+      "timestamp": "2026-12-30T17:26:12.323Z",
+      "reps": "8",
+      "checked": true,
+      "rir": "2"
+    },
+    "MC-S2-b-Elevación de talón izq (DB)-2": {
+      "peso": "0",
+      "timestamp": "2026-12-30T17:26:18.848Z",
+      "reps": "5",
       "checked": true,
       "rir": "1"
     }
@@ -12047,5 +12061,5 @@
   ],
   "reinicios": {},
   "mesociclos": {},
-  "timestamp": "2026-12-30T17:22:20.514Z"
+  "timestamp": "2026-12-30T17:26:21.854Z"
 }
