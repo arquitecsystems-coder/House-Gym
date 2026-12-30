@@ -7112,6 +7112,20 @@
       "reps": "10",
       "checked": true,
       "rir": "0"
+    },
+    "MC-S2-b-Elevación de talón izq (DB)-3": {
+      "peso": "0",
+      "timestamp": "2026-12-30T17:33:23.110Z",
+      "reps": "4",
+      "checked": true,
+      "rir": "1"
+    },
+    "MC-S2-b-Elevación de talón der (DB)-3": {
+      "peso": "0",
+      "timestamp": "2026-12-30T17:33:27.056Z",
+      "reps": "8",
+      "checked": true,
+      "rir": "1"
     }
   },
   "rehab": {
@@ -12068,5 +12082,5 @@
   ],
   "reinicios": {},
   "mesociclos": {},
-  "timestamp": "2026-12-30T17:30:31.656Z"
+  "timestamp": "2026-12-30T17:33:30.060Z"
 }
