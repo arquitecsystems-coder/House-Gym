@@ -3595,7 +3595,10 @@
     },
     "N4-S1-b-Remo Pendlay (barra)-1": {
       "peso": "25",
-      "timestamp": "2026-12-30T17:10:27.529Z"
+      "timestamp": "2026-12-30T17:20:20.094Z",
+      "reps": "8",
+      "checked": true,
+      "rir": "2"
     },
     "N4-S1-b-Remo Pendlay (barra)-2": {
       "peso": "25",
@@ -4489,5 +4492,5 @@
     "N4": "2026-12-28T18:39:30.108Z"
   },
   "mesociclos": {},
-  "timestamp": "2026-12-30T17:10:39.064Z"
+  "timestamp": "2026-12-30T17:20:23.160Z"
 }
