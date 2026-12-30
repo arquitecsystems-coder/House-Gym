@@ -7063,6 +7063,13 @@
       "reps": "7",
       "checked": true,
       "rir": "1"
+    },
+    "MC-S2-b-Elevación Lateral (DB)-2": {
+      "peso": "25",
+      "timestamp": "2026-12-30T17:17:55.395Z",
+      "reps": "6",
+      "checked": true,
+      "rir": "1"
     }
   },
   "rehab": {
@@ -12019,5 +12026,5 @@
   ],
   "reinicios": {},
   "mesociclos": {},
-  "timestamp": "2026-12-30T17:10:41.067Z"
+  "timestamp": "2026-12-30T17:17:58.406Z"
 }
