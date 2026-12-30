@@ -3513,7 +3513,8 @@
     },
     "N4-S1-b-Y-T banco inclinado-1": {
       "reps": "12",
-      "timestamp": "2026-12-30T16:00:06.352Z"
+      "timestamp": "2026-12-30T16:00:10.952Z",
+      "checked": true
     }
   },
   "rehab": {},
@@ -4399,5 +4400,5 @@
     "N4": "2026-12-28T18:39:30.108Z"
   },
   "mesociclos": {},
-  "timestamp": "2026-12-30T16:00:09.404Z"
+  "timestamp": "2026-12-30T16:00:14.003Z"
 }
