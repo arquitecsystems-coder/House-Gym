@@ -3567,14 +3567,17 @@
     },
     "N4-S1-b-RDL (barra)-1": {
       "peso": "25",
-      "timestamp": "2026-12-30T16:50:24.012Z",
+      "timestamp": "2026-12-30T16:57:05.528Z",
       "reps": "8",
       "checked": true,
-      "rir": "1"
+      "rir": "2"
     },
     "N4-S1-b-RDL (barra)-2": {
       "peso": "25",
-      "timestamp": "2026-12-30T16:50:27.841Z"
+      "timestamp": "2026-12-30T16:57:03.441Z",
+      "reps": "8",
+      "checked": true,
+      "rir": "3"
     },
     "N4-S1-b-RDL (barra)-3": {
       "peso": "25",
@@ -4468,5 +4471,5 @@
     "N4": "2026-12-28T18:39:30.108Z"
   },
   "mesociclos": {},
-  "timestamp": "2026-12-30T16:50:37.223Z"
+  "timestamp": "2026-12-30T16:57:09.211Z"
 }
