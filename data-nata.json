@@ -3528,6 +3528,14 @@
       "timestamp": "2026-12-30T16:14:43.897Z",
       "peso": "5",
       "checked": true
+    },
+    "N4-S1-b-Aperturas en banco (mancuerna)-2": {
+      "peso": "5",
+      "timestamp": "2026-12-30T16:18:14.547Z"
+    },
+    "N4-S1-b-Aperturas en banco (mancuerna)-3": {
+      "peso": "5",
+      "timestamp": "2026-12-30T16:18:16.868Z"
     }
   },
   "rehab": {},
@@ -4413,5 +4421,5 @@
     "N4": "2026-12-28T18:39:30.108Z"
   },
   "mesociclos": {},
-  "timestamp": "2026-12-30T16:14:46.907Z"
+  "timestamp": "2026-12-30T16:18:19.885Z"
 }
