@@ -7052,6 +7052,10 @@
       "reps": "3",
       "checked": true,
       "rir": "4"
+    },
+    "nota-sesion-MC-S2-b": {
+      "nota": "Serie de RDL fue sin straps, las reps bajaron por la mano. Va progresando el agarre",
+      "timestamp": "2026-12-30T17:06:19.477Z"
     }
   },
   "rehab": {
@@ -12008,5 +12012,5 @@
   ],
   "reinicios": {},
   "mesociclos": {},
-  "timestamp": "2026-12-30T17:06:02.393Z"
+  "timestamp": "2026-12-30T17:06:22.480Z"
 }
