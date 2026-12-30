@@ -3522,6 +3522,10 @@
       "timestamp": "2026-12-30T16:07:46.980Z",
       "checked": true,
       "rir": "4"
+    },
+    "N4-S1-b-Aperturas en banco (mancuerna)-1": {
+      "reps": "8",
+      "timestamp": "2026-12-30T16:14:31.027Z"
     }
   },
   "rehab": {},
@@ -4407,5 +4411,5 @@
     "N4": "2026-12-28T18:39:30.108Z"
   },
   "mesociclos": {},
-  "timestamp": "2026-12-30T16:07:49.994Z"
+  "timestamp": "2026-12-30T16:14:34.069Z"
 }
