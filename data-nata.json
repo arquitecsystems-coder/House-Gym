@@ -3546,13 +3546,17 @@
     },
     "N4-S1-b-Pullover (mancuerna)-1": {
       "peso": "8,5",
-      "timestamp": "2026-12-30T16:30:38.065Z",
+      "timestamp": "2026-12-30T16:35:26.667Z",
       "reps": "7",
-      "checked": true
+      "checked": true,
+      "rir": "0"
     },
     "N4-S1-b-Pullover (mancuerna)-2": {
       "peso": "8,5",
-      "timestamp": "2026-12-30T16:28:48.387Z"
+      "timestamp": "2026-12-30T16:35:28.276Z",
+      "reps": "7",
+      "checked": true,
+      "rir": "0"
     },
     "N4-S1-b-Pullover (mancuerna)-3": {
       "peso": "8,5",
@@ -4442,5 +4446,5 @@
     "N4": "2026-12-28T18:39:30.108Z"
   },
   "mesociclos": {},
-  "timestamp": "2026-12-30T16:30:41.078Z"
+  "timestamp": "2026-12-30T16:35:31.292Z"
 }
