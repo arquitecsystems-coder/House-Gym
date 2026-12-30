@@ -7105,6 +7105,13 @@
       "reps": "5",
       "checked": true,
       "rir": "1"
+    },
+    "MC-S2-b-Curl Martillo (DB)-1": {
+      "peso": "33",
+      "timestamp": "2026-12-30T17:30:28.652Z",
+      "reps": "10",
+      "checked": true,
+      "rir": "0"
     }
   },
   "rehab": {
@@ -12061,5 +12068,5 @@
   ],
   "reinicios": {},
   "mesociclos": {},
-  "timestamp": "2026-12-30T17:26:21.854Z"
+  "timestamp": "2026-12-30T17:30:31.656Z"
 }
