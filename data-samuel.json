@@ -7045,6 +7045,13 @@
       "reps": "4",
       "checked": true,
       "rir": "3"
+    },
+    "MC-S2-b-RDL sin flexión de rodilla (barra)-3": {
+      "peso": "75",
+      "timestamp": "2026-12-30T17:05:51.362Z",
+      "reps": "3",
+      "checked": true,
+      "rir": "3"
     }
   },
   "rehab": {
@@ -12001,5 +12008,5 @@
   ],
   "reinicios": {},
   "mesociclos": {},
-  "timestamp": "2026-12-30T16:59:13.931Z"
+  "timestamp": "2026-12-30T17:05:54.367Z"
 }
