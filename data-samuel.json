@@ -7161,7 +7161,14 @@
     },
     "MC-S2-b-Dragon Flag-2": {
       "peso": "6",
-      "timestamp": "2026-12-30T18:09:31.361Z",
+      "timestamp": "2026-12-30T18:16:46.740Z",
+      "reps": "8",
+      "checked": true,
+      "rir": "0"
+    },
+    "MC-S2-b-Dragon Flag-3": {
+      "peso": "6",
+      "timestamp": "2026-12-30T18:16:49.597Z",
       "reps": "5",
       "checked": true,
       "rir": "0"
@@ -12121,5 +12128,5 @@
   ],
   "reinicios": {},
   "mesociclos": {},
-  "timestamp": "2026-12-30T18:09:34.373Z"
+  "timestamp": "2026-12-30T18:16:52.602Z"
 }
