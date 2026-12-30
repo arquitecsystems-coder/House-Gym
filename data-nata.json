@@ -3513,13 +3513,15 @@
     },
     "N4-S1-b-Y-T banco inclinado-1": {
       "reps": "12",
-      "timestamp": "2026-12-30T16:00:10.952Z",
-      "checked": true
+      "timestamp": "2026-12-30T16:07:44.755Z",
+      "checked": true,
+      "rir": "4"
     },
     "N4-S1-b-Y-T banco inclinado-2": {
       "reps": "12",
-      "timestamp": "2026-12-30T16:05:41.592Z",
-      "checked": true
+      "timestamp": "2026-12-30T16:07:46.980Z",
+      "checked": true,
+      "rir": "4"
     }
   },
   "rehab": {},
@@ -4405,5 +4407,5 @@
     "N4": "2026-12-28T18:39:30.108Z"
   },
   "mesociclos": {},
-  "timestamp": "2026-12-30T16:05:44.605Z"
+  "timestamp": "2026-12-30T16:07:49.994Z"
 }
