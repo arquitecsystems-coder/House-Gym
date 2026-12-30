@@ -7153,15 +7153,15 @@
       "rir": "0"
     },
     "MC-S2-b-Dragon Flag-1": {
-      "peso": "0",
-      "timestamp": "2026-12-30T18:09:16.831Z",
+      "peso": "6",
+      "timestamp": "2026-12-30T18:09:29.813Z",
       "reps": "8",
       "checked": true,
       "rir": "0"
     },
     "MC-S2-b-Dragon Flag-2": {
-      "peso": "0",
-      "timestamp": "2026-12-30T18:09:22.598Z",
+      "peso": "6",
+      "timestamp": "2026-12-30T18:09:31.361Z",
       "reps": "5",
       "checked": true,
       "rir": "0"
@@ -12121,5 +12121,5 @@
   ],
   "reinicios": {},
   "mesociclos": {},
-  "timestamp": "2026-12-30T18:09:25.609Z"
+  "timestamp": "2026-12-30T18:09:34.373Z"
 }
