@@ -7144,6 +7144,13 @@
     "nota-sesion-MC-S2-g1": {
       "nota": "Use la barra de 15 para los antebrazos ",
       "timestamp": "2026-12-30T18:05:28.757Z"
+    },
+    "MC-S2-g1-Curl de muñeca (DB)-1": {
+      "peso": "15",
+      "timestamp": "2026-12-30T18:08:10.227Z",
+      "reps": "20",
+      "checked": true,
+      "rir": "0"
     }
   },
   "rehab": {
@@ -12100,5 +12107,5 @@
   ],
   "reinicios": {},
   "mesociclos": {},
-  "timestamp": "2026-12-30T18:05:31.768Z"
+  "timestamp": "2026-12-30T18:08:13.233Z"
 }
